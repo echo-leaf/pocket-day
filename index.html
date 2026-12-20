@@ -58,7 +58,7 @@ function say(t,rate=.82){
  if(synth.getVoices().length){speak();}
  else {synth.onvoiceschanged=()=>{if(synth.getVoices().length)speak();};setTimeout(()=>{if(!synth.getVoices().length)readHelp(t);},1500);}
 }
-function jsArg(value){return "'"+String(value??"").replace(/\\/g,"\\\\").replace(/'/g,"\\'").replace(/\r/g,"\\r").replace(/\n/g,"\\n")+"';"}
+function jsArg(value){return "'"+String(value??"").replace(/\\/g,"\\\\").replace(/'/g,"\\'").replace(/\r/g,"\\r").replace(/\n/g,"\\n")+"'"}
 function renderWords(){
  const q=($("wordSearch").value||"").trim().toLowerCase();
  const progress=vocabKind==="words"?(data.vocabProgress||(data.vocabProgress={} )):(data.phraseProgress||(data.phraseProgress={}));
