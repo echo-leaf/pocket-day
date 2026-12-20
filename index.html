@@ -31,7 +31,7 @@ const BOOK_NAME_MAP = {
 "英语":{"必修1 · Life Choices / Sports and Fitness / Celebrations":"必修第一册","必修2":"必修第二册","必修3":"必修第三册","选择性必修":"选择性必修第一册","必修下册":"必修第三册"},
 "物理":{"选择性必修":"选择性必修第一册"},
 "化学":{"选择性必修":"选择性必修第一册"},
-"生物":{"必修1 · 分子与细胞":"必修1 分子与细胞","必修1":"必修1 分子与细胞","必修2":"必修2 遗传与进化","选择性必修":"选择性必修1 稳态与调节"}
+"生物":{"必修1 · 分子与细胞":"必修1 分子与细胞","必修1":"必修1 分子与细胞","必修2":"必修2 遗传与进化","必修2 · 遗传与进化":"必修2 遗传与进化","选择性必修2 · 生物与环境":"选择性必修2 生物与环境","选择性必修":"选择性必修1 稳态与调节"}
 };
 for (const [subject, map] of Object.entries(BOOK_NAME_MAP)) {
  const books=CURRICULUM[subject]?.books||[];
@@ -71,6 +71,7 @@ moveLesson("物理","电场强度、电势与电势能","选择性必修第二�
 moveLesson("物理","电磁感应：磁通量与法拉第定律","选择性必修第二册");
 moveLesson("生物","生态系统能量流动与物质循环","选择性必修2 生物与环境");
 moveLesson("生物","种群数量变化：增长模型与环境容纳量","选择性必修2 生物与环境");
+moveLesson("生物","免疫调节：特异性免疫与免疫记忆","选择性必修1 稳态与调节");
 
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{}};
