@@ -511,4 +511,215 @@ const PHRASES = [
     "translation": "争论这件事没有意义。",
     "note": "in是介词，后接动名词"
   }
+,
+  {
+    "phrase": "be interested in doing sth.",
+    "meaning": "对做某事感兴趣",
+    "example": "She is interested in learning Japanese.",
+    "translation": "她对学习日语感兴趣。",
+    "note": "介词in后接名词或动名词，不能直接接动词原形。"
+  },
+  {
+    "phrase": "be good at doing sth.",
+    "meaning": "擅长做某事",
+    "example": "He is good at solving problems.",
+    "translation": "他擅长解决问题。",
+    "note": "at是介词，后接名词、代词或动名词。"
+  },
+  {
+    "phrase": "be afraid of doing sth.",
+    "meaning": "害怕做某事",
+    "example": "The child is afraid of speaking in public.",
+    "translation": "这个孩子害怕在公众面前讲话。",
+    "note": "of是介词，后接动名词；be afraid to do也常见。"
+  },
+  {
+    "phrase": "be proud of sb./sth.",
+    "meaning": "为某人或某事感到自豪",
+    "example": "We are proud of our team.",
+    "translation": "我们为自己的团队感到自豪。",
+    "note": "of后接名词或代词；也可用be proud to do。"
+  },
+  {
+    "phrase": "be responsible for sth./doing sth.",
+    "meaning": "对某事负责",
+    "example": "Everyone is responsible for protecting the environment.",
+    "translation": "每个人都有责任保护环境。",
+    "note": "for是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be satisfied with sth.",
+    "meaning": "对某事感到满意",
+    "example": "The teacher is satisfied with her progress.",
+    "translation": "老师对她的进步感到满意。",
+    "note": "with后接名词、代词或动名词。"
+  },
+  {
+    "phrase": "be tired of doing sth.",
+    "meaning": "厌倦做某事",
+    "example": "I'm tired of doing the same exercise every day.",
+    "translation": "我厌倦了每天做同样的练习。",
+    "note": "of后接名词或动名词；be tired from表示因……而疲惫。"
+  },
+  {
+    "phrase": "be worried about sth.",
+    "meaning": "担心某事",
+    "example": "His parents are worried about his health.",
+    "translation": "他的父母担心他的健康。",
+    "note": "about后接名词、代词或动名词。"
+  },
+  {
+    "phrase": "be famous for sth.",
+    "meaning": "因……而出名",
+    "example": "The city is famous for its beautiful beaches.",
+    "translation": "这座城市以美丽的海滩而闻名。",
+    "note": "for说明出名的原因；be famous as表示作为……身份出名。"
+  },
+  {
+    "phrase": "be different from",
+    "meaning": "与……不同",
+    "example": "This method is different from the one we used before.",
+    "translation": "这种方法与我们以前使用的方法不同。",
+    "note": "different后常接from；注意比较对象要对应。"
+  },
+  {
+    "phrase": "be similar to",
+    "meaning": "与……相似",
+    "example": "Your answer is similar to mine.",
+    "translation": "你的答案和我的相似。",
+    "note": "similar后接to，不接with。"
+  },
+  {
+    "phrase": "be known as",
+    "meaning": "作为……而闻名",
+    "example": "He is known as a great scientist.",
+    "translation": "他作为一位伟大的科学家而闻名。",
+    "note": "as后接身份、称号；be known for表示因……而闻名。"
+  },
+  {
+    "phrase": "be made of",
+    "meaning": "由……制成（看得出原材料）",
+    "example": "The desk is made of wood.",
+    "translation": "这张桌子是木头做的。",
+    "note": "强调制作后仍能辨认原材料；be made from常用于看不出原材料。"
+  },
+  {
+    "phrase": "be made from",
+    "meaning": "由……制成（看不出原材料）",
+    "example": "Paper is made from wood.",
+    "translation": "纸是由木材制成的。",
+    "note": "强调原材料经过加工后形态发生变化。"
+  },
+  {
+    "phrase": "be filled with",
+    "meaning": "充满……",
+    "example": "The room was filled with laughter.",
+    "translation": "房间里充满了笑声。",
+    "note": "表示某处被某物填满；也可用be full of。"
+  },
+  {
+    "phrase": "be covered with",
+    "meaning": "被……覆盖",
+    "example": "The ground was covered with snow.",
+    "translation": "地面被雪覆盖着。",
+    "note": "with后接覆盖物；注意与cover...with主动结构区分。"
+  },
+  {
+    "phrase": "be supposed to do sth.",
+    "meaning": "应该做某事；理应做某事",
+    "example": "Students are supposed to arrive on time.",
+    "translation": "学生应该准时到达。",
+    "note": "表示规定、期望或通常情况；否定式表示不应该。"
+  },
+  {
+    "phrase": "be likely to do sth.",
+    "meaning": "很可能做某事",
+    "example": "Prices are likely to rise again.",
+    "translation": "价格很可能再次上涨。",
+    "note": "likely可作表语；It is likely that...也是常见结构。"
+  },
+  {
+    "phrase": "be willing to do sth.",
+    "meaning": "愿意做某事",
+    "example": "She is willing to help others.",
+    "translation": "她愿意帮助别人。",
+    "note": "willing后接不定式，表示主动愿意。"
+  },
+  {
+    "phrase": "be about to do sth.",
+    "meaning": "即将做某事",
+    "example": "I was about to leave when the phone rang.",
+    "translation": "我正要离开，这时电话响了。",
+    "note": "常与when连用，表示即将发生时另一件事发生。"
+  },
+  {
+    "phrase": "have difficulty (in) doing sth.",
+    "meaning": "做某事有困难",
+    "example": "He has difficulty (in) remembering names.",
+    "translation": "他记名字有困难。",
+    "note": "difficulty可数或不可数用法需结合语境；in可省略。"
+  },
+  {
+    "phrase": "spend time (in) doing sth.",
+    "meaning": "花时间做某事",
+    "example": "She spends an hour reading every evening.",
+    "translation": "她每天晚上花一小时阅读。",
+    "note": "主语通常是人；spend time on sth.表示把时间花在某事上。"
+  },
+  {
+    "phrase": "prevent sb. from doing sth.",
+    "meaning": "阻止某人做某事",
+    "example": "The heavy rain prevented us from going out.",
+    "translation": "大雨使我们无法外出。",
+    "note": "from在主动结构中通常保留；被动结构中也常保留。"
+  },
+  {
+    "phrase": "provide sb. with sth.",
+    "meaning": "向某人提供某物",
+    "example": "The school provides students with free books.",
+    "translation": "学校向学生提供免费书籍。",
+    "note": "也可说provide sth. for sb.，注意语序。"
+  },
+  {
+    "phrase": "prefer doing A to doing B",
+    "meaning": "比起做B更喜欢做A",
+    "example": "I prefer walking to taking a bus.",
+    "translation": "比起坐公交车，我更喜欢步行。",
+    "note": "to是介词，后接名词或动名词，不是不定式符号。"
+  },
+  {
+    "phrase": "would rather do A than do B",
+    "meaning": "宁愿做A也不做B",
+    "example": "I would rather stay home than go out.",
+    "translation": "我宁愿待在家里也不愿出门。",
+    "note": "would rather后接动词原形；than前后形式保持平行。"
+  },
+  {
+    "phrase": "not only...but also...",
+    "meaning": "不但……而且……",
+    "example": "She is not only clever but also hard-working.",
+    "translation": "她不仅聪明而且勤奋。",
+    "note": "连接并列成分；连接两个分句且not only位于句首时，前句常部分倒装。"
+  },
+  {
+    "phrase": "either...or...",
+    "meaning": "或者……或者……；不是……就是……",
+    "example": "You can either call me or send me a message.",
+    "translation": "你可以给我打电话，也可以给我发消息。",
+    "note": "连接并列成分；谓语通常遵循就近一致原则。"
+  },
+  {
+    "phrase": "neither...nor...",
+    "meaning": "既不……也不……",
+    "example": "Neither Tom nor his friends are at home.",
+    "translation": "汤姆和他的朋友们都不在家。",
+    "note": "连接并列主语时，谓语通常遵循就近一致原则。"
+  },
+  {
+    "phrase": "as soon as",
+    "meaning": "一……就……",
+    "example": "I'll call you as soon as I arrive.",
+    "translation": "我一到就给你打电话。",
+    "note": "引导时间状语从句；主句表示将来时，从句常用一般现在时。"
+  }
 ];
