@@ -491,11 +491,11 @@ const PHRASES = [
     "note": "to是介词，后接动名词"
   },
   {
-    "phrase": "be used to sth.",
-    "meaning": "被用来做某事",
-    "example": "This room is used to store books.",
-    "translation": "这个房间被用来存放书籍。",
-    "note": "be used to do是被动语态；与used to do（过去常常）区分"
+    "phrase": "be used to sth./doing sth.",
+    "meaning": "习惯于某事/做某事",
+    "example": "She is used to getting up early.",
+    "translation": "她习惯早起。",
+    "note": "to是介词，后接名词或动名词；be used to do sth.才表示被用于做某事。"
   },
   {
     "phrase": "be worth doing",
@@ -721,5 +721,181 @@ const PHRASES = [
     "example": "I'll call you as soon as I arrive.",
     "translation": "我一到就给你打电话。",
     "note": "引导时间状语从句；主句表示将来时，从句常用一般现在时。"
+  }
+,
+  {
+    "phrase": "be used to do sth.",
+    "meaning": "被用于做某事",
+    "example": "This tool is used to cut glass.",
+    "translation": "这个工具被用来切割玻璃。",
+    "note": "这是use的被动语态：be used to do；不要与be used to doing（习惯于）混淆。"
+  },
+  {
+    "phrase": "used to do sth.",
+    "meaning": "过去常常做某事（现在不再如此）",
+    "example": "I used to play football after school.",
+    "translation": "我过去常常放学后踢足球。",
+    "note": "used to后接动词原形；否定和疑问形式可用didn't use to/Did...use to。"
+  },
+  {
+    "phrase": "get used to doing sth.",
+    "meaning": "逐渐习惯做某事",
+    "example": "He is getting used to living alone.",
+    "translation": "他正在逐渐习惯独自生活。",
+    "note": "to是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "make it possible for sb. to do sth.",
+    "meaning": "使某人做某事成为可能",
+    "example": "The Internet makes it possible for us to learn anywhere.",
+    "translation": "互联网使我们能够随时随地学习。",
+    "note": "it是形式宾语，真正宾语是不定式短语。"
+  },
+  {
+    "phrase": "spend money on sth.",
+    "meaning": "在某事/某物上花钱",
+    "example": "They spend a lot of money on books.",
+    "translation": "他们在书籍上花了很多钱。",
+    "note": "spend的主语通常是人；也可用spend money (in) doing sth.。"
+  },
+  {
+    "phrase": "have no choice but to do sth.",
+    "meaning": "除了做某事别无选择",
+    "example": "We had no choice but to wait.",
+    "translation": "我们别无选择，只能等待。",
+    "note": "but后接不定式；前有do时不定式符号to可省略。"
+  },
+  {
+    "phrase": "can't afford to do sth.",
+    "meaning": "负担不起做某事；抽不出时间做某事",
+    "example": "I can't afford to buy a new phone.",
+    "translation": "我买不起一部新手机。",
+    "note": "afford后常接to do，通常与can/could/be able to连用。"
+  },
+  {
+    "phrase": "manage to do sth.",
+    "meaning": "设法成功做成某事",
+    "example": "She managed to finish the work on time.",
+    "translation": "她设法按时完成了工作。",
+    "note": "强调最终成功；try to do只表示努力尝试，不保证成功。"
+  },
+  {
+    "phrase": "fail to do sth.",
+    "meaning": "未能做某事",
+    "example": "He failed to catch the last train.",
+    "translation": "他没能赶上最后一班火车。",
+    "note": "fail to do表示没有做到；fail in doing也可表示在某事上失败。"
+  },
+  {
+    "phrase": "avoid doing sth.",
+    "meaning": "避免做某事",
+    "example": "Try to avoid making the same mistake.",
+    "translation": "尽量避免犯同样的错误。",
+    "note": "avoid后接名词或动名词，不接不定式。"
+  },
+  {
+    "phrase": "consider doing sth.",
+    "meaning": "考虑做某事",
+    "example": "I'm considering changing my job.",
+    "translation": "我正在考虑换工作。",
+    "note": "consider后接动名词；consider sb./sth. (to be)表示认为。"
+  },
+  {
+    "phrase": "suggest doing sth.",
+    "meaning": "建议做某事",
+    "example": "I suggest taking a short break.",
+    "translation": "我建议休息一会儿。",
+    "note": "suggest后接动名词或that从句；不能用suggest sb. to do。"
+  },
+  {
+    "phrase": "be worth doing sth.",
+    "meaning": "值得做某事",
+    "example": "The question is worth discussing.",
+    "translation": "这个问题值得讨论。",
+    "note": "worth后常接动名词主动形式表示被动意义。"
+  },
+  {
+    "phrase": "have trouble (in) doing sth.",
+    "meaning": "做某事有困难",
+    "example": "She had trouble finding the right address.",
+    "translation": "她很难找到正确的地址。",
+    "note": "trouble可替换为difficulty或problems；in可省略。"
+  },
+  {
+    "phrase": "keep sb. from doing sth.",
+    "meaning": "阻止某人做某事",
+    "example": "The noise kept me from sleeping.",
+    "translation": "噪音让我无法入睡。",
+    "note": "from后接动名词；keep...from...表示阻止。"
+  },
+  {
+    "phrase": "remind sb. to do sth.",
+    "meaning": "提醒某人做某事",
+    "example": "Please remind me to call the doctor.",
+    "translation": "请提醒我给医生打电话。",
+    "note": "remind sb. of sth.表示使某人想起某事。"
+  },
+  {
+    "phrase": "remind sb. of sth.",
+    "meaning": "使某人想起某事",
+    "example": "The song reminds me of my childhood.",
+    "translation": "这首歌使我想起童年。",
+    "note": "of后接名词或动名词；与remind sb. to do区分。"
+  },
+  {
+    "phrase": "warn sb. not to do sth.",
+    "meaning": "警告某人不要做某事",
+    "example": "The teacher warned us not to be late.",
+    "translation": "老师警告我们不要迟到。",
+    "note": "否定不定式not to do放在to之前。"
+  },
+  {
+    "phrase": "allow sb. to do sth.",
+    "meaning": "允许某人做某事",
+    "example": "The school allows students to use the library after class.",
+    "translation": "学校允许学生课后使用图书馆。",
+    "note": "主动结构allow sb. to do；被动结构sb. be allowed to do。"
+  },
+  {
+    "phrase": "encourage sb. to do sth.",
+    "meaning": "鼓励某人做某事",
+    "example": "My teacher encouraged me to speak English.",
+    "translation": "老师鼓励我说英语。",
+    "note": "encourage后接宾语再接不定式。"
+  },
+  {
+    "phrase": "invite sb. to do sth.",
+    "meaning": "邀请某人做某事",
+    "example": "They invited us to join the discussion.",
+    "translation": "他们邀请我们参加讨论。",
+    "note": "invite sb. to a place/event；invite sb. to do sth.。"
+  },
+  {
+    "phrase": "expect sb. to do sth.",
+    "meaning": "期待/预计某人做某事",
+    "example": "We expect everyone to arrive on time.",
+    "translation": "我们希望每个人准时到达。",
+    "note": "expect还可接that从句或不定式。"
+  },
+  {
+    "phrase": "be likely to do sth.",
+    "meaning": "可能做某事",
+    "example": "The weather is likely to change.",
+    "translation": "天气可能会变化。",
+    "note": "主语通常是人或事物；It is likely that...也很常用。"
+  },
+  {
+    "phrase": "It is no use doing sth.",
+    "meaning": "做某事没有用",
+    "example": "It is no use arguing about it now.",
+    "translation": "现在争论这件事没有用。",
+    "note": "常用结构It is no use/good doing sth.。"
+  },
+  {
+    "phrase": "There is no need to do sth.",
+    "meaning": "没有必要做某事",
+    "example": "There is no need to hurry.",
+    "translation": "没有必要着急。",
+    "note": "need作名词；There is no need for sb. to do也可用。"
   }
 ];
