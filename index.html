@@ -106,6 +106,15 @@ ensureBook("物理","选择性必修第二册");
 ensureBook("物理","选择性必修第三册");
 ensureBook("化学","选择性必修第三册");
 ensureBook("生物","选择性必修3 生物技术与工程");
+/* 在册次名称归一化完成后，正式挂载新增课程，防止新增内容因执行顺序而被跳过。 */
+for(const [subject,rows] of Object.entries(COURSE_AUDIT_EXPANSION||{})){
+ for(const [book,title,summary,theory,formula,q,analysis,answer,mistakes,extension,quiz] of rows){
+  const target=ensureBook(subject,book);
+  if(!target.lessons.some(x=>x.title===title)){
+   target.lessons.push(makePocketLesson({chapter:book,title,summary,concept:summary,theory,formula,q,analysis,answer,mistakes,extension,quiz}));
+  }
+ }
+}
 
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{}};
