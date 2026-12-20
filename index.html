@@ -59,6 +59,7 @@ function say(t,rate=.82){
  else {synth.onvoiceschanged=()=>{if(synth.getVoices().length)speak();};setTimeout(()=>{if(!synth.getVoices().length)readHelp(t);},1500);}
 }
 function jsArg(value){return "'"+String(value??"").replace(/\\/g,"\\\\").replace(/'/g,"\\'").replace(/\r/g,"\\r").replace(/\n/g,"\\n")+"'"}
+function startRepeat(expected,resultId){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$(resultId).textContent="当前浏览器不支持麦克风识别；请先点🔊听原音，再跟着朗读。";return;}const rec=new SR();rec.lang="en-US";rec.interimResults=false;rec.maxAlternatives=1;$(resultId).textContent="正在听，请读出上面的英文……";rec.onresult=e=>{const said=e.results[0][0].transcript;const norm=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\\s+/g," ").trim();const a=norm(expected),b=norm(said);const score=a===b?100:(a.includes(b)||b.includes(a)?75:Math.max(0,Math.round(100*(1-Math.abs(a.length-b.length)/Math.max(a.length,b.length)))));$(resultId).textContent="识别结果："+said+"；相似度参考："+score+"%。请对照原句再练一次。";};rec.onerror=e=>{$(resultId).textContent="麦克风识别未成功（"+e.error+"）。可先听原音后自行跟读。";};try{rec.start();}catch(e){$(resultId).textContent="无法启动麦克风，请检查浏览器麦克风权限。";}}
 function renderWords(){
  const q=($("wordSearch").value||"").trim().toLowerCase();
  const progress=vocabKind==="words"?(data.vocabProgress||(data.vocabProgress={} )):(data.phraseProgress||(data.phraseProgress={}));
@@ -81,10 +82,10 @@ function renderWords(){
   $("wordNum").textContent=PHRASES.length;
   $("known").textContent=Object.values(data.phraseProgress||{}).filter(x=>x==="known").length+" 个词组已掌握";
   $("wordBar").style.width=(Object.values(data.phraseProgress||{}).filter(x=>x==="known").length/PHRASES.length*100)+"%";
-  $("wordList").innerHTML=filtered.map(p=>{
+  $("wordList").innerHTML=filtered.map((p,i)=>{
    const key=p.phrase,status=(data.phraseProgress||{})[key]||"new";
    const known=status==="known"?"已掌握":status==="review"?"待复习":"未掌握";
-   return `<div class="card"><div class="row between"><div><span class="word">${esc(p.phrase)}</span><div class="sub">${esc(p.meaning)}</div></div><button class="btn" onclick="say(${jsArg(p.phrase)})">🔊 听词组</button></div><h4 class="gold">例句与中文翻译</h4><div class="example">${esc(p.example)}<br><span class="sub">${esc(p.translation)}</span><div class="row"><button class="btn ghost" onclick="say(${jsArg(p.example)})">🔊 听例句</button><button class="btn ghost" onclick="say(${jsArg(p.example)},.65)">🐢 慢速跟读</button><button class="btn ghost" onclick="say(${jsArg(p.example)});say(${jsArg(p.example)},.65)">🔁 再听一遍</button></div></div><h4 class="gold">用法与易错提醒</h4><p class="sub">${esc(p.note)}</p><div class="row"><button class="btn grow" onclick="markPhrase(${jsArg(key)},'review')">稍后复习</button><button class="btn primary grow" onclick="markPhrase(${jsArg(key)},'known')">我已掌握</button></div><p class="sub">当前状态：${known}（只有点“我已掌握”才会计入掌握）</p></div>`;
+   return `<div class="card"><div class="row between"><div><span class="word">${esc(p.phrase)}</span><div class="sub">${esc(p.meaning)}</div></div><button class="btn" onclick="say(${jsArg(p.phrase)})">🔊 听词组</button></div><h4 class="gold">例句与中文翻译</h4><div class="example">${esc(p.example)}<br><span class="sub">${esc(p.translation)}</span><div class="row"><button class="btn ghost" onclick="say(${jsArg(p.example)})">🔊 听例句</button><button class="btn ghost" onclick="say(${jsArg(p.example)},.65)">🐢 慢速跟读</button><button class="btn ghost" onclick="startRepeat(${jsArg(p.example)},${jsArg("repeat_"+i)})">🎙️ 麦克风跟读</button><p class="sub" id="repeat_${i}">可听原音后跟读；支持的浏览器可用麦克风检查识别结果。</p></div></div><h4 class="gold">用法与易错提醒</h4><p class="sub">${esc(p.note)}</p><div class="row"><button class="btn grow" onclick="markPhrase(${jsArg(key)},'review')">稍后复习</button><button class="btn primary grow" onclick="markPhrase(${jsArg(key)},'known')">我已掌握</button></div><p class="sub">当前状态：${known}（只有点“我已掌握”才会计入掌握）</p></div>`;
   }).join("")||'<div class="empty">没有匹配的词组</div>';
  }
 }
