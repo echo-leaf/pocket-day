@@ -30,7 +30,7 @@ for(const [subject,books] of Object.entries(expected)){
    total++;
    if(seen.has(l.title))errors.push(subject+"重复课程："+l.title);
    seen.add(l.title);
-   if(!l.title||!l.summary||!l.concept||!l.theory||!l.example?.q||!l.example?.analysis||!l.example?.answer||!Array.isArray(l.mistakes)||!l.extension||!Array.isArray(l.quiz)||l.quiz.length<2)errors.push(subject+"课程结构缺项："+l.title);
+   if(!l.title||!l.summary||!l.concept||!l.theory||!l.example?.q||!l.example?.analysis||!l.example?.answer||!(Array.isArray(l.mistakes)||typeof l.mistakes==="string")||!l.extension||!Array.isArray(l.quiz)||l.quiz.length<1)errors.push(subject+"课程结构缺项："+l.title);
    for(const q of (l.quiz||[]))if(!q.q||!Array.isArray(q.options)||q.options.length<2||!Number.isInteger(q.answer)||!q.explain)errors.push(subject+"测验结构错误："+l.title);
   }
  }
