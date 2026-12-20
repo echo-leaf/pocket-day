@@ -74,6 +74,10 @@ function removeLesson(subject,title){
 }
 removeLesson("物理","电场强度、电势与电势能");
 removeLesson("物理","电磁感应：磁通量与法拉第定律");
+removeLesson("物理","闭合电路欧姆定律：内外电路");
+removeLesson("物理","电源、电流与电阻定律");
+removeLesson("物理","串联并联、电表改装与多用电表");
+CURRICULUM["物理"].books=CURRICULUM["物理"].books.filter(b=>b.lessons.length>0);
 moveLesson("生物","生态系统能量流动与物质循环","选择性必修2 生物与环境");
 moveLesson("生物","种群数量变化：增长模型与环境容纳量","选择性必修2 生物与环境");
 moveLesson("生物","免疫调节：特异性免疫与免疫记忆","选择性必修1 稳态与调节");
