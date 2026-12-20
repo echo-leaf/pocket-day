@@ -23,6 +23,42 @@ for (const [subject, extra] of Object.entries(EXTRA_LESSONS || {})) {
 }
 const knownWords = new Set(VOCAB.map(w => w.word.toLowerCase()));
 (VOCAB_EXTRA || []).forEach(w => { if (!knownWords.has(w.word.toLowerCase())) { VOCAB.push(w); knownWords.add(w.word.toLowerCase()); } });
+
+/* 按教材版本统一册名；同一册合并，避免必修/选择性必修错位或出现重复书册。 */
+const BOOK_NAME_MAP = {
+"语文":{"必修上":"必修上册","选择性必修":"选择性必修上册"},
+"数学":{"选择性必修":"选择性必修第二册"},
+"英语":{"必修1 · Life Choices / Sports and Fitness / Celebrations":"必修第一册","必修2":"必修第二册","必修3":"必修第三册","选择性必修":"选择性必修第一册","必修下册":"必修第三册"},
+"物理":{"选择性必修":"选择性必修第一册"},
+"化学":{"选择性必修":"选择性必修第一册"},
+"生物":{"必修1 · 分子与细胞":"必修1 分子与细胞","必修1":"必修1 分子与细胞","必修2":"必修2 遗传与进化","选择性必修":"选择性必修1 稳态与调节"}
+};
+for (const [subject, map] of Object.entries(BOOK_NAME_MAP)) {
+ const books=CURRICULUM[subject]?.books||[];
+ const selectionSeen={};
+ for (const book of books) {
+   const original=book.name;
+   if(original==="选择性必修" && (subject==="语文"||subject==="数学"||subject==="英语"||subject==="物理"||subject==="化学"||subject==="生物")) {
+     const n=(selectionSeen[original]||0)+1; selectionSeen[original]=n;
+     if(subject==="语文") book.name=n===1?"选择性必修上册":"选择性必修中册";
+     if(subject==="数学") book.name=n===1?"选择性必修第二册":"选择性必修第一册";
+     if(subject==="英语") book.name="选择性必修第一册";
+     if(subject==="物理") book.name=n===1?"选择性必修第一册":"选择性必修第二册";
+     if(subject==="化学") book.name=n===1?"选择性必修第一册":"选择性必修第二册";
+     if(subject==="生物") book.name=n===1?"选择性必修1 稳态与调节":"选择性必修2 生物与环境";
+   } else if(map[original]) book.name=map[original];
+ }
+ const merged=[];
+ for(const book of books){
+   const target=merged.find(x=>x.name===book.name);
+   if(target){
+     const seen=new Set(target.lessons.map(x=>x.title));
+     target.lessons.push(...book.lessons.filter(x=>!seen.has(x.title)));
+   } else merged.push({name:book.name,lessons:[...book.lessons]});
+ }
+ CURRICULUM[subject].books=merged;
+}
+
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{}};
 let data;try{data={...seed,...JSON.parse(localStorage.getItem("pocket-day-v2")||"{}")}}catch{data=structuredClone(seed)}
