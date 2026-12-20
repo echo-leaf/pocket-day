@@ -81,6 +81,31 @@ CURRICULUM["物理"].books=CURRICULUM["物理"].books.filter(b=>b.lessons.length
 moveLesson("生物","生态系统能量流动与物质循环","选择性必修2 生物与环境");
 moveLesson("生物","种群数量变化：增长模型与环境容纳量","选择性必修2 生物与环境");
 moveLesson("生物","免疫调节：特异性免疫与免疫记忆","选择性必修1 稳态与调节");
+/* 六科教材册次审校：把跨册知识点归回对应的教材册，避免空册与错放。 */
+moveLesson("物理","能量量子化与光子概念","选择性必修第三册");
+moveLesson("化学","化学平衡与勒夏特列原理","选择性必修第一册");
+moveLesson("化学","电化学基础：原电池与电极反应","选择性必修第一册");
+moveLesson("化学","化学反应热效应与能量守恒","选择性必修第一册");
+moveLesson("化学","化学键：离子键、共价键与分子结构","选择性必修第二册");
+moveLesson("化学","有机化学：烃与同分异构","选择性必修第三册");
+removeLesson("化学","化学反应与能量：放热、吸热和反应热");
+removeLesson("生物","孟德尔分离定律与概率分析");
+moveLesson("生物","神经调节：反射弧与兴奋传导","选择性必修1 稳态与调节");
+/* 必须保留已存在课程，后续课程批次会填充这些缺失册次。 */
+function ensureBook(subject,name){
+ const books=CURRICULUM[subject].books;
+ let b=books.find(x=>x.name===name);
+ if(!b){b={name,lessons:[]};books.push(b);}
+ return b;
+}
+ensureBook("语文","选择性必修下册");
+ensureBook("数学","选择性必修第三册");
+ensureBook("英语","选择性必修第三册");
+ensureBook("英语","选择性必修第四册");
+ensureBook("物理","选择性必修第二册");
+ensureBook("物理","选择性必修第三册");
+ensureBook("化学","选择性必修第三册");
+ensureBook("生物","选择性必修3 生物技术与工程");
 
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{}};
