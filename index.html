@@ -67,8 +67,13 @@ function moveLesson(subject, title, targetName) {
  for(const b of books){const i=b.lessons.findIndex(x=>x.title===title);if(i>=0){found=b.lessons.splice(i,1)[0];break;}}
  if(found){let target=books.find(b=>b.name===targetName);if(!target){target={name:targetName,lessons:[]};books.push(target);}if(!target.lessons.some(x=>x.title===title))target.lessons.push(found);}
 }
-moveLesson("物理","电场强度、电势与电势能","选择性必修第二册");
-moveLesson("物理","电磁感应：磁通量与法拉第定律","选择性必修第二册");
+/* 这两项内容已由必修第三册正式章节细化覆盖，删除旧的跨册重复条目。 */
+function removeLesson(subject,title){
+ const books=CURRICULUM[subject]?.books||[];
+ for(const b of books){const i=b.lessons.findIndex(x=>x.title===title);if(i>=0){b.lessons.splice(i,1);return;}}
+}
+removeLesson("物理","电场强度、电势与电势能");
+removeLesson("物理","电磁感应：磁通量与法拉第定律");
 moveLesson("生物","生态系统能量流动与物质循环","选择性必修2 生物与环境");
 moveLesson("生物","种群数量变化：增长模型与环境容纳量","选择性必修2 生物与环境");
 moveLesson("生物","免疫调节：特异性免疫与免疫记忆","选择性必修1 稳态与调节");
