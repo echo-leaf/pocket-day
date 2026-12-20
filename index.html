@@ -116,6 +116,20 @@ for(const [subject,rows] of Object.entries(COURSE_AUDIT_EXPANSION||{})){
  }
 }
 
+
+/* 化学册名采用教材正式名称，避免“第一册/第二册”与化学选择性必修编号混淆。 */
+function renameBook(subject,from,to){
+ const books=CURRICULUM[subject].books;
+ const src=books.find(b=>b.name===from);
+ if(!src)return;
+ const dst=books.find(b=>b.name===to);
+ if(dst){const seen=new Set(dst.lessons.map(x=>x.title));dst.lessons.push(...src.lessons.filter(x=>!seen.has(x.title)));books.splice(books.indexOf(src),1);}
+ else src.name=to;
+}
+renameBook("化学","选择性必修第一册","选择性必修1 化学反应原理");
+renameBook("化学","选择性必修第二册","选择性必修2 物质结构与性质");
+renameBook("化学","选择性必修第三册","选择性必修3 有机化学基础");
+
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{}};
 let data;try{data={...seed,...JSON.parse(localStorage.getItem("pocket-day-v2")||"{}")}}catch{data=structuredClone(seed)}
