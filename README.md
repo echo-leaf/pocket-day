@@ -1,5 +1,17 @@
 # 拾光 · Pocket Day
 
-Mobile-first personal workspace. Static GitHub Pages app; free and no paid API dependencies.
+面向手机竖屏的个人日常与学习工作台。纯静态网页，不依赖付费 API。
 
-The first implementation is being prepared. Curriculum and vocabulary coverage will be expanded transparently in batches; sample lessons are not represented as a complete textbook or full 3500-word list.
+## 当前功能
+- 今日任务：添加、编辑、删除、优先级、完成状态
+- 习惯打卡：连续天数与近七日记录
+- 随手记事：新增、编辑、删除、搜索
+- 六科高中课程：按学科与册次组织，示范课程包含概念、原理推导、例题、易错点、拓展与随堂练习
+- 英语独立词汇本：词形变化、派生词、固定搭配、例句、浏览器语音朗读与掌握状态
+- 本地保存、JSON备份导入导出、基础离线缓存
+
+## 发布
+在仓库 Settings → Pages → Build and deployment 中选择 GitHub Actions。工作流会在 main 分支提交后自动部署。
+
+## 内容说明
+当前为首批详细示范课程，并非六科全套教材的完整讲义；后续需要按教材章节逐册补齐并校对版本。英语词汇当前30条示范词，不是完整3500词。语音依赖浏览器 Speech Synthesis，音色由设备决定。数据保存在当前设备浏览器，不会自动跨设备同步。
