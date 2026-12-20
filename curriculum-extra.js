@@ -90,7 +90,7 @@ const COURSE_ADD_ON_V2 = {
 for (const [subject, rows] of Object.entries(COURSE_ADD_ON_V2)) {
  const books = new Map();
  for (const r of rows) {
-   const [book,title,summary,concept,theory,formula,q,analysis,answer,mistakes,extension,quiz]=r; const chapter=book;
+   const [book,title,summary,theory,formula,q,analysis,answer,mistakes,extension,quiz]=r; const chapter=book; const concept=summary;
    if(!books.has(book)) books.set(book,[]);
    books.get(book).push(makePocketLesson({chapter,title,summary,concept,theory,formula,q,analysis,answer,mistakes,extension,quiz}));
  }
