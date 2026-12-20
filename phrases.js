@@ -898,4 +898,110 @@ const PHRASES = [
     "translation": "没有必要着急。",
     "note": "need作名词；There is no need for sb. to do也可用。"
   }
+,
+  {
+    "phrase": "be capable of doing sth.",
+    "meaning": "有能力做某事",
+    "example": "She is capable of solving the problem herself.",
+    "translation": "她有能力独自解决这个问题。",
+    "note": "of是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be committed to doing sth.",
+    "meaning": "致力于做某事；承诺做某事",
+    "example": "The team is committed to improving the service.",
+    "translation": "团队致力于改善这项服务。",
+    "note": "to是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be concerned about sth.",
+    "meaning": "担心某事；关注某事",
+    "example": "Many people are concerned about climate change.",
+    "translation": "许多人关注气候变化。",
+    "note": "concerned about强调担忧或关切；be concerned with可表示涉及。"
+  },
+  {
+    "phrase": "be involved in doing sth.",
+    "meaning": "参与做某事",
+    "example": "She is involved in organizing the event.",
+    "translation": "她参与了这次活动的组织工作。",
+    "note": "in是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be opposed to doing sth.",
+    "meaning": "反对做某事",
+    "example": "They are opposed to building a factory here.",
+    "translation": "他们反对在这里建工厂。",
+    "note": "to是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be devoted to doing sth.",
+    "meaning": "致力于做某事；献身于……",
+    "example": "He is devoted to helping poor children.",
+    "translation": "他致力于帮助贫困儿童。",
+    "note": "to是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be equipped with sth.",
+    "meaning": "配备有……",
+    "example": "The classroom is equipped with a smart board.",
+    "translation": "教室配备了一块智能白板。",
+    "note": "with后接配备的设备或工具。"
+  },
+  {
+    "phrase": "be faced with sth.",
+    "meaning": "面临某事",
+    "example": "We are faced with a difficult decision.",
+    "translation": "我们面临一个艰难的决定。",
+    "note": "常用于描述需要处理的困难或选择。"
+  },
+  {
+    "phrase": "be exposed to sth.",
+    "meaning": "接触到……；暴露于……",
+    "example": "Children should not be exposed to harmful information.",
+    "translation": "儿童不应接触有害信息。",
+    "note": "to是介词，后接名词或动名词。"
+  },
+  {
+    "phrase": "be based on sth.",
+    "meaning": "以……为基础；根据……",
+    "example": "The film is based on a true story.",
+    "translation": "这部电影根据一个真实故事改编。",
+    "note": "on后接依据、事实或材料。"
+  },
+  {
+    "phrase": "be regarded as",
+    "meaning": "被认为是；被视为",
+    "example": "The book is regarded as a classic.",
+    "translation": "这本书被视为经典。",
+    "note": "as后接身份或性质判断。"
+  },
+  {
+    "phrase": "be expected to do sth.",
+    "meaning": "被期待/预计做某事",
+    "example": "All students are expected to take part.",
+    "translation": "所有学生都被期望参加。",
+    "note": "是expect sb. to do的被动结构。"
+  },
+  {
+    "phrase": "be required to do sth.",
+    "meaning": "被要求做某事",
+    "example": "Visitors are required to show their tickets.",
+    "translation": "访客被要求出示门票。",
+    "note": "require sb. to do的被动结构。"
+  },
+  {
+    "phrase": "be permitted to do sth.",
+    "meaning": "获准做某事",
+    "example": "Passengers are permitted to carry one small bag.",
+    "translation": "乘客获准携带一个小包。",
+    "note": "permit sb. to do的被动结构。"
+  },
+  {
+    "phrase": "be prevented from doing sth.",
+    "meaning": "被阻止做某事",
+    "example": "The match was prevented from continuing by heavy rain.",
+    "translation": "大雨使比赛无法继续。",
+    "note": "prevent...from...的被动形式，from通常保留。"
+  }
 ];
