@@ -491,11 +491,11 @@ const PHRASES = [
     "note": "to是介词，后接动名词"
   },
   {
-    "phrase": "used to do sth.",
-    "meaning": "过去常常做某事",
-    "example": "She used to live in the countryside.",
-    "translation": "她过去住在乡下。",
-    "note": "与be used to doing区分"
+    "phrase": "be used to sth.",
+    "meaning": "被用来做某事",
+    "example": "This room is used to store books.",
+    "translation": "这个房间被用来存放书籍。",
+    "note": "be used to do是被动语态；与used to do（过去常常）区分"
   },
   {
     "phrase": "be worth doing",
