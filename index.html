@@ -59,6 +59,19 @@ for (const [subject, map] of Object.entries(BOOK_NAME_MAP)) {
  CURRICULUM[subject].books=merged;
 }
 
+
+/* 将跨册专题放回对应教材册次：物理电场/电磁感应属选择性必修第二册；生物生态专题属选择性必修第二册。 */
+function moveLesson(subject, title, targetName) {
+ const books=CURRICULUM[subject]?.books||[];
+ let found=null;
+ for(const b of books){const i=b.lessons.findIndex(x=>x.title===title);if(i>=0){found=b.lessons.splice(i,1)[0];break;}}
+ if(found){let target=books.find(b=>b.name===targetName);if(!target){target={name:targetName,lessons:[]};books.push(target);}if(!target.lessons.some(x=>x.title===title))target.lessons.push(found);}
+}
+moveLesson("物理","电场强度、电势与电势能","选择性必修第二册");
+moveLesson("物理","电磁感应：磁通量与法拉第定律","选择性必修第二册");
+moveLesson("生物","生态系统能量流动与物质循环","选择性必修2 生物与环境");
+moveLesson("生物","种群数量变化：增长模型与环境容纳量","选择性必修2 生物与环境");
+
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{}};
 let data;try{data={...seed,...JSON.parse(localStorage.getItem("pocket-day-v2")||"{}")}}catch{data=structuredClone(seed)}
