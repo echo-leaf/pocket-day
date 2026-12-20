@@ -18,6 +18,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          node --check curriculum.js
+          node --check curriculum-extra.js
+          node --check curriculum-enhance.js
+          node --check vocabulary.js
+          node --check vocabulary-extra.js
+          node --check phrases.js
+          node --check sw.js
+      - name: Validate textbook order and lesson completeness
+        run: node scripts/validate-curriculum.cjs
       - uses: actions/configure-pages@v5
         with:
           enablement: true
