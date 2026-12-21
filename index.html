@@ -11,7 +11,7 @@
 <section id="study" class="page"><div class="head"><h2>高中课程</h2><span class="pill" id="courseCount">课程统计中</span></div><p class="sub">六科按教材册次与章节顺序组织。每课包含概念、原理、方法/公式、例题、易错点和练习；不同地区及版本的具体篇目可能存在差异。不同地区及教材版本的章节顺序可能不同；这是一套核心知识课程，不冒充逐页覆盖所有教材的完整讲义。</p><div class="card" id="completionBoard"><div class="row between"><b>教材与词库补全进度</b><span class="pill" id="progressRefresh">统计中…</span></div><div class="row between" style="margin-top:12px"><span>六科课程</span><b class="gold" id="progressLessons">181 节</b></div><div class="progress"><i id="progressLessonBar" style="width:0%"></i></div><div class="grid" id="subjectProgress" style="margin-top:12px"></div><div class="divider" style="height:1px;background:var(--line);margin:14px 0"></div><div class="row between"><span>英语单词（目标 3500）</span><b class="gold" id="progressWords">163 / 3500</b></div><div class="progress"><i id="progressWordBar" style="width:4.66%"></i></div><p class="sub" id="progressRemaining">还需补充 3337 词；词组与句型另计。</p><p class="sub">进度统计每分钟自动刷新；新增课程和词汇仍需实际编写、校对后推送，推送到 main 后自动部署。</p></div><div class="card"><div class="row between"><div><b>随机练习</b><div class="sub">从六科已收录题目中随机抽题</div></div><button class="btn primary" onclick="nav('quiz')">去答题 →</button></div></div><div class="chips" id="subjects"></div><div class="chips" id="books"></div><div id="lessons"></div></section>
 <section id="quiz" class="page"><div class="head"><h2>随机练习</h2><span class="pill" id="quizBankCount">题库统计中</span></div><div class="quiz-hero"><div class="eyebrow">PRACTICE · REVIEW · IMPROVE</div><h2 style="margin:6px 0">每天练一点，知识更牢固。</h2><p class="muted">从六科课程的随堂练习中随机抽题。每轮最多10题，同一轮不重复；答题后立即显示正确答案和解析。</p></div><div class="card"><b>选择练习范围</b><div class="chips" id="quizSubjects" style="flex-wrap:wrap"></div><div class="row" style="margin-top:12px"><button class="btn primary grow" onclick="startRandomQuiz()">开始随机练习</button><button class="btn grow" onclick="startRandomQuiz(1)">随机单题</button></div><p class="sub" id="quizScopeHint">当前范围：全部学科</p></div><div class="card" id="quizPlay"><div class="empty">点击“开始随机练习”，系统会从已收录的课程题目中随机抽题。</div></div></section><section id="exam" class="page">
 <div class="head"><h2>试卷中心</h2><span class="pill" id="examPaperCount">0 份试卷</span></div>
-<div class="quiz-hero"><div class="eyebrow">EXAM CENTER · MOCK & CUSTOM</div><h2 style="margin:6px 0">整卷练习，认真交卷。</h2><p class="muted">用课程题库生成原创模拟卷，也可以录入你手里的试卷，保存后随时作答。</p></div>
+<div class="quiz-hero"><div class="eyebrow">EXAM CENTER · MOCK & CUSTOM</div><h2 style="margin:6px 0">整卷练习，认真交卷。</h2><p class="muted">除了原创组卷和本地导入，还加入了公开真题、各省模拟卷、月考、期中期末与联考试卷的外部资源目录。</p></div>
 <div class="card">
  <div class="eyebrow">PAPER LIBRARY · SEARCH & FILTER</div>
  <h3 style="margin:5px 0 10px">试卷分类检索</h3>
@@ -32,7 +32,7 @@
 </div>
 <div class="head"><h2>试卷库</h2><span class="sub" id="examResultCount">0 份</span></div>
 <div id="examPaperList"><div class="empty">试卷库暂时为空。导入试卷后会自动出现在对应分类中。</div></div>
-<div class="card"><b>试卷来源说明</b><p class="sub">这里展示本地导入或已收录的试卷。分类目录覆盖全国各省市及常见考试类型；不会把空目录伪装成已经收录的真题。你可以导入自己持有的 PDF 转文字内容、TXT 或 JSON 试卷。</p></div>
+<div class="card"><b>试卷来源说明</b><p class="sub">公开资源区提供原站查看入口；本地试卷区保存你导入的文件内容。第三方试卷不擅自镜像，原站可能调整链接或下载权限。你也可以导入自己持有的 PDF 转文字内容、TXT 或 JSON 试卷。</p></div>
 <div class="grid exam-grid">
 <button class="btn primary" onclick="openGenerateExam()">✦ 原创组卷</button>
 <button class="btn" onclick="openImportExam()">＋ 录入 / 导入试卷</button>
@@ -330,15 +330,43 @@ function collectExamBank(subject){
   }
  }return bank;
 }
+
+const PUBLIC_EXAM_RESOURCES=[
+ {title:"全国各省历年高考真题总目录（2023—2026）",category:"高考真题",province:"全国",subject:"综合",year:"2026",kind:"真题目录",source:"中国教育在线",url:"https://www.eol.cn/e_html/gk/gkst/index.shtml",detail:"按全国卷及北京、天津、上海、江苏、浙江、山东、广东等地区分类，提供语文、数学、英语及选考科目试题、答案、解析入口。"},
+ {title:"2025年全国各省高考真题及答案",category:"高考真题",province:"全国",subject:"综合",year:"2025",kind:"真题目录",source:"中国教育在线",url:"https://gaokao.eol.cn/e_html/gk/gkst/2025st.shtml",detail:"2025年全国卷和各省市卷，按地区、科目查看试题与答案解析。"},
+ {title:"历年高考真题资源库（页面标注1013套，686套含PDF）",category:"高考真题",province:"全国",subject:"综合",year:"2026",kind:"真题资源库",source:"秋实志愿宝",url:"https://www.zhiyuanbao.yun/home/past-exams",detail:"可按年份、科目、标签筛选；页面标注含PDF资源，下载与可用性以原站为准。"},
+ {title:"2008—2026历年高考真题在线练习与下载",category:"高考真题",province:"全国",subject:"综合",year:"2026",kind:"真题资源库",source:"快易知",url:"https://www.kuaiyizhi.cn/zh-cn/exams/gaokao/",detail:"按卷别和学科整理，覆盖语文、数学、英语及部分选考科目。"},
+ {title:"2008—2026各省高考真题按科目整理",category:"高考真题",province:"全国",subject:"综合",year:"2026",kind:"真题资源库",source:"培正学苑",url:"https://www.pzhxt.com/gaokao",detail:"按地区、年份、学科查看原卷与解析，具体内容以原站页面为准。"},
+ {title:"2018年江苏高考全科试题及参考答案（官方PDF）",category:"高考真题",province:"江苏",subject:"综合",year:"2018",kind:"官方原卷PDF",source:"江苏省教育考试院",url:"https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",detail:"官方公开PDF，含语文、英语、数学、政治、历史、地理、物理、化学、生物及参考答案；原卷含客观题与主观题。"},
+ {title:"2022年秋季鄂东南省级示范高中联盟期中联考·数学",category:"期中试卷",province:"湖北",subject:"数学",year:"2022",kind:"联考原卷PDF",source:"高考直通车公开PDF",url:"https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202211/20221102021009_pnSb25.pdf",detail:"高三数学期中联考试卷，含选择题及后续综合题。"},
+ {title:"2023学年第二学期丽水五校高中发展共同体期中联考·政治",category:"期中试卷",province:"浙江",subject:"政治",year:"2024",kind:"联考原卷PDF",source:"高考直通车公开PDF",url:"https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202405/20240515061236_axpbG5.pdf",detail:"高一年级思想政治试题，含选择题和非选择题。"},
+ {title:"临沂市普通高中学业水平等级考试模拟试题·物理",category:"各省市模拟卷",province:"山东",subject:"物理",year:"2023",kind:"模拟卷PDF",source:"公开PDF资源",url:"https://cdn.zizzs.com/zixunzhan/202310/249ac624-e4fb-4fdc-a027-3a742425b66b.pdf",detail:"高中物理等级考试模拟卷，含选择题和非选择题。"},
+ {title:"大联考·湖南师大附中2025届高三月考试卷（一）·数学",category:"月考试卷",province:"湖南",subject:"数学",year:"2024",kind:"月考原卷PDF",source:"高考直通车公开PDF",url:"https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202409/20240903100555_YUEgDw.pdf",detail:"高三数学月考试卷，包含选择题及综合解答题。"},
+ {title:"荔城名校联盟2020—2021学年上期高中期末联考·政治",category:"期末试卷",province:"福建",subject:"政治",year:"2021",kind:"联考原卷PDF",source:"高考直通车公开PDF",url:"https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202203/20220331030634_6ph0i2.pdf",detail:"高中政治期末联考试卷，含选择题及非选择题。"},
+ {title:"上海高中各校月考、期中、期末与一模二模试卷汇总（页面标注953份）",category:"期中试卷",province:"上海",subject:"综合",year:"2025",kind:"学校试卷目录",source:"启岚教育",url:"https://www.qilanjiaoyu.com/yuekao.html",detail:"页面整理上海多所高中高一至高三的月考、期中、期末及模拟卷，原件来源和下载权限以原站说明为准。"},
+ {title:"全国高中高考真题、名校联考、月考与期末卷库（页面标注974套高中卷）",category:"各省市模拟卷",province:"全国",subject:"综合",year:"2026",kind:"综合试卷目录",source:"学略学堂",url:"https://2027.xuelike.com/papers",detail:"可按年级、类型、学科、年份和省份筛选，覆盖高考真题、名校联考、模拟调研、期末期中和月考。"},
+ {title:"高中数学同步卷、月考、期中期末与高考真题库",category:"月考试卷",province:"全国",subject:"数学",year:"2026",kind:"数学试卷目录",source:"极数派",url:"https://shuatiwang.com.cn/papers",detail:"按地区、年份、年级和类别查找数学试卷，页面展示月考、阶段测试、模拟卷与真题卷。"}
+];
+function renderPublicExamResources(q,cat,prov,sub,year){
+ const items=PUBLIC_EXAM_RESOURCES.filter(r=>{
+  const hay=[r.title,r.category,r.province,r.subject,r.year,r.kind,r.source,r.detail].join(" ").toLowerCase();
+  const regionOk=!prov||r.province==="全国"||r.province.split(/[、,，]/).includes(prov);
+  return (!q||hay.includes(q))&&(!cat||r.category===cat)&&regionOk&&(!sub||r.subject==="综合"||r.subject===sub)&&(!year||String(r.year)===year);
+ });
+ return '<div class="card"><div class="row between"><div><div class="eyebrow">OPEN WEB SOURCES · PUBLIC PAPERS</div><h3 style="margin:4px 0">公开试卷资源</h3></div><span class="pill">'+items.length+' 条资源入口</span></div><p class="sub">这些是已核对过的公开试卷页面或原卷PDF入口。点击后在原网站查看/下载；本站不擅自复制或托管第三方版权文件。</p>'+
+ (items.length?items.map(r=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(r.category)+'</span><span class="sub">'+esc(r.province)+' · '+esc(r.year)+'</span></div><h3>'+esc(r.title)+'</h3><p class="sub">'+esc(r.subject)+' · '+esc(r.kind)+' · 来源：'+esc(r.source)+'</p><p class="sub">'+esc(r.detail)+'</p><a class="btn primary" style="display:block;text-align:center;text-decoration:none" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">打开原卷 / 资源目录 ↗</a></article>').join(""):'<div class="empty">当前筛选条件下没有公开资源入口，试试清空部分筛选。')+'</div></div>';
+}
+
 function renderExamCenter(){
  const all=data.examPapers||[],q=($("examSearch")?.value||"").trim().toLowerCase(),cat=$("examCategory")?.value||"",prov=$("examProvince")?.value||"",sub=$("examSubjectFilter")?.value||"",year=$("examYearFilter")?.value||"";
  const filtered=all.filter(p=>{
   const hay=[p.title,p.subject,p.origin,p.category,p.province,p.year,p.grade,p.term,...(p.questions||[]).map(x=>x.q)].join(" ").toLowerCase();
   return (!q||hay.includes(q))&&(!cat||(p.category||"未分类")===cat)&&(!prov||(p.province||"全国")===prov)&&(!sub||(p.subject||"综合")===sub)&&(!year||String(p.year||"")===year);
  });
- $("examPaperCount").textContent=all.length+" 份试卷";
- $("examResultCount").textContent=filtered.length+" / "+all.length+" 份";
- $("examPaperList").innerHTML=filtered.length?filtered.map(p=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(p.category||"未分类")+'</span><span class="sub">'+esc(p.province||"全国")+' · '+esc(p.year||"年份未标")+'</span></div><h3>'+esc(p.title)+'</h3><p class="sub">'+esc(p.subject||"综合")+' · '+esc(p.grade||"年级未标")+' · '+esc(p.term||"考试场次未标")+'</p><p class="sub">'+(p.minutes||0)+' 分钟 · '+(p.questions||[]).length+' 题 · '+esc(p.origin||"自定义试卷")+'</p><div class="row"><button class="btn primary grow" onclick="startExam('+jsArg(p.id)+')">开始考试</button><button class="btn" onclick="deleteExam('+jsArg(p.id)+')">删除</button></div></article>').join(""):'<div class="empty">'+(all.length?'没有找到符合条件的试卷，试试清空筛选或更换关键词。':'当前还没有已收录试卷。可以先导入一份，目录不会用虚构试卷填充。')+'</div>';
+ const publicMatches=PUBLIC_EXAM_RESOURCES.filter(r=>{const hay=[r.title,r.category,r.province,r.subject,r.year,r.kind,r.source,r.detail].join(" ").toLowerCase();const regionOk=!prov||r.province==="全国"||r.province.split(/[、,，]/).includes(prov);return (!q||hay.includes(q))&&(!cat||r.category===cat)&&regionOk&&(!sub||r.subject==="综合"||r.subject===sub)&&(!year||String(r.year)===year);});
+ $("examPaperCount").textContent=all.length+" 份本地试卷 · "+PUBLIC_EXAM_RESOURCES.length+" 条公开入口";
+ $("examResultCount").textContent=filtered.length+" 份本地 / "+publicMatches.length+" 条公开资源";
+ $("examPaperList").innerHTML=renderPublicExamResources(q,cat,prov,sub,year)+(filtered.length?'<div class="head"><h2>我的本地试卷</h2><span class="sub">'+filtered.length+' 份</span></div>'+filtered.map(p=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(p.category||"未分类")+'</span><span class="sub">'+esc(p.province||"全国")+' · '+esc(p.year||"年份未标")+'</span></div><h3>'+esc(p.title)+'</h3><p class="sub">'+esc(p.subject||"综合")+' · '+esc(p.grade||"年级未标")+' · '+esc(p.term||"考试场次未标")+'</p><p class="sub">'+(p.minutes||0)+' 分钟 · '+(p.questions||[]).length+' 题 · '+esc(p.origin||"自定义试卷")+'</p><div class="row"><button class="btn primary grow" onclick="startExam('+jsArg(p.id)+')">开始考试</button><button class="btn" onclick="deleteExam('+jsArg(p.id)+')">删除</button></div></article>').join(""):'<div class="empty">当前筛选条件下没有本地导入的试卷。</div>');
 }
 function openGenerateExam(){
  openModal("原创组卷",'<label class="sub">试卷名称</label><input class="field" id="egTitle" value="原创模拟试卷"><label class="sub">学科范围</label><select class="field" id="egSubject"><option>全部</option>'+Object.keys(CURRICULUM).map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">题目数量</label><select class="field" id="egCount"><option value="10">10 题</option><option value="20">20 题</option><option value="30">30 题</option><option value="50">50 题</option></select><label class="sub">考试时长</label><select class="field" id="egMinutes"><option value="20">20 分钟</option><option value="40" selected>40 分钟</option><option value="60">60 分钟</option><option value="90">90 分钟</option><option value="120">120 分钟</option></select><button class="btn primary" style="width:100%;margin-top:10px" onclick="generateExam()">生成并保存试卷</button><p class="sub">从现有课程题库抽题并随机排序；这是本应用生成的练习卷，不冒充真实出版试卷。</p>');
