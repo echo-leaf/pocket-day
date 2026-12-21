@@ -15193,6 +15193,673 @@ const VOCAB_EXTRA = [
     "example": "She bought a ball of wool yarn.",
     "translation": "她买了一团羊毛线。",
     "note": "yarn可指纱线，也可在口语中指故事；spin a yarn表示讲故事。"
-  }
+  },
+{
+  "word": "eager",
+  "phonetic": "/ˈiːɡə(r)/",
+  "pos": "adj.",
+  "meaning": "热切的；渴望的",
+  "forms": "eagerly adv. 热切地；eagerness n. 渴望",
+  "family": [
+    "eagerly adv. 热切地；eagerness n. 渴望"
+  ],
+  "collocations": [
+    "be eager to do",
+    "be eager for",
+    "an eager learner"
+  ],
+  "example": "She is eager to learn new skills.",
+  "translation": "她渴望学习新技能。",
+  "note": "be eager to do sth.表示迫切想做某事。",
+  "collocationTranslations": [
+    "渴望做某事",
+    "渴望得到……",
+    "积极好学的人"
+  ]
+},
+{
+  "word": "earn",
+  "phonetic": "/ɜːn/",
+  "pos": "v.",
+  "meaning": "挣得；赢得；获得",
+  "forms": "earns · earned · earning；earnings n. 收入",
+  "family": [
+    "earns · earned · earning；earnings n. 收入"
+  ],
+  "collocations": [
+    "earn money",
+    "earn a living",
+    "earn respect"
+  ],
+  "example": "He works hard to earn a living.",
+  "translation": "他努力工作以谋生。",
+  "note": "earn强调通过劳动或行为获得；earn respect表示赢得尊重。",
+  "collocationTranslations": [
+    "挣钱",
+    "谋生",
+    "赢得尊重"
+  ]
+},
+{
+  "word": "effort",
+  "phonetic": "/ˈefət/",
+  "pos": "n.",
+  "meaning": "努力；费力的事",
+  "forms": "effortless adj. 不费力的；effortlessly adv. 轻松地",
+  "family": [
+    "effortless adj. 不费力的；effortlessly adv. 轻松地"
+  ],
+  "collocations": [
+    "make an effort",
+    "put effort into",
+    "with little effort"
+  ],
+  "example": "Learning a language takes time and effort.",
+  "translation": "学习一门语言需要时间和努力。",
+  "note": "effort通常作可数或不可数名词；make an effort to do表示努力做。",
+  "collocationTranslations": [
+    "作出努力",
+    "把精力投入……",
+    "毫不费力地"
+  ]
+},
+{
+  "word": "elderly",
+  "phonetic": "/ˈeldəli/",
+  "pos": "adj.",
+  "meaning": "年长的；上了年纪的",
+  "forms": "elder n./adj. 长者；年长的；elderly people 老年人",
+  "family": [
+    "elder n./adj. 长者；年长的；elderly people 老年人"
+  ],
+  "collocations": [
+    "elderly people",
+    "an elderly woman",
+    "care for the elderly"
+  ],
+  "example": "The bus offers special seats for elderly passengers.",
+  "translation": "这辆公交车为年长乘客提供专座。",
+  "note": "elderly比old更委婉，常用于描述老年人。",
+  "collocationTranslations": [
+    "老年人",
+    "一位年长的女士",
+    "照顾老年人"
+  ]
+},
+{
+  "word": "elect",
+  "phonetic": "/ɪˈlekt/",
+  "pos": "v.",
+  "meaning": "选举；选择",
+  "forms": "election n. 选举；electoral adj. 选举的；elected adj. 当选的",
+  "family": [
+    "election n. 选举；electoral adj. 选举的；elected adj. 当选的"
+  ],
+  "collocations": [
+    "elect a president",
+    "be elected",
+    "election campaign"
+  ],
+  "example": "The committee elected her chairperson.",
+  "translation": "委员会选举她担任主席。",
+  "note": "elect通常指通过投票选出；be elected as/to表示当选。",
+  "collocationTranslations": [
+    "选举总统",
+    "当选",
+    "竞选活动"
+  ]
+},
+{
+  "word": "element",
+  "phonetic": "/ˈelɪmənt/",
+  "pos": "n.",
+  "meaning": "元素；要素；成分",
+  "forms": "elemental adj. 基本的；elementary adj. 基础的",
+  "family": [
+    "elemental adj. 基本的；elementary adj. 基础的"
+  ],
+  "collocations": [
+    "chemical element",
+    "key element",
+    "elements of success"
+  ],
+  "example": "Trust is an important element of friendship.",
+  "translation": "信任是友谊的重要组成部分。",
+  "note": "element可指化学元素，也可指构成整体的基本要素。",
+  "collocationTranslations": [
+    "化学元素",
+    "关键要素",
+    "成功的基本因素"
+  ]
+},
+{
+  "word": "eliminate",
+  "phonetic": "/ɪˈlɪmɪneɪt/",
+  "pos": "v.",
+  "meaning": "消除；排除；淘汰",
+  "forms": "elimination n. 消除；淘汰；eliminator n. 淘汰者/装置",
+  "family": [
+    "elimination n. 消除；淘汰；eliminator n. 淘汰者/装置"
+  ],
+  "collocations": [
+    "eliminate errors",
+    "eliminate the risk",
+    "be eliminated"
+  ],
+  "example": "We need to eliminate unnecessary steps.",
+  "translation": "我们需要删去不必要的步骤。",
+  "note": "eliminate常用于问题、风险、错误或竞赛淘汰语境。",
+  "collocationTranslations": [
+    "消除错误",
+    "消除风险",
+    "被淘汰"
+  ]
+},
+{
+  "word": "emerge",
+  "phonetic": "/ɪˈmɜːdʒ/",
+  "pos": "v.",
+  "meaning": "出现；显现；浮现",
+  "forms": "emergence n. 出现；emerging adj. 新兴的",
+  "family": [
+    "emergence n. 出现；emerging adj. 新兴的"
+  ],
+  "collocations": [
+    "emerge from",
+    "emerge as",
+    "new problems emerge"
+  ],
+  "example": "New evidence emerged during the investigation.",
+  "translation": "调查过程中出现了新的证据。",
+  "note": "emerge是不及物动词，常与from或as搭配。",
+  "collocationTranslations": [
+    "从……中出现",
+    "作为……出现",
+    "新问题出现"
+  ]
+},
+{
+  "word": "emotion",
+  "phonetic": "/ɪˈməʊʃn/",
+  "pos": "n.",
+  "meaning": "情感；情绪",
+  "forms": "emotional adj. 情绪的；emotionally adv. 情绪上",
+  "family": [
+    "emotional adj. 情绪的；emotionally adv. 情绪上"
+  ],
+  "collocations": [
+    "strong emotion",
+    "control one's emotions",
+    "emotional support"
+  ],
+  "example": "Music can express emotion without words.",
+  "translation": "音乐可以不借助语言表达情感。",
+  "note": "emotion偏向具体情感；emotion常用复数表示多种情绪。",
+  "collocationTranslations": [
+    "强烈的情感",
+    "控制自己的情绪",
+    "情感支持"
+  ]
+},
+{
+  "word": "encourage",
+  "phonetic": "/ɪnˈkʌrɪdʒ/",
+  "pos": "v.",
+  "meaning": "鼓励；支持；促进",
+  "forms": "encouragement n. 鼓励；encouraging adj. 令人鼓舞的",
+  "family": [
+    "encouragement n. 鼓励；encouraging adj. 令人鼓舞的"
+  ],
+  "collocations": [
+    "encourage sb. to do",
+    "encourage the use of",
+    "feel encouraged"
+  ],
+  "example": "My parents encourage me to read every day.",
+  "translation": "父母鼓励我每天阅读。",
+  "note": "encourage sb. to do sth.；其反义词discourage表示劝阻。",
+  "collocationTranslations": [
+    "鼓励某人做某事",
+    "鼓励使用……",
+    "受到鼓舞"
+  ]
+},
+{
+  "word": "engage",
+  "phonetic": "/ɪnˈɡeɪdʒ/",
+  "pos": "v.",
+  "meaning": "参加；从事；吸引；雇用",
+  "forms": "engagement n. 参与；订婚；engaged adj. 忙于的",
+  "family": [
+    "engagement n. 参与；订婚；engaged adj. 忙于的"
+  ],
+  "collocations": [
+    "engage in",
+    "be engaged in",
+    "engage the audience"
+  ],
+  "example": "Students should engage in class discussions.",
+  "translation": "学生应该参与课堂讨论。",
+  "note": "engage in sth.表示参加或从事；be engaged to sb.表示与某人订婚。",
+  "collocationTranslations": [
+    "参与……",
+    "忙于……",
+    "吸引观众"
+  ]
+},
+{
+  "word": "enhance",
+  "phonetic": "/ɪnˈhɑːns/",
+  "pos": "v.",
+  "meaning": "提高；增强；改善",
+  "forms": "enhancement n. 提高；enhanced adj. 增强的",
+  "family": [
+    "enhancement n. 提高；enhanced adj. 增强的"
+  ],
+  "collocations": [
+    "enhance skills",
+    "enhance efficiency",
+    "enhance the quality of"
+  ],
+  "example": "Regular practice can enhance your speaking skills.",
+  "translation": "经常练习可以提高你的口语能力。",
+  "note": "enhance多用于能力、质量、效果或价值的提升。",
+  "collocationTranslations": [
+    "提高技能",
+    "提高效率",
+    "提升……的质量"
+  ]
+},
+{
+  "word": "enormous",
+  "phonetic": "/ɪˈnɔːməs/",
+  "pos": "adj.",
+  "meaning": "巨大的；极大的",
+  "forms": "enormously adv. 极其；enormity n. 巨大",
+  "family": [
+    "enormously adv. 极其；enormity n. 巨大"
+  ],
+  "collocations": [
+    "enormous amount",
+    "enormous pressure",
+    "enormous success"
+  ],
+  "example": "The project requires an enormous amount of time.",
+  "translation": "这个项目需要大量时间。",
+  "note": "enormous强调规模或程度很大，常修饰amount、pressure等。",
+  "collocationTranslations": [
+    "大量",
+    "巨大的压力",
+    "巨大的成功"
+  ]
+},
+{
+  "word": "ensure",
+  "phonetic": "/ɪnˈʃʊə(r)/",
+  "pos": "v.",
+  "meaning": "确保；保证",
+  "forms": "ensured · ensuring；ensurement较少用",
+  "family": [
+    "ensured · ensuring；ensurement较少用"
+  ],
+  "collocations": [
+    "ensure safety",
+    "ensure that",
+    "ensure success"
+  ],
+  "example": "Please ensure that all doors are closed.",
+  "translation": "请确保所有门都关好了。",
+  "note": "ensure后可接名词或that从句；不要与insure（投保）混淆。",
+  "collocationTranslations": [
+    "确保安全",
+    "确保……",
+    "保证成功"
+  ]
+},
+{
+  "word": "establish",
+  "phonetic": "/ɪˈstæblɪʃ/",
+  "pos": "v.",
+  "meaning": "建立；确立；证实",
+  "forms": "establishment n. 建立；established adj. 已确立的",
+  "family": [
+    "establishment n. 建立；established adj. 已确立的"
+  ],
+  "collocations": [
+    "establish a company",
+    "establish a relationship",
+    "establish the facts"
+  ],
+  "example": "The two countries established diplomatic relations.",
+  "translation": "两国建立了外交关系。",
+  "note": "establish可表示建立制度、关系，也可表示证实事实。",
+  "collocationTranslations": [
+    "创办公司",
+    "建立关系",
+    "查明事实"
+  ]
+},
+{
+  "word": "evaluate",
+  "phonetic": "/ɪˈvæljueɪt/",
+  "pos": "v.",
+  "meaning": "评价；评估",
+  "forms": "evaluation n. 评价；evaluator n. 评价者",
+  "family": [
+    "evaluation n. 评价；evaluator n. 评价者"
+  ],
+  "collocations": [
+    "evaluate performance",
+    "evaluate the results",
+    "evaluate carefully"
+  ],
+  "example": "We need to evaluate the results carefully.",
+  "translation": "我们需要仔细评估结果。",
+  "note": "evaluate强调依据标准作判断；evaluation为名词。",
+  "collocationTranslations": [
+    "评估表现",
+    "评估结果",
+    "仔细评价"
+  ]
+},
+{
+  "word": "evidence",
+  "phonetic": "/ˈevɪdəns/",
+  "pos": "n.",
+  "meaning": "证据；证明；迹象",
+  "forms": "evident adj. 明显的；evidently adv. 显然",
+  "family": [
+    "evident adj. 明显的；evidently adv. 显然"
+  ],
+  "collocations": [
+    "strong evidence",
+    "evidence of",
+    "provide evidence"
+  ],
+  "example": "There is no evidence that he broke the rule.",
+  "translation": "没有证据表明他违反了规定。",
+  "note": "evidence通常作不可数名词；表示一条证据可说a piece of evidence。",
+  "collocationTranslations": [
+    "有力证据",
+    "……的迹象",
+    "提供证据"
+  ]
+},
+{
+  "word": "expand",
+  "phonetic": "/ɪkˈspænd/",
+  "pos": "v.",
+  "meaning": "扩大；扩展；膨胀",
+  "forms": "expansion n. 扩大；expanded adj. 扩展的",
+  "family": [
+    "expansion n. 扩大；expanded adj. 扩展的"
+  ],
+  "collocations": [
+    "expand a business",
+    "expand rapidly",
+    "expand on an idea"
+  ],
+  "example": "The company plans to expand its business overseas.",
+  "translation": "这家公司计划将业务扩展到海外。",
+  "note": "expand可指规模扩大，也可指详细阐述；expand on表示进一步说明。",
+  "collocationTranslations": [
+    "扩大业务",
+    "迅速扩张",
+    "进一步阐述一个想法"
+  ]
+},
+{
+  "word": "experiment",
+  "phonetic": "/ɪkˈsperɪmənt/",
+  "pos": "n./v.",
+  "meaning": "实验；试验；尝试",
+  "forms": "experimental adj. 实验的；experimentally adv. 通过实验",
+  "family": [
+    "experimental adj. 实验的；experimentally adv. 通过实验"
+  ],
+  "collocations": [
+    "do an experiment",
+    "carry out an experiment",
+    "experiment with"
+  ],
+  "example": "The students carried out an experiment in the lab.",
+  "translation": "学生们在实验室里做了一项实验。",
+  "note": "experiment作名词常与do/carry out搭配；作动词常用experiment with。",
+  "collocationTranslations": [
+    "做实验",
+    "进行实验",
+    "用……做试验"
+  ]
+},
+{
+  "word": "explore",
+  "phonetic": "/ɪkˈsplɔː(r)/",
+  "pos": "v.",
+  "meaning": "探索；探究；考察",
+  "forms": "exploration n. 探索；explorer n. 探险者；exploratory adj. 探索性的",
+  "family": [
+    "exploration n. 探索；explorer n. 探险者；exploratory adj. 探索性的"
+  ],
+  "collocations": [
+    "explore space",
+    "explore a problem",
+    "explore the possibility"
+  ],
+  "example": "Scientists are exploring new ways to store energy.",
+  "translation": "科学家正在探索储存能源的新方法。",
+  "note": "explore既可指实地探索，也可指研究问题或可能性。",
+  "collocationTranslations": [
+    "探索太空",
+    "探究问题",
+    "探索这种可能性"
+  ]
+},
+{
+  "word": "factor",
+  "phonetic": "/ˈfæktə(r)/",
+  "pos": "n.",
+  "meaning": "因素；要素；系数",
+  "forms": "factorial adj./n. 阶乘的/阶乘；factorization n. 因式分解",
+  "family": [
+    "factorial adj./n. 阶乘的/阶乘；factorization n. 因式分解"
+  ],
+  "collocations": [
+    "key factor",
+    "factor in",
+    "a major factor"
+  ],
+  "example": "Cost is an important factor in our decision.",
+  "translation": "成本是我们作出决定时的重要因素。",
+  "note": "factor in表示把某因素考虑在内；数学中factor也可指因子。",
+  "collocationTranslations": [
+    "关键因素",
+    "把……考虑进去",
+    "主要因素"
+  ]
+},
+{
+  "word": "feature",
+  "phonetic": "/ˈfiːtʃə(r)/",
+  "pos": "n./v.",
+  "meaning": "特征；特点；以……为特色",
+  "forms": "featured adj. 作为特色的；featureless adj. 无特色的",
+  "family": [
+    "featured adj. 作为特色的；featureless adj. 无特色的"
+  ],
+  "collocations": [
+    "main feature",
+    "special feature",
+    "feature in"
+  ],
+  "example": "The phone has several useful features.",
+  "translation": "这部手机有几个实用功能。",
+  "note": "feature作动词可表示以……为特色或由……主演。",
+  "collocationTranslations": [
+    "主要特征",
+    "特殊功能",
+    "在……中担任重要角色"
+  ]
+},
+{
+  "word": "flexible",
+  "phonetic": "/ˈfleksəbl/",
+  "pos": "adj.",
+  "meaning": "灵活的；柔韧的；可变通的",
+  "forms": "flexibility n. 灵活性；flexibly adv. 灵活地；inflexible adj. 不灵活的",
+  "family": [
+    "flexibility n. 灵活性；flexibly adv. 灵活地；inflexible adj. 不灵活的"
+  ],
+  "collocations": [
+    "flexible schedule",
+    "flexible approach",
+    "be flexible about"
+  ],
+  "example": "A flexible schedule helps students manage their time.",
+  "translation": "灵活的时间安排有助于学生管理时间。",
+  "note": "flexible可描述时间、方法，也可描述材料的柔韧性。",
+  "collocationTranslations": [
+    "灵活的日程",
+    "灵活的方法",
+    "对……灵活处理"
+  ]
+},
+{
+  "word": "focus",
+  "phonetic": "/ˈfəʊkəs/",
+  "pos": "n./v.",
+  "meaning": "焦点；重点；集中注意力",
+  "forms": "focuses · focused/focussed · focusing/focussing；focused adj. 专注的",
+  "family": [
+    "focuses · focused/focussed · focusing/focussing；focused adj. 专注的"
+  ],
+  "collocations": [
+    "focus on",
+    "the focus of",
+    "bring sth into focus"
+  ],
+  "example": "Try to focus on one task at a time.",
+  "translation": "尽量一次专注于一项任务。",
+  "note": "focus on后接名词或动名词；注意名词复数为focuses。",
+  "collocationTranslations": [
+    "专注于……",
+    "……的重点",
+    "使……清晰"
+  ]
+},
+{
+  "word": "frequent",
+  "phonetic": "/ˈfriːkwənt/",
+  "pos": "adj.",
+  "meaning": "频繁的；经常发生的",
+  "forms": "frequently adv. 经常地；frequency n. 频率",
+  "family": [
+    "frequently adv. 经常地；frequency n. 频率"
+  ],
+  "collocations": [
+    "frequent visits",
+    "frequent changes",
+    "a frequent visitor"
+  ],
+  "example": "Frequent practice improves pronunciation.",
+  "translation": "经常练习能改善发音。",
+  "note": "frequent作形容词，frequently作副词；frequency也可表示物理频率。",
+  "collocationTranslations": [
+    "频繁拜访",
+    "频繁变化",
+    "常客"
+  ]
+},
+{
+  "word": "function",
+  "phonetic": "/ˈfʌŋkʃn/",
+  "pos": "n./v.",
+  "meaning": "功能；作用；运转；起作用",
+  "forms": "functional adj. 功能性的；functionality n. 功能；functioning n. 运作",
+  "family": [
+    "functional adj. 功能性的；functionality n. 功能；functioning n. 运作"
+  ],
+  "collocations": [
+    "main function",
+    "function as",
+    "perform a function"
+  ],
+  "example": "The heart functions as a pump.",
+  "translation": "心脏起到泵的作用。",
+  "note": "function as表示起……作用；数学中function指函数。",
+  "collocationTranslations": [
+    "主要功能",
+    "充当……",
+    "发挥作用"
+  ]
+},
+{
+  "word": "fundamental",
+  "phonetic": "/ˌfʌndəˈmentl/",
+  "pos": "adj./n.",
+  "meaning": "基本的；根本的；基本原理",
+  "forms": "fundamentally adv. 根本上；fundamentals n. 基本原理",
+  "family": [
+    "fundamentally adv. 根本上；fundamentals n. 基本原理"
+  ],
+  "collocations": [
+    "fundamental principle",
+    "fundamental change",
+    "the fundamentals of"
+  ],
+  "example": "Trust is fundamental to a good relationship.",
+  "translation": "信任是良好关系的基础。",
+  "note": "fundamental强调构成基础或本质的重要性。",
+  "collocationTranslations": [
+    "基本原理",
+    "根本变化",
+    "……的基本知识"
+  ]
+},
+{
+  "word": "gain",
+  "phonetic": "/ɡeɪn/",
+  "pos": "v./n.",
+  "meaning": "获得；增加；收益",
+  "forms": "gains · gained · gaining；gainful adj. 有收益的",
+  "family": [
+    "gains · gained · gaining；gainful adj. 有收益的"
+  ],
+  "collocations": [
+    "gain experience",
+    "gain weight",
+    "gain access to"
+  ],
+  "example": "You can gain valuable experience from volunteering.",
+  "translation": "你可以从志愿活动中获得宝贵经验。",
+  "note": "gain常指逐渐获得；gain access to表示获得使用或进入的机会。",
+  "collocationTranslations": [
+    "获得经验",
+    "体重增加",
+    "获得……的使用权"
+  ]
+},
+{
+  "word": "generate",
+  "phonetic": "/ˈdʒenəreɪt/",
+  "pos": "v.",
+  "meaning": "产生；引起；发电",
+  "forms": "generation n. 产生；一代；generator n. 发电机；generative adj. 生成的",
+  "family": [
+    "generation n. 产生；一代；generator n. 发电机；generative adj. 生成的"
+  ],
+  "collocations": [
+    "generate electricity",
+    "generate ideas",
+    "generate income"
+  ],
+  "example": "Wind turbines generate electricity.",
+  "translation": "风力涡轮机发电。",
+  "note": "generate常用于能量、想法、收入或结果的产生。",
+  "collocationTranslations": [
+    "发电",
+    "产生想法",
+    "创造收入"
+  ]
+}
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
