@@ -273,5 +273,484 @@ VOCAB_EXTRA.push(
 {"word":"effective","phonetic":"/ɪˈfektɪv/","pos":"adj.","meaning":"有效的；生效的","forms":"more effective · most effective","family":["effect n. 影响","effectively adv. 有效地","effectiveness n. 有效性"],"collocations":["an effective method","be effective in","take effective action"],"example":"Regular practice is an effective way to improve pronunciation.","translation":"定期练习是改善发音的有效方法。","note":"effective表示能产生预期效果；efficient强调效率高、少浪费。"},
 {"word":"elderly","phonetic":"/ˈeldəli/","pos":"adj.","meaning":"年长的；上了年纪的","forms":"无常用比较级","family":["elder adj./n. 年长的","old adj. 年老的"],"collocations":["elderly people","care for the elderly","an elderly neighbour"],"example":"The community provides meals for elderly people.","translation":"社区为老年人提供餐食。","note":"the elderly表示老年人这一群体；通常比old people更委婉。"}
 );
-VOCAB_EXTRA.push(...[{"word":"enable","phonetic":"/ɪˈneɪbəl/","pos":"v.","meaning":"使能够；使成为可能","forms":"enables · enabled · enabling；enablement n.","family":["able adj. 能够的","ability n. 能力"],"collocations":["enable sb. to do sth.","enable access to","be enabled by"],"collocationTranslations":["使某人能够做某事","使能够访问……","由……促成"],"example":"The new app enables students to review words every day.","translation":"这款新应用使学生能够每天复习单词。","note":"enable强调提供条件或能力；allow强调允许。"},{"word":"end","phonetic":"/end/","pos":"n./v.","meaning":"结束；末端；终止","forms":"ends · ended · ending；endless adj.","family":["ending n. 结尾","endless adj. 无尽的"],"collocations":["come to an end","end up doing sth.","put an end to"],"collocationTranslations":["结束；告终","最终做了某事","结束；终止"],"example":"The meeting came to an end at noon.","translation":"会议在中午结束。","note":"come to an end强调结束；end up后常接doing。"},{"word":"engage","phonetic":"/ɪnˈɡeɪdʒ/","pos":"v.","meaning":"参加；使参与；吸引；雇用","forms":"engages · engaged · engaging；engagement n.","family":["engaged adj. 忙于的","engagement n. 参与"],"collocations":["engage in sth.","engage sb. in conversation","be engaged in"],"collocationTranslations":["参加；从事某事","与某人交谈","忙于；从事"],"example":"Students should engage in classroom discussions.","translation":"学生应该参与课堂讨论。","note":"engage in后接名词或动名词；be engaged in表示忙于。"},{"word":"engine","phonetic":"/ˈendʒɪn/","pos":"n.","meaning":"发动机；引擎；火车头","forms":"复数 engines","family":["engineer n. 工程师","engineering n. 工程学"],"collocations":["a car engine","engine failure","steam engine"],"collocationTranslations":["汽车发动机","发动机故障","蒸汽机"],"example":"The car engine stopped suddenly.","translation":"汽车发动机突然熄火了。","note":"engine通常指提供动力的机器；engineer指工程师。"},{"word":"enjoy","phonetic":"/ɪnˈdʒɔɪ/","pos":"v.","meaning":"喜欢；享受","forms":"enjoys · enjoyed · enjoying；enjoyable adj.","family":["enjoyment n. 享受","enjoyable adj. 令人愉快的"],"collocations":["enjoy doing sth.","enjoy oneself","enjoy great success"],"collocationTranslations":["喜欢做某事","玩得开心","取得巨大成功"],"example":"I enjoy reading English stories aloud.","translation":"我喜欢大声朗读英语故事。","note":"enjoy后接名词或doing，不接to do。"},{"word":"enormous","phonetic":"/ɪˈnɔːməs/","pos":"adj.","meaning":"巨大的；庞大的","forms":"more enormous · most enormous","family":["enormously adv. 极其","enormity n. 巨大"],"collocations":["an enormous amount of","enormous pressure","enormous success"],"collocationTranslations":["大量的","巨大的压力","巨大的成功"],"example":"The project requires an enormous amount of time.","translation":"这个项目需要大量时间。","note":"enormous强调规模或程度很大；amount后接不可数名词。"},{"word":"ensure","phonetic":"/ɪnˈʃʊə(r)/","pos":"v.","meaning":"确保；保证","forms":"ensures · ensured · ensuring","family":["sure adj. 确信的","assure v. 向……保证"],"collocations":["ensure safety","ensure that...","ensure success"],"collocationTranslations":["确保安全","确保……","保证成功"],"example":"Please check the details to ensure that everything is correct.","translation":"请检查细节，确保一切正确。","note":"ensure后可接名词或that从句；assure常接人作宾语。"},{"word":"enter","phonetic":"/ˈentə(r)/","pos":"v.","meaning":"进入；参加；登记","forms":"enters · entered · entering；entry n.","family":["entrance n. 入口","entry n. 进入"],"collocations":["enter a room","enter a competition","enter into an agreement"],"collocationTranslations":["进入房间","参加比赛","达成协议"],"example":"Please knock before you enter the room.","translation":"进入房间前请先敲门。","note":"enter是及物动词，表示进入某地时通常不加into。"},{"word":"entire","phonetic":"/ɪnˈtaɪə(r)/","pos":"adj.","meaning":"全部的；整个的","forms":"entirely adv. 完全地","family":["entirely adv. 完全地","whole adj. 整个的"],"collocations":["the entire world","an entire day","entirely different"],"collocationTranslations":["全世界","一整天","完全不同"],"example":"It took me the entire afternoon to finish the task.","translation":"我花了整个下午才完成这项任务。","note":"entire强调完整的整体；entirely是副词。"},{"word":"equipment","phonetic":"/ɪˈkwɪpmənt/","pos":"n.","meaning":"设备；装备","forms":"不可数名词；a piece of equipment","family":["equip v. 装备","equipped adj. 配备的"],"collocations":["sports equipment","laboratory equipment","a piece of equipment"],"collocationTranslations":["体育器材","实验室设备","一件设备"],"example":"The school bought new sports equipment.","translation":"学校购买了新的体育器材。","note":"equipment通常不可数，不说equipments。"},{"word":"escape","phonetic":"/ɪˈskeɪp/","pos":"v./n.","meaning":"逃脱；逃避；逃跑","forms":"escapes · escaped · escaping；escapee n.","family":["escapee n. 逃脱者"],"collocations":["escape from","escape doing sth.","have a narrow escape"],"collocationTranslations":["从……逃脱","避免做某事","九死一生；险些遇难"],"example":"The bird escaped from its cage.","translation":"那只鸟从笼子里逃了出来。","note":"escape from后接地点或处境；escape doing表示逃过某事。"},{"word":"establish","phonetic":"/ɪˈstæblɪʃ/","pos":"v.","meaning":"建立；确立；证实","forms":"establishes · established · establishing；establishment n.","family":["establishment n. 建立","established adj. 已确立的"],"collocations":["establish a school","establish a connection","establish the truth"],"collocationTranslations":["建立一所学校","建立联系","查明真相"],"example":"The two countries established diplomatic relations.","translation":"两国建立了外交关系。","note":"establish强调正式建立或确立；set up也可表示建立。"},{"word":"estimate","phonetic":"/ˈestɪmeɪt/","pos":"v./n.","meaning":"估计；估算；估价","forms":"estimates · estimated · estimating；estimation n.","family":["estimation n. 估计","overestimate v. 高估","underestimate v. 低估"],"collocations":["estimate the cost","be estimated to be","a rough estimate"],"collocationTranslations":["估算成本","据估计是","粗略估计"],"example":"Experts estimate that the work will take two weeks.","translation":"专家估计这项工作需要两周。","note":"estimate可作动词或名词；rough estimate表示粗略估计。"},{"word":"event","phonetic":"/ɪˈvent/","pos":"n.","meaning":"事件；活动；比赛项目","forms":"复数 events","family":["eventful adj. 多事的","eventually adv. 最终"],"collocations":["in the event of","a major event","sports event"],"collocationTranslations":["如果发生……；万一","重大事件","体育赛事"],"example":"The school will hold a sports event next Friday.","translation":"学校将在下周五举行体育活动。","note":"event可指重要事件或安排好的活动。"},{"word":"evidence","phonetic":"/ˈevɪdəns/","pos":"n.","meaning":"证据；证明；迹象","forms":"通常不可数；a piece of evidence","family":["evident adj. 明显的","evidently adv. 显然"],"collocations":["evidence of","provide evidence","there is no evidence that"],"collocationTranslations":["……的证据","提供证据","没有证据表明……"],"example":"There is strong evidence that exercise improves sleep.","translation":"有充分证据表明运动能改善睡眠。","note":"evidence通常不可数；不能说an evidence。"},{"word":"exact","phonetic":"/ɪɡˈzækt/","pos":"adj.","meaning":"准确的；精确的；确切的","forms":"exactly adv. 确切地；exactness n.","family":["exactly adv. 确切地","inexact adj. 不精确的"],"collocations":["the exact time","exact information","to be exact"],"collocationTranslations":["确切时间","准确的信息","确切地说"],"example":"Do you know the exact address of the museum?","translation":"你知道博物馆的确切地址吗？","note":"exact强调准确无误；exactly常用于强调“正是、恰好”。"},{"word":"examine","phonetic":"/ɪɡˈzæmɪn/","pos":"v.","meaning":"检查；审查；考查；考试","forms":"examines · examined · examining；examination n.","family":["examination n. 检查","examiner n. 主考人"],"collocations":["examine a patient","examine the evidence","closely examine"],"collocationTranslations":["检查病人","审查证据","仔细检查"],"example":"The doctor examined my eyes carefully.","translation":"医生仔细检查了我的眼睛。","note":"examine强调仔细检查或考查；exam是examination的常用简称。"},{"word":"example","phonetic":"/ɪɡˈzɑːmpəl/","pos":"n.","meaning":"例子；榜样","forms":"复数 examples","family":["exemplary adj. 可作榜样的","exemplify v. 举例说明"],"collocations":["for example","set an example","follow one's example"],"collocationTranslations":["例如","树立榜样","以某人为榜样"],"example":"My teacher set a good example for us.","translation":"老师为我们树立了好榜样。","note":"for example用于举例；such as后通常接名词或短语。"},{"word":"excellent","phonetic":"/ˈeksələnt/","pos":"adj.","meaning":"优秀的；极好的","forms":"more excellent（少用）","family":["excellence n. 卓越","excel v. 胜过"],"collocations":["excellent performance","excellent condition","an excellent idea"],"collocationTranslations":["出色的表现","状况极好","绝妙的主意"],"example":"She gave an excellent answer to the question.","translation":"她对这个问题给出了极好的回答。","note":"excellent是形容词；excellence是名词。"},{"word":"except","phonetic":"/ɪkˈsept/","pos":"prep./conj./v.","meaning":"除……之外；不包括；反对","forms":"excepts · excepted · excepting；exception n.","family":["exception n. 例外","exceptional adj. 杰出的"],"collocations":["except for","except that","with the exception of"],"collocationTranslations":["除……之外（整体中有局部例外）","只是；若不是","除了……之外"],"example":"Everyone was there except Tom.","translation":"除了汤姆，大家都在那里。","note":"except表示排除；besides表示除此之外还包括。"},{"word":"exchange","phonetic":"/ɪksˈtʃeɪndʒ/","pos":"n./v.","meaning":"交换；交流；兑换","forms":"exchanges · exchanged · exchanging","family":["exchangeable adj. 可交换的"],"collocations":["exchange A for B","exchange ideas","in exchange for"],"collocationTranslations":["用A换B","交流想法","作为交换"],"example":"The students exchanged ideas about the book.","translation":"学生们交流了对这本书的看法。","note":"exchange A for B表示用A换B；exchange ideas表示交流想法。"},{"word":"excite","phonetic":"/ɪkˈsaɪt/","pos":"v.","meaning":"使兴奋；使激动；引起","forms":"excites · excited · exciting；excitement n.","family":["excited adj. 感到兴奋的","exciting adj. 令人兴奋的","excitement n. 兴奋"],"collocations":["excite interest","be excited about","an exciting game"],"collocationTranslations":["激起兴趣","对……感到兴奋","一场令人兴奋的比赛"],"example":"The news excited great interest among students.","translation":"这条消息引起了学生们极大的兴趣。","note":"excited描述人的感受；exciting描述事物令人兴奋。"},{"word":"exercise","phonetic":"/ˈeksəsaɪz/","pos":"n./v.","meaning":"锻炼；练习；运动；行使","forms":"exercises · exercised · exercising","family":["exerciser n. 锻炼者","exerciseable（少用）"],"collocations":["take exercise","do exercise","exercise one's right"],"collocationTranslations":["锻炼身体","做练习；进行锻炼","行使某人的权利"],"example":"Regular exercise is good for your health.","translation":"规律锻炼有益健康。","note":"exercise作“锻炼”时常不可数；作“练习题”时可数。"},{"word":"exist","phonetic":"/ɪɡˈzɪst/","pos":"v.","meaning":"存在；生存","forms":"exists · existed · existing；existence n.","family":["existence n. 存在","existing adj. 现存的"],"collocations":["exist in nature","exist between","come into existence"],"collocationTranslations":["存在于自然界","存在于……之间","产生；开始存在"],"example":"Life cannot exist without water.","translation":"没有水，生命就无法存在。","note":"exist通常不用于进行时；不能说exist somebody。"},{"word":"expand","phonetic":"/ɪkˈspænd/","pos":"v.","meaning":"扩大；扩展；膨胀","forms":"expands · expanded · expanding；expansion n.","family":["expansion n. 扩大","expansive adj. 广阔的"],"collocations":["expand a business","expand on an idea","expand rapidly"],"collocationTranslations":["扩大业务","详细阐述一个想法","迅速扩张"],"example":"The company plans to expand its business overseas.","translation":"这家公司计划把业务扩展到海外。","note":"expand on/upon表示进一步阐述。"},{"word":"expect","phonetic":"/ɪkˈspekt/","pos":"v.","meaning":"期待；预料；要求","forms":"expects · expected · expecting；expectation n.","family":["expectation n. 期待","unexpected adj. 意外的"],"collocations":["expect sb. to do sth.","expect that...","as expected"],"collocationTranslations":["期待某人做某事","预料……","正如所料"],"example":"We expect everyone to arrive on time.","translation":"我们希望每个人都准时到达。","note":"expect sb. to do表示期待某人做某事；hope后通常不直接接宾语＋to do。"},{"word":"experience","phonetic":"/ɪkˈspɪəriəns/","pos":"n./v.","meaning":"经验；经历；体验","forms":"experiences · experienced · experiencing","family":["experienced adj. 有经验的","inexperienced adj. 缺乏经验的"],"collocations":["work experience","have experience in","experience difficulties"],"collocationTranslations":["工作经验","在……方面有经验","经历困难"],"example":"She has five years of teaching experience.","translation":"她有五年的教学经验。","note":"experience作“经验”通常不可数；作“经历”可数。"},{"word":"experiment","phonetic":"/ɪkˈsperɪmənt/","pos":"n./v.","meaning":"实验；试验；尝试","forms":"experiments · experimented · experimenting；experimental adj.","family":["experimenter n. 实验者","experimental adj. 实验性的"],"collocations":["do an experiment","experiment with","laboratory experiment"],"collocationTranslations":["做实验","用……做实验；尝试","实验室实验"],"example":"The students did an experiment in the laboratory.","translation":"学生们在实验室做了一个实验。","note":"do/conduct an experiment；experiment with表示试用或试验。"},{"word":"explain","phonetic":"/ɪkˈspleɪn/","pos":"v.","meaning":"解释；说明","forms":"explains · explained · explaining；explanation n.","family":["explanation n. 解释","explanatory adj. 说明性的"],"collocations":["explain sth. to sb.","explain why","give an explanation"],"collocationTranslations":["向某人解释某事","解释为什么","作出解释"],"example":"Could you explain the rule to me?","translation":"你能向我解释一下这条规则吗？","note":"explain sth. to sb.，不能说explain me the rule。"},{"word":"explore","phonetic":"/ɪkˈsplɔː(r)/","pos":"v.","meaning":"探索；探究；考察","forms":"explores · explored · exploring；exploration n.","family":["explorer n. 探险者","exploration n. 探索"],"collocations":["explore space","explore the possibility","explore a city"],"collocationTranslations":["探索太空","探讨可能性","游览一座城市"],"example":"Scientists are exploring new ways to protect the environment.","translation":"科学家正在探索保护环境的新方法。","note":"explore既可指实地探索，也可指研究某种可能性。"},{"word":"express","phonetic":"/ɪkˈspres/","pos":"v./adj.","meaning":"表达；表示；特快的","forms":"expresses · expressed · expressing；expression n.","family":["expression n. 表达","expressive adj. 有表现力的"],"collocations":["express an opinion","express concern","express oneself"],"collocationTranslations":["表达观点","表示担忧","表达自己的想法"],"example":"It is important to express your ideas clearly.","translation":"清楚地表达自己的想法很重要。","note":"express作动词表示表达；expression还可指表情或表达方式。"},{"word":"extra","phonetic":"/ˈekstrə/","pos":"adj./adv./n.","meaning":"额外的；另外；额外之物","forms":"比较级/最高级通常不用","family":["extraordinary adj. 非凡的","extraordinarily adv. 非常"],"collocations":["extra time","extra charge","do extra work"],"collocationTranslations":["额外时间","额外收费","做额外工作"],"example":"You may need extra time to finish the test.","translation":"你可能需要额外时间完成测试。","note":"extra常作形容词或副词；extraordinary意为非凡的。"},{"word":"fact","phonetic":"/fækt/","pos":"n.","meaning":"事实；真相；实际情况","forms":"复数 facts","family":["factual adj. 事实的","factually adv. 事实上"],"collocations":["in fact","the fact that","face the facts"],"collocationTranslations":["事实上","……这一事实","面对现实"],"example":"In fact, the task was easier than I expected.","translation":"事实上，这项任务比我预想的容易。","note":"in fact用于补充或纠正信息；the fact that引导同位语从句。"},{"word":"female","phonetic":"/ˈfiːmeɪl/","pos":"adj./n.","meaning":"女性的；雌性的；女性","forms":"复数 females","family":["femininity n. 女性特质（语境相关）"],"collocations":["female students","female animals","the female population"],"collocationTranslations":["女学生","雌性动物","女性人口"],"example":"The study included both male and female students.","translation":"这项研究包括男学生和女学生。","note":"female可指人或动物的性别；作名词时表示女性或雌性。"},{"word":"festival","phonetic":"/ˈfestɪvəl/","pos":"n.","meaning":"节日；庆典；艺术节","forms":"复数 festivals","family":["festive adj. 节日的","festivity n. 庆祝活动"],"collocations":["Spring Festival","music festival","festival atmosphere"],"collocationTranslations":["春节","音乐节","节日气氛"],"example":"The town holds a music festival every summer.","translation":"这个小镇每年夏天都会举办音乐节。","note":"festival通常指有组织的节庆或文化活动。"},{"word":"field","phonetic":"/fiːld/","pos":"n.","meaning":"田地；领域；场地","forms":"复数 fields","family":["fieldwork n. 实地考察","fieldworker n. 实地工作者"],"collocations":["in the field of","field research","a football field"],"collocationTranslations":["在……领域","实地研究","足球场"],"example":"She is an expert in the field of biology.","translation":"她是生物学领域的专家。","note":"field可指学科领域、田野或运动场，依语境判断。"},{"word":"find","phonetic":"/faɪnd/","pos":"v.","meaning":"找到；发现；认为","forms":"finds · found · finding；finding n.","family":["finder n. 发现者","finding n. 发现"],"collocations":["find out","find it difficult to do","find one's way"],"collocationTranslations":["查明；弄清楚","发现做某事很困难","找到路；认路"],"example":"I found it difficult to understand the passage.","translation":"我发现理解这篇文章很困难。","note":"find过去式和过去分词均为found；find out强调查明信息。"},{"word":"fine","phonetic":"/faɪn/","pos":"adj./adv./n./v.","meaning":"好的；晴朗的；细微的；罚款","forms":"finer · finest；fines · fined · fining","family":["finely adv. 精细地","fineness n. 精细"],"collocations":["fine weather","be fine with","pay a fine"],"collocationTranslations":["好天气","对……没有意见","交罚款"],"example":"The weather will be fine tomorrow.","translation":"明天天气会很好。","note":"fine可表示身体状况良好，也可表示罚款；pay a fine是交罚款。"},{"word":"finish","phonetic":"/ˈfɪnɪʃ/","pos":"v./n.","meaning":"完成；结束；终点","forms":"finishes · finished · finishing","family":["finished adj. 完成的","finishing n. 收尾"],"collocations":["finish doing sth.","finish a task","finish with"],"collocationTranslations":["做完某事","完成任务","结束使用；处理完"],"example":"I finished writing the report last night.","translation":"我昨晚写完了报告。","note":"finish后接名词或doing，不接to do。"},{"word":"flight","phonetic":"/flaɪt/","pos":"n.","meaning":"航班；飞行；楼梯的一段","forms":"复数 flights","family":["fly v. 飞","flying n./adj. 飞行"],"collocations":["book a flight","flight delay","take a flight"],"collocationTranslations":["预订航班","航班延误","乘坐航班"],"example":"Our flight was delayed because of the weather.","translation":"我们的航班因天气原因延误了。","note":"flight可指航空旅行、飞行过程或一段楼梯。"},{"word":"follow","phonetic":"/ˈfɒləʊ/","pos":"v.","meaning":"跟随；遵循；理解；接下来发生","forms":"follows · followed · following","family":["follower n. 追随者","following adj. 接下来的"],"collocations":["follow the rules","follow one's advice","as follows"],"collocationTranslations":["遵守规则","听从某人的建议","如下"],"example":"Please follow the instructions carefully.","translation":"请仔细遵循说明。","note":"follow the rules表示遵守规则；as follows用于引出下文。"},{"word":"friendly","phonetic":"/ˈfrendli/","pos":"adj.","meaning":"友好的；友善的","forms":"friendlier · friendliest","family":["friend n. 朋友","friendship n. 友谊","unfriendly adj. 不友好的"],"collocations":["be friendly to sb.","a friendly smile","environmentally friendly"],"collocationTranslations":["对某人友好","友好的微笑","环保的"],"example":"Our new neighbour is very friendly to everyone.","translation":"我们的新邻居对每个人都很友好。","note":"friendly虽以-ly结尾但通常是形容词；be friendly to sb.。"},{"word":"fruit","phonetic":"/fruːt/","pos":"n.","meaning":"水果；果实；成果","forms":"fruit通常作集合名词；fruits可指不同种类或成果","family":["fruitful adj. 富有成效的","fruitlessly adv. 徒劳地"],"collocations":["fresh fruit","fruit juice","bear fruit"],"collocationTranslations":["新鲜水果","果汁","取得成果"],"example":"Eating fresh fruit is part of a healthy diet.","translation":"吃新鲜水果是健康饮食的一部分。","note":"fruit泛指水果时常作不可数名词；bear fruit表示取得成果。"},{"word":"fuel","phonetic":"/ˈfjuːəl/","pos":"n./v.","meaning":"燃料；给……提供燃料；刺激","forms":"fuels · fuelled/fueled · fuelling/fueling","family":["fuel-efficient adj. 省燃料的"],"collocations":["fossil fuel","fuel consumption","fuel a fire"],"collocationTranslations":["化石燃料","燃料消耗","给火添燃料；加剧"],"example":"Solar power can reduce the use of fossil fuels.","translation":"太阳能可以减少化石燃料的使用。","note":"fuel可作可数或不可数名词，具体看燃料种类或总称。"},{"word":"future","phonetic":"/ˈfjuːtʃə(r)/","pos":"n./adj.","meaning":"未来；将来；未来的","forms":"复数 futures（指期货或前景时）","family":["futuristic adj. 未来派的","futurism n. 未来主义"],"collocations":["in the future","future plans","for future reference"],"collocationTranslations":["将来","未来计划","以备将来查阅"],"example":"We should protect the environment for future generations.","translation":"我们应该为子孙后代保护环境。","note":"in the future指将来；in future常表示从今以后。"}]);
+VOCAB_EXTRA.push(...[{"word":"enable","phonetic":"/ɪˈneɪbəl/","pos":"v.","meaning":"使能够；使成为可能","forms":"enables · enabled · enabling；enablement n.","family":["able adj. 能够的","ability n. 能力"],"collocations":["enable sb. to do sth.","enable access to","be enabled by"],"collocationTranslations":["使某人能够做某事","使能够访问……","由……促成"],"example":"The new app enables students to review words every day.","translation":"这款新应用使学生能够每天复习单词。","note":"enable强调提供条件或能力；allow强调允许。"},{"word":"end","phonetic":"/end/","pos":"n./v.","meaning":"结束；末端；终止","forms":"ends · ended · ending；endless adj.","family":["ending n. 结尾","endless adj. 无尽的"],"collocations":["come to an end","end up doing sth.","put an end to"],"collocationTranslations":["结束；告终","最终做了某事","结束；终止"],"example":"The meeting came to an end at noon.","translation":"会议在中午结束。","note":"come to an end强调结束；end up后常接doing。"},{"word":"engage","phonetic":"/ɪnˈɡeɪdʒ/","pos":"v.","meaning":"参加；使参与；吸引；雇用","forms":"engages · engaged · engaging；engagement n.","family":["engaged adj. 忙于的","engagement n. 参与"],"collocations":["engage in sth.","engage sb. in conversation","be engaged in"],"collocationTranslations":["参加；从事某事","与某人交谈","忙于；从事"],"example":"Students should engage in classroom discussions.","translation":"学生应该参与课堂讨论。","note":"engage in后接名词或动名词；be engaged in表示忙于。"},{"word":"engine","phonetic":"/ˈendʒɪn/","pos":"n.","meaning":"发动机；引擎；火车头","forms":"复数 engines","family":["engineer n. 工程师","engineering n. 工程学"],"collocations":["a car engine","engine failure","steam engine"],"collocationTranslations":["汽车发动机","发动机故障","蒸汽机"],"example":"The car engine stopped suddenly.","translation":"汽车发动机突然熄火了。","note":"engine通常指提供动力的机器；engineer指工程师。"},{"word":"enjoy","phonetic":"/ɪnˈdʒɔɪ/","pos":"v.","meaning":"喜欢；享受","forms":"enjoys · enjoyed · enjoying；enjoyable adj.","family":["enjoyment n. 享受","enjoyable adj. 令人愉快的"],"collocations":["enjoy doing sth.","enjoy oneself","enjoy great success"],"collocationTranslations":["喜欢做某事","玩得开心","取得巨大成功"],"example":"I enjoy reading English stories aloud.","translation":"我喜欢大声朗读英语故事。","note":"enjoy后接名词或doing，不接to do。"},{"word":"enormous","phonetic":"/ɪˈnɔːməs/","pos":"adj.","meaning":"巨大的；庞大的","forms":"more enormous · most enormous","family":["enormously adv. 极其","enormity n. 巨大"],"collocations":["an enormous amount of","enormous pressure","enormous success"],"collocationTranslations":["大量的","巨大的压力","巨大的成功"],"example":"The project requires an enormous amount of time.","translation":"这个项目需要大量时间。","note":"enormous强调规模或程度很大；amount后接不可数名词。"},{"word":"ensure","phonetic":"/ɪnˈʃʊə(r)/","pos":"v.","meaning":"确保；保证","forms":"ensures · ensured · ensuring","family":["sure adj. 确信的","assure v. 向……保证"],"collocations":["ensure safety","ensure that...","ensure success"],"collocationTranslations":["确保安全","确保……","保证成功"],"example":"Please check the details to ensure that everything is correct.","translation":"请检查细节，确保一切正确。","note":"ensure后可接名词或that从句；assure常接人作宾语。"},{"word":"enter","phonetic":"/ˈentə(r)/","pos":"v.","meaning":"进入；参加；登记","forms":"enters · entered · entering；entry n.","family":["entrance n. 入口","entry n. 进入"],"collocations":["enter a room","enter a competition","enter into an agreement"],"collocationTranslations":["进入房间","参加比赛","达成协议"],"example":"Please knock before you enter the room.","translation":"进入房间前请先敲门。","note":"enter是及物动词，表示进入某地时通常不加into。"},{"word":"entire","phonetic":"/ɪnˈtaɪə(r)/","pos":"adj.","meaning":"全部的；整个的","forms":"entirely adv. 完全地","family":["entirely adv. 完全地","whole adj. 整个的"],"collocations":["the entire world","an entire day","entirely different"],"collocationTranslations":["全世界","一整天","完全不同"],"example":"It took me the entire afternoon to finish the task.","translation":"我花了整个下午才完成这项任务。","note":"entire强调完整的整体；entirely是副词。"},{"word":"equipment","phonetic":"/ɪˈkwɪpmənt/","pos":"n.","meaning":"设备；装备","forms":"不可数名词；a piece of equipment","family":["equip v. 装备","equipped adj. 配备的"],"collocations":["sports equipment","laboratory equipment","a piece of equipment"],"collocationTranslations":["体育器材","实验室设备","一件设备"],"example":"The school bought new sports equipment.","translation":"学校购买了新的体育器材。","note":"equipment通常不可数，不说equipments。"},{"word":"escape","phonetic":"/ɪˈskeɪp/","pos":"v./n.","meaning":"逃脱；逃避；逃跑","forms":"escapes · escaped · escaping；escapee n.","family":["escapee n. 逃脱者"],"collocations":["escape from","escape doing sth.","have a narrow escape"],"collocationTranslations":["从……逃脱","避免做某事","九死一生；险些遇难"],"example":"The bird escaped from its cage.","translation":"那只鸟从笼子里逃了出来。","note":"escape from后接地点或处境；escape doing表示逃过某事。"},{"word":"establish","phonetic":"/ɪˈstæblɪʃ/","pos":"v.","meaning":"建立；确立；证实","forms":"establishes · established · establishing；establishment n.","family":["establishment n. 建立","established adj. 已确立的"],"collocations":["establish a school","establish a connection","establish the truth"],"collocationTranslations":["建立一所学校","建立联系","查明真相"],"example":"The two countries established diplomatic relations.","translation":"两国建立了外交关系。","note":"establish强调正式建立或确立；set up也可表示建立。"},{"word":"estimate","phonetic":"/ˈestɪmeɪt/","pos":"v./n.","meaning":"估计；估算；估价","forms":"estimates · estimated · estimating；estimation n.","family":["estimation n. 估计","overestimate v. 高估","underestimate v. 低估"],"collocations":["estimate the cost","be estimated to be","a rough estimate"],"collocationTranslations":["估算成本","据估计是","粗略估计"],"example":"Experts estimate that the work will take two weeks.","translation":"专家估计这项工作需要两周。","note":"estimate可作动词或名词；rough estimate表示粗略估计。"},{"word":"event","phonetic":"/ɪˈvent/","pos":"n.","meaning":"事件；活动；比赛项目","forms":"复数 events","family":["eventful adj. 多事的","eventually adv. 最终"],"collocations":["in the event of","a major event","sports event"],"collocationTranslations":["如果发生……；万一","重大事件","体育赛事"],"example":"The school will hold a sports event next Friday.","translation":"学校将在下周五举行体育活动。","note":"event可指重要事件或安排好的活动。"},{"word":"evidence","phonetic":"/ˈevɪdəns/","pos":"n.","meaning":"证据；证明；迹象","forms":"通常不可数；a piece of evidence","family":["evident adj. 明显的","evidently adv. 显然"],"collocations":["evidence of","provide evidence","there is no evidence that"],"collocationTranslations":["……的证据","提供证据","没有证据表明……"],"example":"There is strong evidence that exercise improves sleep.","translation":"有充分证据表明运动能改善睡眠。","note":"evidence通常不可数；不能说an evidence。"},{"word":"exact","phonetic":"/ɪɡˈzækt/","pos":"adj.","meaning":"准确的；精确的；确切的","forms":"exactly adv. 确切地；exactness n.","family":["exactly adv. 确切地","inexact adj. 不精确的"],"collocations":["the exact time","exact information","to be exact"],"collocationTranslations":["确切时间","准确的信息","确切地说"],"example":"Do you know the exact address of the museum?","translation":"你知道博物馆的确切地址吗？","note":"exact强调准确无误；exactly常用于强调“正是、恰好”。"},{"word":"examine","phonetic":"/ɪɡˈzæmɪn/","pos":"v.","meaning":"检查；审查；考查；考试","forms":"examines · examined · examining；examination n.","family":["examination n. 检查","examiner n. 主考人"],"collocations":["examine a patient","examine the evidence","closely examine"],"collocationTranslations":["检查病人","审查证据","仔细检查"],"example":"The doctor examined my eyes carefully.","translation":"医生仔细检查了我的眼睛。","note":"examine强调仔细检查或考查；exam是examination的常用简称。"},{"word":"example","phonetic":"/ɪɡˈzɑːmpəl/","pos":"n.","meaning":"例子；榜样","forms":"复数 examples","family":["exemplary adj. 可作榜样的","exemplify v. 举例说明"],"collocations":["for example","set an example","follow one's example"],"collocationTranslations":["例如","树立榜样","以某人为榜样"],"example":"My teacher set a good example for us.","translation":"老师为我们树立了好榜样。","note":"for example用于举例；such as后通常接名词或短语。"},{"word":"excellent","phonetic":"/ˈeksələnt/","pos":"adj.","meaning":"优秀的；极好的","forms":"more excellent（少用）","family":["excellence n. 卓越","excel v. 胜过"],"collocations":["excellent performance","excellent condition","an excellent idea"],"collocationTranslations":["出色的表现","状况极好","绝妙的主意"],"example":"She gave an excellent answer to the question.","translation":"她对这个问题给出了极好的回答。","note":"excellent是形容词；excellence是名词。"},{"word":"except","phonetic":"/ɪkˈsept/","pos":"prep./conj./v.","meaning":"除……之外；不包括；反对","forms":"excepts · excepted · excepting；exception n.","family":["exception n. 例外","exceptional adj. 杰出的"],"collocations":["except for","except that","with the exception of"],"collocationTranslations":["除……之外（整体中有局部例外）","只是；若不是","除了……之外"],"example":"Everyone was there except Tom.","translation":"除了汤姆，大家都在那里。","note":"except表示排除；besides表示除此之外还包括。"},{"word":"exchange","phonetic":"/ɪksˈtʃeɪndʒ/","pos":"n./v.","meaning":"交换；交流；兑换","forms":"exchanges · exchanged · exchanging","family":["exchangeable adj. 可交换的"],"collocations":["exchange A for B","exchange ideas","in exchange for"],"collocationTranslations":["用A换B","交流想法","作为交换"],"example":"The students exchanged ideas about the book.","translation":"学生们交流了对这本书的看法。","note":"exchange A for B表示用A换B；exchange ideas表示交流想法。"},{"word":"excite","phonetic":"/ɪkˈsaɪt/","pos":"v.","meaning":"使兴奋；使激动；引起","forms":"excites · excited · exciting；excitement n.","family":["excited adj. 感到兴奋的","exciting adj. 令人兴奋的","excitement n. 兴奋"],"collocations":["excite interest","be excited about","an exciting game"],"collocationTranslations":["激起兴趣","对……感到兴奋","一场令人兴奋的比赛"],"example":"The news excited great interest among students.","translation":"这条消息引起了学生们极大的兴趣。","note":"excited描述人的感受；exciting描述事物令人兴奋。"},{"word":"exercise","phonetic":"/ˈeksəsaɪz/","pos":"n./v.","meaning":"锻炼；练习；运动；行使","forms":"exercises · exercised · exercising","family":["exerciser n. 锻炼者","exerciseable（少用）"],"collocations":["take exercise","do exercise","exercise one's right"],"collocationTranslations":["锻炼身体","做练习；进行锻炼","行使某人的权利"],"example":"Regular exercise is good for your health.","translation":"规律锻炼有益健康。","note":"exercise作“锻炼”时常不可数；作“练习题”时可数。"},{"word":"exist","phonetic":"/ɪɡˈzɪst/","pos":"v.","meaning":"存在；生存","forms":"exists · existed · existing；existence n.","family":["existence n. 存在","existing adj. 现存的"],"collocations":["exist in nature","exist between","come into existence"],"collocationTranslations":["存在于自然界","存在于……之间","产生；开始存在"],"example":"Life cannot exist without water.","translation":"没有水，生命就无法存在。","note":"exist通常不用于进行时；不能说exist somebody。"},{"word":"expand","phonetic":"/ɪkˈspænd/","pos":"v.","meaning":"扩大；扩展；膨胀","forms":"expands · expanded · expanding；expansion n.","family":["expansion n. 扩大","expansive adj. 广阔的"],"collocations":["expand a business","expand on an idea","expand rapidly"],"collocationTranslations":["扩大业务","详细阐述一个想法","迅速扩张"],"example":"The company plans to expand its business overseas.","translation":"这家公司计划把业务扩展到海外。","note":"expand on/upon表示进一步阐述。"},{"word":"expect","phonetic":"/ɪkˈspekt/","pos":"v.","meaning":"期待；预料；要求","forms":"expects · expected · expecting；expectation n.","family":["expectation n. 期待","unexpected adj. 意外的"],"collocations":["expect sb. to do sth.","expect that...","as expected"],"collocationTranslations":["期待某人做某事","预料……","正如所料"],"example":"We expect everyone to arrive on time.","translation":"我们希望每个人都准时到达。","note":"expect sb. to do表示期待某人做某事；hope后通常不直接接宾语＋to do。"},{"word":"experience","phonetic":"/ɪkˈspɪəriəns/","pos":"n./v.","meaning":"经验；经历；体验","forms":"experiences · experienced · experiencing","family":["experienced adj. 有经验的","inexperienced adj. 缺乏经验的"],"collocations":["work experience","have experience in","experience difficulties"],"collocationTranslations":["工作经验","在……方面有经验","经历困难"],"example":"She has five years of teaching experience.","translation":"她有五年的教学经验。","note":"experience作“经验”通常不可数；作“经历”可数。"},{"word":"experiment","phonetic":"/ɪkˈsperɪmənt/","pos":"n./v.","meaning":"实验；试验；尝试","forms":"experiments · experimented · experimenting；experimental adj.","family":["experimenter n. 实验者","experimental adj. 实验性的"],"collocations":["do an experiment","experiment with","laboratory experiment"],"collocationTranslations":["做实验","用……做实验；尝试","实验室实验"],"example":"The students did an experiment in the laboratory.","translation":"学生们在实验室做了一个实验。","note":"do/conduct an experiment；experiment with表示试用或试验。"},{"word":"explain","phonetic":"/ɪkˈspleɪn/","pos":"v.","meaning":"解释；说明","forms":"explains · explained · explaining；explanation n.","family":["explanation n. 解释","explanatory adj. 说明性的"],"collocations":["explain sth. to sb.","explain why","give an explanation"],"collocationTranslations":["向某人解释某事","解释为什么","作出解释"],"example":"Could you explain the rule to me?","translation":"你能向我解释一下这条规则吗？","note":"explain sth. to sb.，不能说explain me the rule。"},{"word":"explore","phonetic":"/ɪkˈsplɔː(r)/","pos":"v.","meaning":"探索；探究；考察","forms":"explores · explored · exploring；exploration n.","family":["explorer n. 探险者","exploration n. 探索"],"collocations":["explore space","explore the possibility","explore a city"],"collocationTranslations":["探索太空","探讨可能性","游览一座城市"],"example":"Scientists are exploring new ways to protect the environment.","translation":"科学家正在探索保护环境的新方法。","note":"explore既可指实地探索，也可指研究某种可能性。"},{"word":"express","phonetic":"/ɪkˈspres/","pos":"v./adj.","meaning":"表达；表示；特快的","forms":"expresses · expressed · expressing；expression n.","family":["expression n. 表达","expressive adj. 有表现力的"],"collocations":["express an opinion","express concern","express oneself"],"collocationTranslations":["表达观点","表示担忧","表达自己的想法"],"example":"It is important to express your ideas clearly.","translation":"清楚地表达自己的想法很重要。","note":"express作动词表示表达；expression还可指表情或表达方式。"},{"word":"extra","phonetic":"/ˈekstrə/","pos":"adj./adv./n.","meaning":"额外的；另外；额外之物","forms":"比较级/最高级通常不用","family":["extraordinary adj. 非凡的","extraordinarily adv. 非常"],"collocations":["extra time","extra charge","do extra work"],"collocationTranslations":["额外时间","额外收费","做额外工作"],"example":"You may need extra time to finish the test.","translation":"你可能需要额外时间完成测试。","note":"extra常作形容词或副词；extraordinary意为非凡的。"},{"word":"fact","phonetic":"/fækt/","pos":"n.","meaning":"事实；真相；实际情况","forms":"复数 facts","family":["factual adj. 事实的","factually adv. 事实上"],"collocations":["in fact","the fact that","face the facts"],"collocationTranslations":["事实上","……这一事实","面对现实"],"example":"In fact, the task was easier than I expected.","translation":"事实上，这项任务比我预想的容易。","note":"in fact用于补充或纠正信息；the fact that引导同位语从句。"},{"word":"female","phonetic":"/ˈfiːmeɪl/","pos":"adj./n.","meaning":"女性的；雌性的；女性","forms":"复数 females","family":["femininity n. 女性特质（语境相关）"],"collocations":["female students","female animals","the female population"],"collocationTranslations":["女学生","雌性动物","女性人口"],"example":"The study included both male and female students.","translation":"这项研究包括男学生和女学生。","note":"female可指人或动物的性别；作名词时表示女性或雌性。"},{"word":"festival","phonetic":"/ˈfestɪvəl/","pos":"n.","meaning":"节日；庆典；艺术节","forms":"复数 festivals","family":["festive adj. 节日的","festivity n. 庆祝活动"],"collocations":["Spring Festival","music festival","festival atmosphere"],"collocationTranslations":["春节","音乐节","节日气氛"],"example":"The town holds a music festival every summer.","translation":"这个小镇每年夏天都会举办音乐节。","note":"festival通常指有组织的节庆或文化活动。"},{"word":"field","phonetic":"/fiːld/","pos":"n.","meaning":"田地；领域；场地","forms":"复数 fields","family":["fieldwork n. 实地考察","fieldworker n. 实地工作者"],"collocations":["in the field of","field research","a football field"],"collocationTranslations":["在……领域","实地研究","足球场"],"example":"She is an expert in the field of biology.","translation":"她是生物学领域的专家。","note":"field可指学科领域、田野或运动场，依语境判断。"},{"word":"find","phonetic":"/faɪnd/","pos":"v.","meaning":"找到；发现；认为","forms":"finds · found · finding；finding n.","family":["finder n. 发现者","finding n. 发现"],"collocations":["find out","find it difficult to do","find one's way"],"collocationTranslations":["查明；弄清楚","发现做某事很困难","找到路；认路"],"example":"I found it difficult to understand the passage.","translation":"我发现理解这篇文章很困难。","note":"find过去式和过去分词均为found；find out强调查明信息。"},{"word":"fine","phonetic":"/faɪn/","pos":"adj./adv./n./v.","meaning":"好的；晴朗的；细微的；罚款","forms":"finer · finest；fines · fined · fining","family":["finely adv. 精细地","fineness n. 精细"],"collocations":["fine weather","be fine with","pay a fine"],"collocationTranslations":["好天气","对……没有意见","交罚款"],"example":"The weather will be fine tomorrow.","translation":"明天天气会很好。","note":"fine可表示身体状况良好，也可表示罚款；pay a fine是交罚款。"},{"word":"finish","phonetic":"/ˈfɪnɪʃ/","pos":"v./n.","meaning":"完成；结束；终点","forms":"finishes · finished · finishing","family":["finished adj. 完成的","finishing n. 收尾"],"collocations":["finish doing sth.","finish a task","finish with"],"collocationTranslations":["做完某事","完成任务","结束使用；处理完"],"example":"I finished writing the report last night.","translation":"我昨晚写完了报告。","note":"finish后接名词或doing，不接to do。"},{"word":"flight","phonetic":"/flaɪt/","pos":"n.","meaning":"航班；飞行；楼梯的一段","forms":"复数 flights","family":["fly v. 飞","flying n./adj. 飞行"],"collocations":["book a flight","flight delay","take a flight"],"collocationTranslations":["预订航班","航班延误","乘坐航班"],"example":"Our flight was delayed because of the weather.","translation":"我们的航班因天气原因延误了。","note":"flight可指航空旅行、飞行过程或一段楼梯。"},{"word":"follow","phonetic":"/ˈfɒləʊ/","pos":"v.","meaning":"跟随；遵循；理解；接下来发生","forms":"follows · followed · following","family":["follower n. 追随者","following adj. 接下来的"],"collocations":["follow the rules","follow one's advice","as follows"],"collocationTranslations":["遵守规则","听从某人的建议","如下"],"example":"Please follow the instructions carefully.","translation":"请仔细遵循说明。","note":"follow the rules表示遵守规则；as follows用于引出下文。"},{"word":"friendly","phonetic":"/ˈfrendli/","pos":"adj.","meaning":"友好的；友善的","forms":"friendlier · friendliest","family":["friend n. 朋友","friendship n. 友谊","unfriendly adj. 不友好的"],"collocations":["be friendly to sb.","a friendly smile","environmentally friendly"],"collocationTranslations":["对某人友好","友好的微笑","环保的"],"example":"Our new neighbour is very friendly to everyone.","translation":"我们的新邻居对每个人都很友好。","note":"friendly虽以-ly结尾但通常是形容词；be friendly to sb.。"},{"word":"fruit","phonetic":"/fruːt/","pos":"n.","meaning":"水果；果实；成果","forms":"fruit通常作集合名词；fruits可指不同种类或成果","family":["fruitful adj. 富有成效的","fruitlessly adv. 徒劳地"],"collocations":["fresh fruit","fruit juice","bear fruit"],"collocationTranslations":["新鲜水果","果汁","取得成果"],"example":"Eating fresh fruit is part of a healthy diet.","translation":"吃新鲜水果是健康饮食的一部分。","note":"fruit泛指水果时常作不可数名词；bear fruit表示取得成果。"},{"word":"fuel","phonetic":"/ˈfjuːəl/","pos":"n./v.","meaning":"燃料；给……提供燃料；刺激","forms":"fuels · fuelled/fueled · fuelling/fueling","family":["fuel-efficient adj. 省燃料的"],"collocations":["fossil fuel","fuel consumption","fuel a fire"],"collocationTranslations":["化石燃料","燃料消耗","给火添燃料；加剧"],"example":"Solar power can reduce the use of fossil fuels.","translation":"太阳能可以减少化石燃料的使用。","note":"fuel可作可数或不可数名词，具体看燃料种类或总称。"},{"word":"future","phonetic":"/ˈfjuːtʃə(r)/","pos":"n./adj.","meaning":"未来；将来；未来的","forms":"复数 futures（指期货或前景时）","family":["futuristic adj. 未来派的","futurism n. 未来主义"],"collocations":["in the future","future plans","for future reference"],"collocationTranslations":["将来","未来计划","以备将来查阅"],"example":"We should protect the environment for future generations.","translation":"我们应该为子孙后代保护环境。","note":"in the future指将来；in future常表示从今以后。"},[
+  {
+    "word": "judge",
+    "phonetic": "/dʒʌdʒ/",
+    "pos": "v./n.",
+    "meaning": "判断；审判；法官",
+    "forms": "judges · judged · judging；judgement n. 判断；judge n. 法官",
+    "family": [
+      "judges · judged · judging",
+      "judgement n. 判断",
+      "judge n. 法官"
+    ],
+    "collocations": [
+      "judge by",
+      "judge fairly",
+      "judge a competition"
+    ],
+    "collocationTranslations": [
+      "根据……判断",
+      "公正评判",
+      "担任比赛评委"
+    ],
+    "example": "You should not judge people by appearance.",
+    "translation": "你不应该以貌取人。",
+    "note": "judge by表示根据……判断；judge作名词可指法官或评委。"
+  },
+  {
+    "word": "justice",
+    "phonetic": "/ˈdʒʌstɪs/",
+    "pos": "n.",
+    "meaning": "正义；公正；司法",
+    "forms": "just adj. 公正的；justify v. 证明正当",
+    "family": [
+      "just adj. 公正的",
+      "justify v. 证明正当"
+    ],
+    "collocations": [
+      "do justice to",
+      "bring sb. to justice",
+      "social justice"
+    ],
+    "collocationTranslations": [
+      "公平对待",
+      "将某人绳之以法",
+      "社会正义"
+    ],
+    "example": "Everyone deserves justice and respect.",
+    "translation": "每个人都应得到公正和尊重。",
+    "note": "justice通常作不可数名词。"
+  },
+  {
+    "word": "justify",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "pos": "v.",
+    "meaning": "证明……有道理；为……辩护",
+    "forms": "justifies · justified · justifying；justification n. 理由",
+    "family": [
+      "justifies · justified · justifying",
+      "justification n. 理由"
+    ],
+    "collocations": [
+      "justify a decision",
+      "justify doing sth.",
+      "fully justified"
+    ],
+    "collocationTranslations": [
+      "证明决定合理",
+      "证明做某事有理",
+      "完全合理"
+    ],
+    "example": "Nothing can justify such behaviour.",
+    "translation": "没有什么能为这种行为辩护。",
+    "note": "justify后可接名词或动名词。"
+  },
+  {
+    "word": "keen",
+    "phonetic": "/kiːn/",
+    "pos": "adj.",
+    "meaning": "热衷的；渴望的；敏锐的",
+    "forms": "keener · keenest；keenly adv. 强烈地；keenness n. 热切",
+    "family": [
+      "keener · keenest",
+      "keenly adv. 强烈地",
+      "keenness n. 热切"
+    ],
+    "collocations": [
+      "be keen on",
+      "be keen to do",
+      "a keen interest in"
+    ],
+    "collocationTranslations": [
+      "热衷于",
+      "渴望做",
+      "对……有浓厚兴趣"
+    ],
+    "example": "He is keen on learning languages.",
+    "translation": "他热衷于学习语言。",
+    "note": "be keen on后接名词或动名词。"
+  },
+  {
+    "word": "label",
+    "phonetic": "/ˈleɪbl/",
+    "pos": "n./v.",
+    "meaning": "标签；标记；把……称为",
+    "forms": "labels · labelled/labeled · labelling/labeling",
+    "family": [
+      "labels · labelled/labeled · labelling/labeling"
+    ],
+    "collocations": [
+      "attach a label",
+      "label A as B",
+      "warning label"
+    ],
+    "collocationTranslations": [
+      "贴标签",
+      "把A称为B",
+      "警示标签"
+    ],
+    "example": "The bottle has a clear label.",
+    "translation": "这个瓶子贴有清晰的标签。",
+    "note": "label A as B表示把A称为B。"
+  },
+  {
+    "word": "landscape",
+    "phonetic": "/ˈlændskeɪp/",
+    "pos": "n.",
+    "meaning": "风景；地形；局面",
+    "forms": "landscapes；landscaping n. 景观设计",
+    "family": [
+      "landscapes",
+      "landscaping n. 景观设计"
+    ],
+    "collocations": [
+      "natural landscape",
+      "urban landscape",
+      "a changing landscape"
+    ],
+    "collocationTranslations": [
+      "自然景观",
+      "城市景观",
+      "不断变化的局面"
+    ],
+    "example": "The village is famous for its beautiful landscape.",
+    "translation": "这个村庄以优美的风景闻名。",
+    "note": "landscape也可指某领域的整体格局。"
+  },
+  {
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "pos": "v./n.",
+    "meaning": "发射；发起；推出",
+    "forms": "launches · launched · launching",
+    "family": [
+      "launches · launched · launching"
+    ],
+    "collocations": [
+      "launch a project",
+      "launch a campaign",
+      "product launch"
+    ],
+    "collocationTranslations": [
+      "启动项目",
+      "发起活动",
+      "产品发布"
+    ],
+    "example": "The company will launch a new service next month.",
+    "translation": "公司下个月将推出一项新服务。",
+    "note": "launch可用于产品、活动、航天器等。"
+  },
+  {
+    "word": "layer",
+    "phonetic": "/ˈleɪə(r)/",
+    "pos": "n./v.",
+    "meaning": "层；层次；分层放置",
+    "forms": "layers；layered adj. 分层的",
+    "family": [
+      "layers",
+      "layered adj. 分层的"
+    ],
+    "collocations": [
+      "a layer of",
+      "the upper layer",
+      "layer A over B"
+    ],
+    "collocationTranslations": [
+      "一层",
+      "上层",
+      "把A覆盖在B上"
+    ],
+    "example": "A thin layer of snow covered the ground.",
+    "translation": "地面覆盖着一层薄雪。",
+    "note": "a layer of后接名词。"
+  },
+  {
+    "word": "leadership",
+    "phonetic": "/ˈliːdəʃɪp/",
+    "pos": "n.",
+    "meaning": "领导；领导能力；领导层",
+    "forms": "lead v. 带领；leader n. 领导者",
+    "family": [
+      "lead v. 带领",
+      "leader n. 领导者"
+    ],
+    "collocations": [
+      "leadership skills",
+      "under one's leadership",
+      "take a leadership role"
+    ],
+    "collocationTranslations": [
+      "领导技能",
+      "在某人领导下",
+      "承担领导角色"
+    ],
+    "example": "Good leadership helps a team work together.",
+    "translation": "良好的领导力有助于团队协作。",
+    "note": "leadership既指领导行为，也指领导能力。"
+  },
+  {
+    "word": "legal",
+    "phonetic": "/ˈliːɡl/",
+    "pos": "adj.",
+    "meaning": "法律的；合法的",
+    "forms": "legally adv. 合法地；illegal adj. 非法的",
+    "family": [
+      "legally adv. 合法地",
+      "illegal adj. 非法的"
+    ],
+    "collocations": [
+      "legal advice",
+      "legal action",
+      "legal age"
+    ],
+    "collocationTranslations": [
+      "法律建议",
+      "法律行动",
+      "法定年龄"
+    ],
+    "example": "You should seek legal advice before signing.",
+    "translation": "签字前你应该寻求法律建议。",
+    "note": "legal表示法律相关或合法；illegal表示非法。"
+  },
+  {
+    "word": "leisure",
+    "phonetic": "/ˈleʒə(r)/",
+    "pos": "n.",
+    "meaning": "闲暇；休闲",
+    "forms": "leisurely adj./adv. 悠闲的（地）",
+    "family": [
+      "leisurely adj./adv. 悠闲的（地）"
+    ],
+    "collocations": [
+      "leisure time",
+      "leisure activities",
+      "at one's leisure"
+    ],
+    "collocationTranslations": [
+      "闲暇时间",
+      "休闲活动",
+      "有空时"
+    ],
+    "example": "Reading is one of my favourite leisure activities.",
+    "translation": "阅读是我最喜欢的休闲活动之一。",
+    "note": "leisure通常作不可数名词。"
+  },
+  {
+    "word": "limit",
+    "phonetic": "/ˈlɪmɪt/",
+    "pos": "n./v.",
+    "meaning": "限制；界限；限定",
+    "forms": "limits · limited adj. 有限的；limitation n. 限制",
+    "family": [
+      "limits · limited adj. 有限的",
+      "limitation n. 限制"
+    ],
+    "collocations": [
+      "limit A to B",
+      "within limits",
+      "set a limit"
+    ],
+    "collocationTranslations": [
+      "把A限制在B范围内",
+      "在一定范围内",
+      "设定限制"
+    ],
+    "example": "Try to limit the time you spend online.",
+    "translation": "尽量限制你上网的时间。",
+    "note": "limit A to B表示把A限制在B范围内。"
+  },
+  {
+    "word": "link",
+    "phonetic": "/lɪŋk/",
+    "pos": "n./v.",
+    "meaning": "联系；连接；链接",
+    "forms": "links · linked · linking；linkage n. 联系",
+    "family": [
+      "links · linked · linking",
+      "linkage n. 联系"
+    ],
+    "collocations": [
+      "link A to B",
+      "a link between",
+      "be linked with"
+    ],
+    "collocationTranslations": [
+      "把A与B联系起来",
+      "……之间的联系",
+      "与……有关联"
+    ],
+    "example": "Researchers found a link between sleep and memory.",
+    "translation": "研究人员发现睡眠与记忆之间存在联系。",
+    "note": "link A to B表示建立联系或连接。"
+  },
+  {
+    "word": "liquid",
+    "phonetic": "/ˈlɪkwɪd/",
+    "pos": "n./adj.",
+    "meaning": "液体；液态的",
+    "forms": "liquids；liquidize v. 液化",
+    "family": [
+      "liquids",
+      "liquidize v. 液化"
+    ],
+    "collocations": [
+      "liquid form",
+      "liquid medicine",
+      "turn into liquid"
+    ],
+    "collocationTranslations": [
+      "液态",
+      "液体药物",
+      "变成液体"
+    ],
+    "example": "Water is a liquid at room temperature.",
+    "translation": "水在室温下是液体。",
+    "note": "liquid可作名词，也可作形容词。"
+  },
+  {
+    "word": "load",
+    "phonetic": "/ləʊd/",
+    "pos": "n./v.",
+    "meaning": "负荷；装载；大量",
+    "forms": "loads · loaded · loading",
+    "family": [
+      "loads · loaded · loading"
+    ],
+    "collocations": [
+      "load A with B",
+      "a heavy load",
+      "load data"
+    ],
+    "collocationTranslations": [
+      "用B装载A",
+      "沉重负担",
+      "加载数据"
+    ],
+    "example": "The truck was loaded with fresh vegetables.",
+    "translation": "卡车装满了新鲜蔬菜。",
+    "note": "load A with B与be loaded with常见。"
+  },
+  {
+    "word": "locate",
+    "phonetic": "/ləʊˈkeɪt/",
+    "pos": "v.",
+    "meaning": "找出位置；把……设在",
+    "forms": "locates · located · locating；location n. 位置",
+    "family": [
+      "locates · located · locating",
+      "location n. 位置"
+    ],
+    "collocations": [
+      "locate a place",
+      "be located in",
+      "locate the source"
+    ],
+    "collocationTranslations": [
+      "找到地点",
+      "位于",
+      "找到来源"
+    ],
+    "example": "The museum is located in the city centre.",
+    "translation": "博物馆位于市中心。",
+    "note": "be located in表示位于某地。"
+  },
+  {
+    "word": "logical",
+    "phonetic": "/ˈlɒdʒɪkl/",
+    "pos": "adj.",
+    "meaning": "合乎逻辑的；合理的",
+    "forms": "logically adv. 合乎逻辑地；logic n. 逻辑",
+    "family": [
+      "logically adv. 合乎逻辑地",
+      "logic n. 逻辑"
+    ],
+    "collocations": [
+      "logical thinking",
+      "logical conclusion",
+      "it is logical to do"
+    ],
+    "collocationTranslations": [
+      "逻辑思维",
+      "合乎逻辑的结论",
+      "做某事是合理的"
+    ],
+    "example": "Your conclusion is logical.",
+    "translation": "你的结论合乎逻辑。",
+    "note": "logic是名词，logical是形容词。"
+  },
+  {
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "pos": "v.",
+    "meaning": "维持；保养；坚持认为",
+    "forms": "maintains · maintained · maintaining；maintenance n. 维护",
+    "family": [
+      "maintains · maintained · maintaining",
+      "maintenance n. 维护"
+    ],
+    "collocations": [
+      "maintain balance",
+      "maintain contact",
+      "maintain that"
+    ],
+    "collocationTranslations": [
+      "保持平衡",
+      "保持联系",
+      "坚持认为"
+    ],
+    "example": "It is important to maintain a healthy lifestyle.",
+    "translation": "保持健康的生活方式很重要。",
+    "note": "maintain that后可接观点或主张。"
+  },
+  {
+    "word": "majority",
+    "phonetic": "/məˈdʒɒrəti/",
+    "pos": "n.",
+    "meaning": "大多数；多数票",
+    "forms": "major adj. 主要的；majority n. 大多数",
+    "family": [
+      "major adj. 主要的",
+      "majority n. 大多数"
+    ],
+    "collocations": [
+      "the majority of",
+      "a majority vote",
+      "majority opinion"
+    ],
+    "collocationTranslations": [
+      "大多数",
+      "多数票",
+      "多数意见"
+    ],
+    "example": "The majority of students chose the science course.",
+    "translation": "大多数学生选择了理科课程。",
+    "note": "the majority of后接复数名词时谓语通常用复数。"
+  },
+  {
+    "word": "manage",
+    "phonetic": "/ˈmænɪdʒ/",
+    "pos": "v.",
+    "meaning": "管理；设法做到；经营",
+    "forms": "manages · managed · managing；management n. 管理",
+    "family": [
+      "manages · managed · managing",
+      "management n. 管理"
+    ],
+    "collocations": [
+      "manage to do",
+      "manage a team",
+      "time management"
+    ],
+    "collocationTranslations": [
+      "设法做到",
+      "管理团队",
+      "时间管理"
+    ],
+    "example": "She managed to finish the work on time.",
+    "translation": "她设法按时完成了工作。",
+    "note": "manage to do强调设法成功做到。"
+  }
+]]);
 VOCAB.push(...VOCAB_EXTRA);
