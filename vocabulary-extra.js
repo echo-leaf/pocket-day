@@ -4690,9 +4690,9 @@ const VOCAB_EXTRA = [
     "translation": "安全是我们最主要的关切。",
     "note": "primary强调首要或初级；primary source指一手资料。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "小学；小学教育",
+      "第一手资料；原始资料",
+      "主要目的"
     ]
   },
   {
@@ -4713,9 +4713,9 @@ const VOCAB_EXTRA = [
     "translation": "这个实验基于一个简单的科学原理。",
     "note": "principle是原则；principal是校长或主要的。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "基本原则",
+      "原则上；理论上",
+      "按照原则"
     ]
   },
   {
@@ -4735,8 +4735,8 @@ const VOCAB_EXTRA = [
     "translation": "这次改变的主要原因是安全。",
     "note": "principal可作校长/本金或主要的；principle是原则。",
     "collocationTranslations": [
-      "",
-      ""
+      "主要原因",
+      "中小学校长"
     ]
   },
   {
@@ -4756,8 +4756,8 @@ const VOCAB_EXTRA = [
     "translation": "学习是一个循序渐进的过程。",
     "note": "process可指过程，也可作动词表示处理。",
     "collocationTranslations": [
-      "",
-      ""
+      "在……过程中",
+      "处理信息"
     ]
   },
   {
@@ -4778,9 +4778,9 @@ const VOCAB_EXTRA = [
     "translation": "这家工厂生产电动汽车零部件。",
     "note": "produce作动词和名词时重音不同。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "生产商品",
+      "提供证据",
+      "新鲜农产品"
     ]
   },
   {
@@ -4800,8 +4800,8 @@ const VOCAB_EXTRA = [
     "translation": "这款产品是为日常使用而设计的。",
     "note": "product可指商品、数学乘积或过程结果。",
     "collocationTranslations": [
-      "",
-      ""
+      "消费品",
+      "产品设计"
     ]
   },
   {
@@ -4821,8 +4821,8 @@ const VOCAB_EXTRA = [
     "translation": "新工厂将提高产量。",
     "note": "production可指制造活动、产量或影视制作。",
     "collocationTranslations": [
-      "",
-      ""
+      "大规模生产",
+      "生产线"
     ]
   },
   {
@@ -4842,8 +4842,8 @@ const VOCAB_EXTRA = [
     "translation": "短暂休息有助于让学习时段更有效率。",
     "note": "productive强调产生良好成果；efficient强调投入产出比。",
     "collocationTranslations": [
-      "",
-      ""
+      "高效的一天",
+      "富有成效的讨论"
     ]
   },
   {
@@ -4863,8 +4863,8 @@ const VOCAB_EXTRA = [
     "translation": "教师需要扎实的专业技能。",
     "note": "professional可指专业水平，也可指以某活动为职业的人。",
     "collocationTranslations": [
-      "",
-      ""
+      "专业技能",
+      "职业发展"
     ]
   },
   {
@@ -4884,8 +4884,8 @@ const VOCAB_EXTRA = [
     "translation": "教师是一项有意义的职业。",
     "note": "profession通常指需要专门训练或资格的职业。",
     "collocationTranslations": [
-      "",
-      ""
+      "选择一种职业",
+      "医疗行业"
     ]
   },
   {
@@ -4905,8 +4905,8 @@ const VOCAB_EXTRA = [
     "translation": "这家企业去年获得了少量利润。",
     "note": "profit from表示从……获益。",
     "collocationTranslations": [
-      "",
-      ""
+      "获利；盈利",
+      "从……中获益"
     ]
   },
   {
@@ -4926,8 +4926,7 @@ const VOCAB_EXTRA = [
     "translation": "你的发音取得了很大进步。",
     "note": "progress作名词通常不可数；作动词重音常在第二音节。",
     "collocationTranslations": [
-      "取得进步",
-      ""
+      "进行中；在进展中"
     ]
   },
   {
@@ -4947,8 +4946,8 @@ const VOCAB_EXTRA = [
     "translation": "阅读能够促进儿童的语言发展。",
     "note": "promote可表示促进、宣传推广或职位晋升。",
     "collocationTranslations": [
-      "",
-      ""
+      "促进理解",
+      "推销产品"
     ]
   },
   {
@@ -4968,8 +4967,8 @@ const VOCAB_EXTRA = [
     "translation": "多年努力后，她获得了晋升。",
     "note": "promotion可指职位晋升、商品促销或活动推广。",
     "collocationTranslations": [
-      "",
-      ""
+      "职位晋升",
+      "促销活动"
     ]
   },
   {
@@ -4989,8 +4988,8 @@ const VOCAB_EXTRA = [
     "translation": "这个问题促使他进行更深入的思考。",
     "note": "prompt sb. to do表示促使某人做某事。",
     "collocationTranslations": [
-      "",
-      ""
+      "促使某人做某事",
+      "迅速的回应"
     ]
   },
   {
@@ -5010,8 +5009,8 @@ const VOCAB_EXTRA = [
     "translation": "这个单词怎么发音？",
     "note": "pronunciation是名词，注意拼写不是pronounciation。",
     "collocationTranslations": [
-      "",
-      ""
+      "读出一个单词；发音",
+      "发音正确"
     ]
   },
   {
@@ -5031,8 +5030,8 @@ const VOCAB_EXTRA = [
     "translation": "听并跟读能够改善你的发音。",
     "note": "pronunciation是名词，注意拼写。",
     "collocationTranslations": [
-      "",
-      ""
+      "正确发音",
+      "改善发音"
     ]
   },
   {
@@ -5052,8 +5051,8 @@ const VOCAB_EXTRA = [
     "translation": "没有证据证明这个故事是真的。",
     "note": "proof常作不可数名词。",
     "collocationTranslations": [
-      "",
-      ""
+      "……的证据",
+      "提供证据"
     ]
   },
   {
@@ -5073,8 +5072,8 @@ const VOCAB_EXTRA = [
     "translation": "做这项工作要使用合适的工具。",
     "note": "proper强调符合规范；appropriate强调适合情境。",
     "collocationTranslations": [
-      "",
-      ""
+      "正确的方法",
+      "正确使用"
     ]
   },
   {
@@ -5094,8 +5093,8 @@ const VOCAB_EXTRA = [
     "translation": "确保设备安装正确。",
     "note": "properly修饰动词或形容词。",
     "collocationTranslations": [
-      "",
-      ""
+      "正常工作；运转良好",
+      "训练有素的"
     ]
   },
   {
@@ -5115,8 +5114,8 @@ const VOCAB_EXTRA = [
     "translation": "水具有特殊的物理和化学性质。",
     "note": "property可指财产，也可指物质或数学对象的性质。",
     "collocationTranslations": [
-      "",
-      ""
+      "私人财产",
+      "化学性质"
     ]
   },
   {
@@ -5136,8 +5135,8 @@ const VOCAB_EXTRA = [
     "translation": "很大一部分学生步行上学。",
     "note": "in proportion to表示与……成比例。",
     "collocationTranslations": [
-      "",
-      ""
+      "与……成比例",
+      "……中的很大一部分"
     ]
   },
   {
@@ -5158,9 +5157,9 @@ const VOCAB_EXTRA = [
     "translation": "他们提议建一座新的体育中心。",
     "note": "propose doing表示提议做某事。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "提出一项计划",
+      "提议做某事",
+      "建议……"
     ]
   },
   {
@@ -5180,8 +5179,8 @@ const VOCAB_EXTRA = [
     "translation": "委员会明天将讨论这项提议。",
     "note": "proposal可指正式建议、项目方案或求婚。",
     "collocationTranslations": [
-      "",
-      ""
+      "提出建议",
+      "接受提议"
     ]
   },
   {
@@ -5201,8 +5200,8 @@ const VOCAB_EXTRA = [
     "translation": "这份工作为职业发展提供了良好前景。",
     "note": "prospect常指未来可能性或前景。",
     "collocationTranslations": [
-      "",
-      ""
+      "未来前景",
+      "就业前景"
     ]
   },
   {
@@ -5222,8 +5221,8 @@ const VOCAB_EXTRA = [
     "translation": "树木有助于防止土壤被冲走。",
     "note": "protect sb./sth. from/against表示保护……免受伤害。",
     "collocationTranslations": [
-      "",
-      ""
+      "保护某人免受……",
+      "保护环境"
     ]
   },
   {
@@ -5243,8 +5242,8 @@ const VOCAB_EXTRA = [
     "translation": "环境保护需要长期努力。",
     "note": "protection通常不可数。",
     "collocationTranslations": [
-      "",
-      ""
+      "环境保护",
+      "数据保护"
     ]
   },
   {
@@ -5264,8 +5263,8 @@ const VOCAB_EXTRA = [
     "translation": "实验证明这个理论是正确的。",
     "note": "过去分词常见proved和proven。",
     "collocationTranslations": [
-      "",
-      ""
+      "证明……",
+      "结果证明是……"
     ]
   },
   {
@@ -5285,8 +5284,7 @@ const VOCAB_EXTRA = [
     "translation": "学校为学生提供免费的学习资料。",
     "note": "两种结构均表示向某人提供某物。",
     "collocationTranslations": [
-      "向某人提供某物",
-      ""
+      "为某人提供某物"
     ]
   },
   {
@@ -5306,8 +5304,8 @@ const VOCAB_EXTRA = [
     "translation": "这本期刊接受投稿发表的文章。",
     "note": "publication既指出版行为，也指出版物。",
     "collocationTranslations": [
-      "",
-      ""
+      "学术出版物",
+      "出版日期"
     ]
   },
   {
@@ -5327,8 +5325,8 @@ const VOCAB_EXTRA = [
     "translation": "研究团队上个月发表了研究成果。",
     "note": "publish可指出版书籍、发表文章或公布信息。",
     "collocationTranslations": [
-      "",
-      ""
+      "出版一本书",
+      "发表一篇文章"
     ]
   },
   {
@@ -5348,8 +5346,8 @@ const VOCAB_EXTRA = [
     "translation": "出版商计划在春季发行这本书。",
     "note": "publisher是出版者或出版机构；author是作者。",
     "collocationTranslations": [
-      "",
-      ""
+      "图书出版商",
+      "学术出版机构"
     ]
   },
   {
@@ -5369,8 +5367,8 @@ const VOCAB_EXTRA = [
     "translation": "你可以在线购票。",
     "note": "purchase比buy更正式。",
     "collocationTranslations": [
-      "",
-      ""
+      "买一张票",
+      "进行购买"
     ]
   },
   {
@@ -5390,8 +5388,8 @@ const VOCAB_EXTRA = [
     "translation": "这项练习的目的是提高你的听力。",
     "note": "on purpose表示故意地；by accident表示偶然地。",
     "collocationTranslations": [
-      "",
-      ""
+      "为了……的目的",
+      "故意；有意地"
     ]
   },
   {
@@ -5411,8 +5409,8 @@ const VOCAB_EXTRA = [
     "translation": "她决定从事科学事业。",
     "note": "pursue后直接接宾语。",
     "collocationTranslations": [
-      "",
-      ""
+      "追求一个目标",
+      "追求一份事业"
     ]
   },
   {
@@ -5432,8 +5430,8 @@ const VOCAB_EXTRA = [
     "translation": "追求知识需要耐心。",
     "note": "in pursuit of表示追求……。",
     "collocationTranslations": [
-      "",
-      ""
+      "追求；寻求",
+      "学术研究；学术追求"
     ]
   },
   {
@@ -5455,9 +5453,9 @@ const VOCAB_EXTRA = [
     "translation": "这些动物正面临失去栖息地的危险。",
     "note": "in danger of后接名词或doing。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "处于危险之中",
+      "脱离危险",
+      "对……构成危险"
     ]
   },
   {
@@ -5478,8 +5476,8 @@ const VOCAB_EXTRA = [
     "translation": "开车时使用手机很危险。",
     "note": "dangerous后可接不定式说明危险行为。",
     "collocationTranslations": [
-      "",
-      ""
+      "危险的道路",
+      "做某事很危险"
     ]
   },
   {
@@ -5501,9 +5499,9 @@ const VOCAB_EXTRA = [
     "translation": "这些数据显示温度发生了明显变化。",
     "note": "现代英语中data常作集合名词，动词单复数依语体而定。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "收集数据",
+      "分析数据",
+      "数据显示……"
     ]
   },
   {
@@ -5525,9 +5523,9 @@ const VOCAB_EXTRA = [
     "translation": "学生们就是否应该减少作业展开了辩论。",
     "note": "debate可作名词或动词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "就……展开辩论",
+      "激烈的辩论",
+      "讨论是否……"
     ]
   },
   {
@@ -5547,8 +5545,8 @@ const VOCAB_EXTRA = [
     "translation": "过去十年里，技术发生了巨大变化。",
     "note": "over the past decade常与现在完成时连用。",
     "collocationTranslations": [
-      "",
-      ""
+      "在过去十年里",
+      "十年前"
     ]
   },
   {
@@ -5570,9 +5568,8 @@ const VOCAB_EXTRA = [
     "translation": "她决定出国留学。",
     "note": "decide后可接to do；decision常与make搭配。",
     "collocationTranslations": [
-      "",
-      "",
-      "作出决定"
+      "决定做某事",
+      "决定；选定"
     ]
   },
   {
@@ -5594,9 +5591,9 @@ const VOCAB_EXTRA = [
     "translation": "学校宣布图书馆将重新开放。",
     "note": "declare强调正式公开宣布。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "宣布……",
+      "向……宣战",
+      "申报利益关系"
     ]
   },
   {
@@ -5617,9 +5614,9 @@ const VOCAB_EXTRA = [
     "translation": "错误数量减少了一半。",
     "note": "decrease by表示减少的幅度；decrease to表示减少到的结果。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "减少了……",
+      "减少到……",
+      "……的减少"
     ]
   },
   {
@@ -5641,9 +5638,9 @@ const VOCAB_EXTRA = [
     "translation": "她渴望学习新技能。",
     "note": "be eager to do表示渴望做某事；be eager for后接名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "渴望做某事",
+      "渴望得到……",
+      "求知欲强的学习者"
     ]
   },
   {
@@ -5665,9 +5662,9 @@ const VOCAB_EXTRA = [
     "translation": "他努力工作以谋生。",
     "note": "earn强调通过劳动或表现获得；win常强调比赛或竞争中获胜。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "挣钱",
+      "谋生",
+      "赢得尊重"
     ]
   },
   {
@@ -5689,9 +5686,9 @@ const VOCAB_EXTRA = [
     "translation": "地震损坏了几条道路。",
     "note": "earthquake由earth和quake构成；可用于灾害主题写作。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "强烈地震",
+      "地震造成的破坏",
+      "地震带"
     ]
   },
   {
@@ -5714,9 +5711,9 @@ const VOCAB_EXTRA = [
     "translation": "短暂散步帮助他缓解了压力。",
     "note": "ease作动词表示减轻；with ease表示轻松地。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "轻而易举地",
+      "缓解疼痛",
+      "使某人放松"
     ]
   },
   {
@@ -5739,9 +5736,9 @@ const VOCAB_EXTRA = [
     "translation": "这个国家正面临经济挑战。",
     "note": "economic指与经济有关；economical强调节约、不浪费。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "经济增长",
+      "经济发展",
+      "经济政策"
     ]
   },
   {
@@ -5764,9 +5761,9 @@ const VOCAB_EXTRA = [
     "translation": "旅游业在当地经济中发挥重要作用。",
     "note": "economy作“经济”时是可数名词；作“节约”时可用不可数。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "全球经济",
+      "市场经济",
+      "提振经济"
     ]
   },
   {
@@ -5789,9 +5786,9 @@ const VOCAB_EXTRA = [
     "translation": "定期练习是改善发音的有效方法。",
     "note": "effective表示能产生预期效果；efficient强调效率高、少浪费。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "有效的方法",
+      "在……方面有效",
+      "采取有效行动"
     ]
   },
   {
@@ -5813,9 +5810,9 @@ const VOCAB_EXTRA = [
     "translation": "社区为老年人提供餐食。",
     "note": "the elderly表示老年人这一群体；通常比old people更委婉。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "老年人",
+      "照顾老年人",
+      "一位年长的邻居"
     ]
   },
   {
