@@ -509,7 +509,7 @@ const VOCAB_EXTRA = [
     "collocationTranslations": [
       "照料；照顾",
       "小心处理……",
-      ""
+      "谨慎的态度"
     ]
   },
   {
@@ -1625,7 +1625,7 @@ const VOCAB_EXTRA = [
     "collocationTranslations": [
       "以……身份/作为……而出名",
       "变得出名",
-      ""
+      "著名人物"
     ]
   },
   {
@@ -1925,7 +1925,8 @@ const VOCAB_EXTRA = [
     "collocationTranslations": [
       "适应；融入",
       "适合……；融入……",
-      "适合……"
+      "适合……",
+      "保持健康"
     ]
   },
   {
@@ -2083,8 +2084,8 @@ const VOCAB_EXTRA = [
     "translation": "这两个计划中，我更喜欢前者。",
     "note": "the former指前者，the latter指后者。",
     "collocationTranslations": [
-      "",
-      ""
+      "前者……后者……",
+      "以前的学生"
     ]
   },
   {
@@ -2105,9 +2106,9 @@ const VOCAB_EXTRA = [
     "translation": "幸运的是，事故中没有人受伤。",
     "note": "fortunately常用于句首，修饰整个句子。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对某人来说幸运的是",
+      "很幸运能做某事",
+      "财富；发财"
     ]
   },
   {
@@ -2128,9 +2129,9 @@ const VOCAB_EXTRA = [
     "translation": "我期待收到你的来信。",
     "note": "look forward to中的to是介词，后接名词或动名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "期待；盼望",
+      "向前移动；取得进展",
+      "提出；提议"
     ]
   },
   {
@@ -2151,9 +2152,9 @@ const VOCAB_EXTRA = [
     "translation": "这所学校创办于1950年。",
     "note": "found是建立；find的过去式和过去分词是found，注意区分。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "创办一家公司",
+      "成立于……",
+      "……的基础；……的建立"
     ]
   },
   {
@@ -2174,9 +2175,9 @@ const VOCAB_EXTRA = [
     "translation": "这家博物馆周日免费参观。",
     "note": "free of charge表示免费；be free to do表示可以自由做某事。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "可以自由做某事",
+      "免费",
+      "释放某人"
     ]
   },
   {
@@ -2197,9 +2198,9 @@ const VOCAB_EXTRA = [
     "translation": "言论自由是一项重要权利。",
     "note": "freedom常与of或to do搭配。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "言论自由",
+      "做某事的自由",
+      "享有自由"
     ]
   },
   {
@@ -2220,9 +2221,9 @@ const VOCAB_EXTRA = [
     "translation": "经常练习有助于改善发音。",
     "note": "frequent是形容词；frequently是副词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "频繁的拜访",
+      "频繁的变化",
+      "频繁发生"
     ]
   },
   {
@@ -2243,9 +2244,9 @@ const VOCAB_EXTRA = [
     "translation": "短暂散步能让你重新振作。",
     "note": "fresh water表示淡水；fresh start表示新的开始。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "新鲜空气",
+      "淡水",
+      "新的开始"
     ]
   },
   {
@@ -2266,9 +2267,9 @@ const VOCAB_EXTRA = [
     "translation": "他们的友谊已经持续多年。",
     "note": "friendly虽以-ly结尾但通常是形容词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "建立友谊",
+      "亲密的友谊",
+      "与……的友谊"
     ]
   },
   {
@@ -2289,9 +2290,9 @@ const VOCAB_EXTRA = [
     "translation": "巨大的声响吓到了那个小孩。",
     "note": "frightened描述人的感受；frightening描述令人害怕的事物。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "害怕……",
+      "吓得某人做某事",
+      "一次令人害怕的经历"
     ]
   },
   {
@@ -2312,9 +2313,9 @@ const VOCAB_EXTRA = [
     "translation": "心脏起到泵的作用。",
     "note": "function as表示起……作用；function of表示……的功能。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "……的功能",
+      "充当；起……作用",
+      "发挥作用"
     ]
   },
   {
@@ -2335,9 +2336,9 @@ const VOCAB_EXTRA = [
     "translation": "这个组织为教育筹集资金。",
     "note": "fund可作名词或动词；funding常指资金支持。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "筹集资金",
+      "用于……的基金",
+      "资助一个项目"
     ]
   },
   {
@@ -2358,9 +2359,9 @@ const VOCAB_EXTRA = [
     "translation": "如需更多信息，请联系我们。",
     "note": "further可表示程度上的进一步；farther更常表示实际距离。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "更多信息",
+      "进一步研究",
+      "进一步发展某人的事业"
     ]
   },
   {
@@ -2381,9 +2382,9 @@ const VOCAB_EXTRA = [
     "translation": "你可以从这个项目中获得宝贵经验。",
     "note": "gain强调逐渐获得或增加；gain weight表示体重增加。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "获得经验",
+      "体重增加",
+      "收益；获益"
     ]
   },
   {
@@ -2404,9 +2405,9 @@ const VOCAB_EXTRA = [
     "translation": "总的来说，这个计划似乎合理。",
     "note": "in general表示总体而言；generally speaking常作句首插入语。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "总的来说",
+      "总体概念",
+      "一般而言"
     ]
   },
   {
@@ -2427,9 +2428,9 @@ const VOCAB_EXTRA = [
     "translation": "年轻一代有不同的兴趣。",
     "note": "generation gap表示代沟；power generation表示发电。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "年轻一代",
+      "发电",
+      "代沟"
     ]
   },
   {
@@ -2450,9 +2451,9 @@ const VOCAB_EXTRA = [
     "translation": "她很愿意付出自己的时间。",
     "note": "be generous to sb.表示对某人慷慨；with后可接时间、金钱等。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "在……方面慷慨",
+      "对某人慷慨",
+      "慷慨的提议"
     ]
   },
   {
@@ -2473,9 +2474,9 @@ const VOCAB_EXTRA = [
     "translation": "他说话的声音很温和。",
     "note": "gentle描述态度、声音或动作温和。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "温柔的声音",
+      "轻柔的压力",
+      "温柔地对待某人"
     ]
   },
   {
@@ -2496,9 +2497,9 @@ const VOCAB_EXTRA = [
     "translation": "设定明确目标能帮助你保持专注。",
     "note": "set a goal表示设定目标；achieve/reach a goal表示实现目标。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "实现目标",
+      "设定目标",
+      "达到目标"
     ]
   },
   {
@@ -2519,9 +2520,9 @@ const VOCAB_EXTRA = [
     "translation": "她的理科成绩非常优秀。",
     "note": "grade可指学校年级、成绩等级或评分。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "取得好成绩",
+      "给学生评分",
+      "A级；甲等"
     ]
   },
   {
@@ -2542,9 +2543,9 @@ const VOCAB_EXTRA = [
     "translation": "学习需要随着时间逐步进步。",
     "note": "gradual为形容词；gradually为副词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "逐渐的变化",
+      "逐步改善",
+      "逐渐增加"
     ]
   },
   {
@@ -2565,9 +2566,9 @@ const VOCAB_EXTRA = [
     "translation": "他去年大学毕业。",
     "note": "graduate from表示从某学校毕业；graduate in表示毕业于某专业。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "从……毕业",
+      "毕业于……专业",
+      "大学毕业生"
     ]
   },
   {
@@ -2588,9 +2589,9 @@ const VOCAB_EXTRA = [
     "translation": "大学授予了她一项奖学金。",
     "note": "grant sb. sth.表示授予某人某物；take...for granted表示想当然。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "给予许可",
+      "授予某人某物",
+      "认为……理所当然"
     ]
   },
   {
@@ -2611,9 +2612,9 @@ const VOCAB_EXTRA = [
     "translation": "我很感激你给予的帮助。",
     "note": "常用结构be grateful to sb. for sth.。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "因某事而感谢某人",
+      "深表感激",
+      "表达感谢"
     ]
   },
   {
@@ -2634,9 +2635,9 @@ const VOCAB_EXTRA = [
     "translation": "她的自信心有了很大提升。",
     "note": "greatly修饰动词或过去分词，表示程度很大。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "大大改善",
+      "受到极大影响",
+      "差异很大"
     ]
   },
   {
@@ -2657,9 +2658,9 @@ const VOCAB_EXTRA = [
     "translation": "经常阅读有助于个人成长。",
     "note": "growth既可指生物生长，也可指数量、经济或个人发展。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "经济增长",
+      "个人成长",
+      "增长率"
     ]
   },
   {
@@ -2680,9 +2681,9 @@ const VOCAB_EXTRA = [
     "translation": "睡前阅读已经成了一个习惯。",
     "note": "habit通常指长期形成的行为；get into the habit of后接名词或动名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "养成习惯",
+      "养成……的习惯",
+      "改掉习惯"
     ]
   },
   {
@@ -2703,9 +2704,9 @@ const VOCAB_EXTRA = [
     "translation": "她知道如何处理困难的情况。",
     "note": "handle作动词表示处理或应付，语气较直接。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "处理问题",
+      "应对压力",
+      "门把手"
     ]
   },
   {
@@ -2726,9 +2727,9 @@ const VOCAB_EXTRA = [
     "translation": "摄入过多糖分可能有害健康。",
     "note": "do harm to与be harmful to都表示对……有害。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对……造成伤害",
+      "对……有害",
+      "没有受到伤害"
     ]
   },
   {
@@ -2749,9 +2750,9 @@ const VOCAB_EXTRA = [
     "translation": "吸烟有害肺部健康。",
     "note": "形容词harmful常与介词to搭配。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对……有害",
+      "有害影响",
+      "有害物质"
     ]
   },
   {
@@ -2772,9 +2773,9 @@ const VOCAB_EXTRA = [
     "translation": "农民们秋天忙着收割水稻。",
     "note": "harvest既可指收割行为，也可指收获的成果。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "收获季节",
+      "收割庄稼",
+      "大丰收"
     ]
   },
   {
@@ -2795,9 +2796,9 @@ const VOCAB_EXTRA = [
     "translation": "午饭后我们朝车站走去。",
     "note": "head for表示朝某地前进；head作负责人时可作名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "前往；朝……去",
+      "校长；班主任",
+      "团队负责人"
     ]
   },
   {
@@ -2818,9 +2819,9 @@ const VOCAB_EXTRA = [
     "translation": "经常锻炼有益健康。",
     "note": "health是名词；healthy是形容词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "身体健康",
+      "医疗保健",
+      "心理健康"
     ]
   },
   {
@@ -2841,9 +2842,9 @@ const VOCAB_EXTRA = [
     "translation": "健康的生活方式包括充足的睡眠。",
     "note": "healthy可形容人、饮食、环境或发展状况。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "健康饮食",
+      "保持健康",
+      "健康的生活方式"
     ]
   },
   {
