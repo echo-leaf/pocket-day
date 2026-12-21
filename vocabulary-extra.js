@@ -3672,7 +3672,7 @@ const VOCAB_EXTRA = [
     "note": "keep pace with表示跟上；pace oneself表示合理安排速度。",
     "collocationTranslations": [
       "按照自己的节奏",
-      ""
+      "跟上……的步伐"
     ]
   },
   {
@@ -3692,8 +3692,8 @@ const VOCAB_EXTRA = [
     "translation": "这家公司提供一揽子在线服务。",
     "note": "package可指实体包裹、组合方案或软件包。",
     "collocationTranslations": [
-      "",
-      ""
+      "一揽子交易；套餐",
+      "包装产品"
     ]
   },
   {
@@ -3713,8 +3713,8 @@ const VOCAB_EXTRA = [
     "translation": "鼓励所有学生参与课堂讨论。",
     "note": "participate是不及物动词，通常与in连用。",
     "collocationTranslations": [
-      "",
-      ""
+      "参与；参加",
+      "积极参与"
     ]
   },
   {
@@ -3734,8 +3734,8 @@ const VOCAB_EXTRA = [
     "translation": "你做这个决定有什么特别的原因吗？",
     "note": "in particular表示尤其；be particular about表示对……挑剔或讲究。",
     "collocationTranslations": [
-      "",
-      ""
+      "尤其；特别",
+      "对……讲究；挑剔"
     ]
   },
   {
@@ -3755,8 +3755,8 @@ const VOCAB_EXTRA = [
     "translation": "阅读这段文章并回答问题。",
     "note": "阅读题中的passage通常指文章或语篇。",
     "collocationTranslations": [
-      "",
-      ""
+      "阅读文章；选文",
+      "一段时间的流逝"
     ]
   },
   {
@@ -3776,8 +3776,8 @@ const VOCAB_EXTRA = [
     "translation": "每位乘客都必须系好安全带。",
     "note": "passenger指乘坐交通工具的人；driver指驾驶员。",
     "collocationTranslations": [
-      "",
-      ""
+      "航空旅客",
+      "客运列车"
     ]
   },
   {
@@ -3798,9 +3798,9 @@ const VOCAB_EXTRA = [
     "translation": "学习一项新技能需要时间和耐心。",
     "note": "patience是不可数名词；patient作名词时表示病人。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "有耐心",
+      "失去耐心",
+      "耐心地"
     ]
   },
   {
@@ -3820,8 +3820,8 @@ const VOCAB_EXTRA = [
     "translation": "学习新事物时请对自己耐心一些。",
     "note": "be patient with sb.表示对某人有耐心。",
     "collocationTranslations": [
-      "",
-      ""
+      "对……有耐心",
+      "病人护理"
     ]
   },
   {
@@ -3841,8 +3841,8 @@ const VOCAB_EXTRA = [
     "translation": "这些数据呈现出明显的规律。",
     "note": "pattern可指规律、行为模式或装饰图案。",
     "collocationTranslations": [
-      "",
-      ""
+      "遵循一种模式",
+      "行为模式"
     ]
   },
   {
@@ -3863,9 +3863,9 @@ const VOCAB_EXTRA = [
     "translation": "学生们将表演一部短剧。",
     "note": "perform a task表示执行任务；perform an experiment表示做实验。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "执行任务",
+      "表现良好",
+      "进行实验"
     ]
   },
   {
@@ -3885,8 +3885,8 @@ const VOCAB_EXTRA = [
     "translation": "定期反馈能够改善表现。",
     "note": "performance可指个人表现、舞台表演或机器性能。",
     "collocationTranslations": [
-      "",
-      ""
+      "进行表演",
+      "工作表现"
     ]
   },
   {
@@ -3906,8 +3906,8 @@ const VOCAB_EXTRA = [
     "translation": "这个地区经历了一段快速发展的时期。",
     "note": "period可指时间阶段、学校课时或标点句号。",
     "collocationTranslations": [
-      "",
-      ""
+      "一段时间",
+      "在此期间"
     ]
   },
   {
@@ -3927,8 +3927,8 @@ const VOCAB_EXTRA = [
     "translation": "这次维修旨在提供一个长期解决方案。",
     "note": "permanent与temporary相对。",
     "collocationTranslations": [
-      "",
-      ""
+      "长期工作；固定工作",
+      "永久性的改变"
     ]
   },
   {
@@ -3948,8 +3948,8 @@ const VOCAB_EXTRA = [
     "translation": "规定不允许访客拍照。",
     "note": "permit sb. to do表示允许某人做某事。",
     "collocationTranslations": [
-      "",
-      ""
+      "允许某人做某事",
+      "如果天气允许"
     ]
   },
   {
@@ -3969,8 +3969,8 @@ const VOCAB_EXTRA = [
     "translation": "你需要获得许可才能使用这个房间。",
     "note": "permission通常不可数；ask permission to do表示请求许可。",
     "collocationTranslations": [
-      "",
-      ""
+      "请求许可",
+      "经允许"
     ]
   },
   {
@@ -3990,8 +3990,8 @@ const VOCAB_EXTRA = [
     "translation": "她说服朋友加入这个项目。",
     "note": "persuade强调成功说服；try to persuade不保证成功。",
     "collocationTranslations": [
-      "",
-      ""
+      "说服某人做某事",
+      "劝说某人做某事"
     ]
   },
   {
@@ -4011,8 +4011,8 @@ const VOCAB_EXTRA = [
     "translation": "气候变化是一种复杂的全球现象。",
     "note": "phenomenon的常见复数是phenomena。",
     "collocationTranslations": [
-      "",
-      ""
+      "自然现象",
+      "社会现象"
     ]
   },
   {
@@ -4032,8 +4032,8 @@ const VOCAB_EXTRA = [
     "translation": "规律的身体活动有益健康。",
     "note": "physical可指身体层面、物理学或客观存在。",
     "collocationTranslations": [
-      "",
-      ""
+      "身体健康",
+      "体育活动；身体活动"
     ]
   },
   {
@@ -4053,8 +4053,8 @@ const VOCAB_EXTRA = [
     "translation": "物理学帮助我们理解自然界如何运作。",
     "note": "physics以-s结尾但学科名通常作单数。",
     "collocationTranslations": [
-      "",
-      ""
+      "学习物理",
+      "物理实验"
     ]
   },
   {
@@ -4074,8 +4074,8 @@ const VOCAB_EXTRA = [
     "translation": "请用浅显的语言解释规则。",
     "note": "plain language表示通俗易懂的语言；plain还可指平原。",
     "collocationTranslations": [
-      "",
-      ""
+      "通俗易懂的语言",
+      "便服；便装"
     ]
   },
   {
@@ -4095,8 +4095,8 @@ const VOCAB_EXTRA = [
     "translation": "我们计划下周参观科学博物馆。",
     "note": "plan to do表示计划做某事。",
     "collocationTranslations": [
-      "",
-      ""
+      "计划做某事",
+      "制订计划"
     ]
   },
   {
@@ -4116,8 +4116,8 @@ const VOCAB_EXTRA = [
     "translation": "下课后我们进行了一次愉快的交谈。",
     "note": "pleasant描述令人愉快；pleased描述人的感受。",
     "collocationTranslations": [
-      "",
-      ""
+      "宜人的天气",
+      "愉快的经历"
     ]
   },
   {
@@ -4137,8 +4137,8 @@ const VOCAB_EXTRA = [
     "translation": "老师对学生们的进步感到满意。",
     "note": "be pleased with表示对……满意。",
     "collocationTranslations": [
-      "",
-      ""
+      "对……感到满意",
+      "很高兴做某事"
     ]
   },
   {
@@ -4158,8 +4158,8 @@ const VOCAB_EXTRA = [
     "translation": "完成这项任务还有充足的时间。",
     "note": "plenty of可修饰可数复数或不可数名词。",
     "collocationTranslations": [
-      "",
-      ""
+      "大量的；充足的",
+      "有很多事可做"
     ]
   },
   {
@@ -4179,8 +4179,8 @@ const VOCAB_EXTRA = [
     "translation": "学校出台了一项新的出勤政策。",
     "note": "policy表示政策或原则；politics表示政治活动或政治学。",
     "collocationTranslations": [
-      "",
-      ""
+      "政府政策",
+      "隐私政策"
     ]
   },
   {
@@ -4200,8 +4200,8 @@ const VOCAB_EXTRA = [
     "translation": "这本书研究了该国的政治制度。",
     "note": "political是形容词；politics是名词。",
     "collocationTranslations": [
-      "",
-      ""
+      "政治制度",
+      "政治辩论"
     ]
   },
   {
@@ -4221,8 +4221,8 @@ const VOCAB_EXTRA = [
     "translation": "这位政治家回答了公众提出的问题。",
     "note": "politician指从事政治活动的人，语境中可褒可贬。",
     "collocationTranslations": [
-      "",
-      ""
+      "地方政治家",
+      "当选的政治家"
     ]
   },
   {
@@ -4242,8 +4242,8 @@ const VOCAB_EXTRA = [
     "translation": "她对国际政治感兴趣。",
     "note": "politics作学科名时通常作单数。",
     "collocationTranslations": [
-      "",
-      ""
+      "国际政治",
+      "地方政治"
     ]
   },
   {
@@ -4263,8 +4263,8 @@ const VOCAB_EXTRA = [
     "translation": "这款应用很受年轻学习者欢迎。",
     "note": "popular with/among表示受某群体欢迎。",
     "collocationTranslations": [
-      "",
-      ""
+      "受……欢迎",
+      "在……中流行"
     ]
   },
   {
@@ -4284,8 +4284,8 @@ const VOCAB_EXTRA = [
     "translation": "这座城市的人口增长很快。",
     "note": "the population作整体时谓语常用单数。",
     "collocationTranslations": [
-      "",
-      ""
+      "世界人口",
+      "人口增长"
     ]
   },
   {
@@ -4305,8 +4305,8 @@ const VOCAB_EXTRA = [
     "translation": "面对困难时尽量保持积极的态度。",
     "note": "positive还可表示正数或检测阳性。",
     "collocationTranslations": [
-      "",
-      ""
+      "积极的态度",
+      "积极影响"
     ]
   },
   {
@@ -4326,8 +4326,8 @@ const VOCAB_EXTRA = [
     "translation": "这家博物馆收藏着一批珍贵画作。",
     "note": "in possession of表示拥有；in the possession of表示由……拥有。",
     "collocationTranslations": [
-      "",
-      ""
+      "拥有一项技能",
+      "拥有；持有"
     ]
   },
   {
@@ -4347,8 +4347,8 @@ const VOCAB_EXTRA = [
     "translation": "请保管好个人物品。",
     "note": "表示具体个人物品时常用复数possessions。",
     "collocationTranslations": [
-      "",
-      ""
+      "个人财物",
+      "取得对……的占有"
     ]
   },
   {
@@ -4368,8 +4368,8 @@ const VOCAB_EXTRA = [
     "translation": "每个学生都有进步的潜力。",
     "note": "potential作名词时常与reach/develop搭配。",
     "collocationTranslations": [
-      "",
-      ""
+      "潜在风险",
+      "发挥某人的潜力"
     ]
   },
   {
@@ -4389,8 +4389,8 @@ const VOCAB_EXTRA = [
     "translation": "这门课程让学生掌握实用技能。",
     "note": "practical强调可操作或有用；practicable强调可行。",
     "collocationTranslations": [
-      "",
-      ""
+      "实用建议",
+      "实践技能"
     ]
   },
   {
@@ -4411,9 +4411,9 @@ const VOCAB_EXTRA = [
     "translation": "你需要定期练习来改善发音。",
     "note": "美式practice兼作名词和动词；英式名词practice、动词practise。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "实际上；在实践中",
+      "练习做某事",
+      "付诸实践"
     ]
   },
   {
@@ -4433,8 +4433,8 @@ const VOCAB_EXTRA = [
     "translation": "请准确描述这个问题。",
     "note": "precise强调准确无误；accurate强调与事实或标准相符。",
     "collocationTranslations": [
-      "",
-      ""
+      "精确测量",
+      "确切地说"
     ]
   },
   {
@@ -4454,8 +4454,8 @@ const VOCAB_EXTRA = [
     "translation": "提前一个月预测天气很困难。",
     "note": "predict后可接名词或that从句。",
     "collocationTranslations": [
-      "",
-      ""
+      "预测未来",
+      "预测……"
     ]
   },
   {
@@ -4475,8 +4475,8 @@ const VOCAB_EXTRA = [
     "translation": "这个预测被证明是正确的。",
     "note": "prediction表示预测结果或行为。",
     "collocationTranslations": [
-      "",
-      ""
+      "作出预测",
+      "天气预报"
     ]
   },
   {
@@ -4496,8 +4496,8 @@ const VOCAB_EXTRA = [
     "translation": "我更喜欢阅读而不是看电视。",
     "note": "prefer A to B中的to是介词，后接名词或doing。",
     "collocationTranslations": [
-      "",
-      ""
+      "比起B更喜欢A",
+      "比起做B更喜欢做A"
     ]
   },
   {
@@ -4517,8 +4517,8 @@ const VOCAB_EXTRA = [
     "translation": "不同学习者有不同的偏好。",
     "note": "preference for表示对……的偏爱。",
     "collocationTranslations": [
-      "",
-      ""
+      "偏爱……",
+      "优先于……"
     ]
   },
   {
@@ -4539,9 +4539,9 @@ const VOCAB_EXTRA = [
     "translation": "我们正在为期末考试做准备。",
     "note": "prepare for sth.与prepare sth.用法不同。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "为……做准备",
+      "准备做某事",
+      "使某人为……做好准备"
     ]
   },
   {
@@ -4561,8 +4561,8 @@ const VOCAB_EXTRA = [
     "translation": "充分准备是成功演讲的关键。",
     "note": "preparation通常不可数；make preparations常用复数。",
     "collocationTranslations": [
-      "",
-      ""
+      "为……做准备",
+      "做好准备"
     ]
   },
   {
@@ -4582,8 +4582,8 @@ const VOCAB_EXTRA = [
     "translation": "我们必须为子孙后代保护自然环境。",
     "note": "preserve强调防止损坏或消失。",
     "collocationTranslations": [
-      "",
-      ""
+      "保护自然",
+      "保存食物"
     ]
   },
   {
@@ -4603,8 +4603,8 @@ const VOCAB_EXTRA = [
     "translation": "主席在仪式上向学生们发表讲话。",
     "note": "president可指总统、机构主席或大学校长。",
     "collocationTranslations": [
-      "",
-      ""
+      "公司总裁",
+      "学生会主席"
     ]
   },
   {
@@ -4625,9 +4625,9 @@ const VOCAB_EXTRA = [
     "translation": "许多学生在重要考试前会感到压力。",
     "note": "pressure既可指心理压力，也可指物理压强。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "在压力之下",
+      "血压",
+      "给……施加压力"
     ]
   },
   {
@@ -4647,8 +4647,8 @@ const VOCAB_EXTRA = [
     "translation": "系安全带可以防止严重受伤。",
     "note": "prevent sb. from doing表示阻止某人做某事。",
     "collocationTranslations": [
-      "",
-      ""
+      "阻止某人做某事",
+      "预防事故"
     ]
   },
   {
@@ -4668,8 +4668,8 @@ const VOCAB_EXTRA = [
     "translation": "请在上课前阅读上一章。",
     "note": "previous to较正式，后接名词或动名词。",
     "collocationTranslations": [
-      "",
-      ""
+      "以前的经验",
+      "前一天"
     ]
   },
   {
