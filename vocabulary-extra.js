@@ -4926,7 +4926,8 @@ const VOCAB_EXTRA = [
     "translation": "你的发音取得了很大进步。",
     "note": "progress作名词通常不可数；作动词重音常在第二音节。",
     "collocationTranslations": [
-      "进行中；在进展中"
+      "取得进步",
+      "进行中"
     ]
   },
   {
@@ -5284,6 +5285,7 @@ const VOCAB_EXTRA = [
     "translation": "学校为学生提供免费的学习资料。",
     "note": "两种结构均表示向某人提供某物。",
     "collocationTranslations": [
+      "向某人提供某物",
       "为某人提供某物"
     ]
   },
@@ -5569,7 +5571,8 @@ const VOCAB_EXTRA = [
     "note": "decide后可接to do；decision常与make搭配。",
     "collocationTranslations": [
       "决定做某事",
-      "决定；选定"
+      "决定；选定",
+      "作出决定"
     ]
   },
   {
