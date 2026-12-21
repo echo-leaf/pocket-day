@@ -17355,6 +17355,443 @@ const VOCAB_EXTRA = [
     "新鲜食材",
     "关键要素"
   ]
+},
+{
+  "word": "judgment",
+  "phonetic": "/ˈdʒʌdʒmənt/",
+  "pos": "n.",
+  "meaning": "判断；判决；意见",
+  "forms": "judge v./n. 判断；judgeable adj. 可判断的；judicial adj. 司法的",
+  "family": [
+    "judge v./n. 判断；judgeable adj. 可判断的；judicial adj. 司法的"
+  ],
+  "collocations": [
+    "make a judgment",
+    "in one's judgment",
+    "judgment call"
+  ],
+  "example": "You should not make a judgment too quickly.",
+  "translation": "你不应该过早作出判断。",
+  "note": "judgment可指个人判断或法律判决；英式拼写也常见judgement。",
+  "collocationTranslations": [
+    "作出判断",
+    "依某人看来",
+    "需要临场判断的决定"
+  ]
+},
+{
+  "word": "judicial",
+  "phonetic": "/dʒuːˈdɪʃl/",
+  "pos": "adj.",
+  "meaning": "司法的；法庭的",
+  "forms": "judiciary n. 司法机构；judicially adv. 司法上",
+  "family": [
+    "judiciary n. 司法机构；judicially adv. 司法上"
+  ],
+  "collocations": [
+    "judicial system",
+    "judicial decision",
+    "judicial review"
+  ],
+  "example": "The judicial system must protect individual rights.",
+  "translation": "司法制度必须保护个人权利。",
+  "note": "judicial与法律审判有关；区分judicious（明智的）。",
+  "collocationTranslations": [
+    "司法制度",
+    "司法判决",
+    "司法审查"
+  ]
+},
+{
+  "word": "junior",
+  "phonetic": "/ˈdʒuːniə(r)/",
+  "pos": "adj./n.",
+  "meaning": "年少的；资历较浅的；低年级学生",
+  "forms": "juniority n. 资历较浅；senior adj./n. 年长的/资深者",
+  "family": [
+    "juniority n. 资历较浅；senior adj./n. 年长的/资深者"
+  ],
+  "collocations": [
+    "junior student",
+    "junior to",
+    "junior position"
+  ],
+  "example": "She is two years junior to me.",
+  "translation": "她比我小两岁。",
+  "note": "junior to表示比……资历浅或年纪小，比较对象后接to。",
+  "collocationTranslations": [
+    "低年级学生",
+    "比……资历浅",
+    "初级职位"
+  ]
+},
+{
+  "word": "knowledge",
+  "phonetic": "/ˈnɒlɪdʒ/",
+  "pos": "n.",
+  "meaning": "知识；学问；了解",
+  "forms": "knowledgeable adj. 知识渊博的；know v. 知道；known adj. 已知的",
+  "family": [
+    "knowledgeable adj. 知识渊博的；know v. 知道；known adj. 已知的"
+  ],
+  "collocations": [
+    "gain knowledge",
+    "knowledge of",
+    "to the best of one's knowledge"
+  ],
+  "example": "Reading helps us gain knowledge.",
+  "translation": "阅读帮助我们获取知识。",
+  "note": "knowledge通常作不可数名词；a good knowledge of表示对……有充分了解。",
+  "collocationTranslations": [
+    "获取知识",
+    "对……的了解",
+    "据某人所知"
+  ]
+},
+{
+  "word": "laboratory",
+  "phonetic": "/ləˈbɒrətri/",
+  "pos": "n.",
+  "meaning": "实验室；研究室",
+  "forms": "lab n. 实验室；laboratory-based adj. 基于实验室的",
+  "family": [
+    "lab n. 实验室；laboratory-based adj. 基于实验室的"
+  ],
+  "collocations": [
+    "in the laboratory",
+    "laboratory equipment",
+    "lab experiment"
+  ],
+  "example": "The samples were tested in the laboratory.",
+  "translation": "这些样本在实验室里接受了检测。",
+  "note": "laboratory常缩写为lab；实验报告需区分观察结果与推断。",
+  "collocationTranslations": [
+    "在实验室里",
+    "实验室设备",
+    "实验室实验"
+  ]
+},
+{
+  "word": "lack",
+  "phonetic": "/læk/",
+  "pos": "n./v.",
+  "meaning": "缺乏；不足；没有",
+  "forms": "lacking adj. 缺乏的；lack of 缺少；lacking in 缺乏",
+  "family": [
+    "lacking adj. 缺乏的；lack of 缺少；lacking in 缺乏"
+  ],
+  "collocations": [
+    "lack confidence",
+    "a lack of",
+    "for lack of"
+  ],
+  "example": "The plan failed because of a lack of support.",
+  "translation": "由于缺乏支持，这项计划失败了。",
+  "note": "lack作名词常用a lack of；作动词可直接接宾语。",
+  "collocationTranslations": [
+    "缺乏信心",
+    "缺乏……",
+    "因为缺少……"
+  ]
+},
+{
+  "word": "largely",
+  "phonetic": "/ˈlɑːdʒli/",
+  "pos": "adv.",
+  "meaning": "主要地；大部分；在很大程度上",
+  "forms": "large adj. 大的；largeness n. 大小；largely based on 主要基于",
+  "family": [
+    "large adj. 大的；largeness n. 大小；largely based on 主要基于"
+  ],
+  "collocations": [
+    "largely because",
+    "largely depend on",
+    "largely unchanged"
+  ],
+  "example": "The result was largely due to careful planning.",
+  "translation": "结果在很大程度上归功于周密计划。",
+  "note": "largely常修饰原因、程度或组成比例，不表示完全。",
+  "collocationTranslations": [
+    "主要因为",
+    "主要取决于",
+    "基本未变"
+  ]
+},
+{
+  "word": "latest",
+  "phonetic": "/ˈleɪtɪst/",
+  "pos": "adj./n.",
+  "meaning": "最新的；最近的；最新消息",
+  "forms": "late adj./adv. 迟的；lately adv. 最近；later adv. 后来",
+  "family": [
+    "late adj./adv. 迟的；lately adv. 最近；later adv. 后来"
+  ],
+  "collocations": [
+    "the latest news",
+    "latest version",
+    "at the latest"
+  ],
+  "example": "Have you read the latest report?",
+  "translation": "你看过最新的报告了吗？",
+  "note": "latest是late的最高级；lately表示最近，不能互换。",
+  "collocationTranslations": [
+    "最新消息",
+    "最新版本",
+    "最迟"
+  ]
+},
+{
+  "word": "length",
+  "phonetic": "/leŋθ/",
+  "pos": "n.",
+  "meaning": "长度；时间长短；篇幅",
+  "forms": "lengthen v. 加长；lengthy adj. 冗长的；long adj. 长的",
+  "family": [
+    "lengthen v. 加长；lengthy adj. 冗长的；long adj. 长的"
+  ],
+  "collocations": [
+    "the length of",
+    "at length",
+    "in length"
+  ],
+  "example": "The length of the bridge is two kilometres.",
+  "translation": "这座桥长两公里。",
+  "note": "at length可表示详细地或终于；length是long的名词形式。",
+  "collocationTranslations": [
+    "……的长度",
+    "详细地/终于",
+    "长度为"
+  ]
+},
+{
+  "word": "liberal",
+  "phonetic": "/ˈlɪbərəl/",
+  "pos": "adj.",
+  "meaning": "开明的；宽松的；丰富的",
+  "forms": "liberally adv. 宽大地；liberalism n. 自由主义；liberality n. 慷慨",
+  "family": [
+    "liberally adv. 宽大地；liberalism n. 自由主义；liberality n. 慷慨"
+  ],
+  "collocations": [
+    "liberal education",
+    "liberal use of",
+    "liberal attitude"
+  ],
+  "example": "The course encourages liberal thinking.",
+  "translation": "这门课程鼓励开放包容的思考。",
+  "note": "liberal含义随语境变化，可指教育、人生态度或政策较宽松。",
+  "collocationTranslations": [
+    "通识教育",
+    "大量使用……",
+    "开明的态度"
+  ]
+},
+{
+  "word": "license",
+  "phonetic": "/ˈlaɪsns/",
+  "pos": "n./v.",
+  "meaning": "许可证；执照；许可",
+  "forms": "licensed adj. 获许可的；licensing n. 授权；licence英式拼写（名词）",
+  "family": [
+    "licensed adj. 获许可的；licensing n. 授权；licence英式拼写（名词）"
+  ],
+  "collocations": [
+    "driving license",
+    "license sb. to do",
+    "business license"
+  ],
+  "example": "You need a license to drive a car.",
+  "translation": "开车需要驾驶执照。",
+  "note": "美式英语license可作名词和动词；英式英语名词常写licence。",
+  "collocationTranslations": [
+    "驾驶执照",
+    "授权某人做某事",
+    "营业执照"
+  ]
+},
+{
+  "word": "margin",
+  "phonetic": "/ˈmɑːdʒɪn/",
+  "pos": "n.",
+  "meaning": "边缘；页边空白；差额；余地",
+  "forms": "marginal adj. 边缘的；marginally adv. 略微地；marginalize v. 边缘化",
+  "family": [
+    "marginal adj. 边缘的；marginally adv. 略微地；marginalize v. 边缘化"
+  ],
+  "collocations": [
+    "profit margin",
+    "wide margin",
+    "in the margin"
+  ],
+  "example": "The team won by a narrow margin.",
+  "translation": "这支队伍以微弱优势获胜。",
+  "note": "margin可指利润率、差距、页边空白或安全余量。",
+  "collocationTranslations": [
+    "利润率",
+    "较大差距",
+    "在页边空白处"
+  ]
+},
+{
+  "word": "meanwhile",
+  "phonetic": "/ˈmiːnwaɪl/",
+  "pos": "adv./n.",
+  "meaning": "与此同时；在此期间",
+  "forms": "meanwhile表示时间衔接；in the meantime 同义表达",
+  "family": [
+    "meanwhile表示时间衔接；in the meantime 同义表达"
+  ],
+  "collocations": [
+    "meanwhile",
+    "in the meantime",
+    "meanwhile, back at home"
+  ],
+  "example": "I prepared dinner; meanwhile, he set the table.",
+  "translation": "我准备晚餐，与此同时他摆好了餐具。",
+  "note": "meanwhile常作连接性副词，连接两个同时发生的情况。",
+  "collocationTranslations": [
+    "与此同时",
+    "在此期间",
+    "与此同时，在家里"
+  ]
+},
+{
+  "word": "mechanism",
+  "phonetic": "/ˈmekənɪzəm/",
+  "pos": "n.",
+  "meaning": "机制；结构；机械装置",
+  "forms": "mechanical adj. 机械的；mechanically adv. 机械地；mechanize v. 使机械化",
+  "family": [
+    "mechanical adj. 机械的；mechanically adv. 机械地；mechanize v. 使机械化"
+  ],
+  "collocations": [
+    "the mechanism of",
+    "control mechanism",
+    "safety mechanism"
+  ],
+  "example": "Scientists are studying the mechanism of memory.",
+  "translation": "科学家正在研究记忆的机制。",
+  "note": "mechanism既可指生物或社会运行机制，也可指机器结构。",
+  "collocationTranslations": [
+    "……的机制",
+    "控制机制",
+    "安全装置"
+  ]
+},
+{
+  "word": "media",
+  "phonetic": "/ˈmiːdiə/",
+  "pos": "n.",
+  "meaning": "媒体；传播媒介；medium的复数",
+  "forms": "medium n. 媒介；mediate v. 调解；mediator n. 调解人",
+  "family": [
+    "medium n. 媒介；mediate v. 调解；mediator n. 调解人"
+  ],
+  "collocations": [
+    "social media",
+    "mass media",
+    "media coverage"
+  ],
+  "example": "Social media can spread information quickly.",
+  "translation": "社交媒体能够快速传播信息。",
+  "note": "media传统上是medium的复数，但现代英语中常作为集合名词使用。",
+  "collocationTranslations": [
+    "社交媒体",
+    "大众媒体",
+    "媒体报道"
+  ]
+},
+{
+  "word": "mental",
+  "phonetic": "/ˈmentl/",
+  "pos": "adj.",
+  "meaning": "精神的；心理的；智力的",
+  "forms": "mentally adv. 精神上；mentality n. 心态；mental health 心理健康",
+  "family": [
+    "mentally adv. 精神上；mentality n. 心态；mental health 心理健康"
+  ],
+  "collocations": [
+    "mental health",
+    "mental effort",
+    "mental ability"
+  ],
+  "example": "Exercise can improve both physical and mental health.",
+  "translation": "锻炼能够改善身体和心理健康。",
+  "note": "mental描述心理或智力方面；与physical（身体的）相对。",
+  "collocationTranslations": [
+    "心理健康",
+    "脑力劳动",
+    "智力能力"
+  ]
+},
+{
+  "word": "migrate",
+  "phonetic": "/maɪˈɡreɪt/",
+  "pos": "v.",
+  "meaning": "迁徙；移居；迁移",
+  "forms": "migration n. 迁徙；migrant n. 移民；migratory adj. 迁徙的",
+  "family": [
+    "migration n. 迁徙；migrant n. 移民；migratory adj. 迁徙的"
+  ],
+  "collocations": [
+    "migrate to",
+    "migrate from",
+    "birds migrate"
+  ],
+  "example": "Many birds migrate south in winter.",
+  "translation": "许多鸟在冬天向南迁徙。",
+  "note": "migrate可指动物季节性迁徙、人类移居或数据系统迁移。",
+  "collocationTranslations": [
+    "迁往……",
+    "从……迁出",
+    "鸟类迁徙"
+  ]
+},
+{
+  "word": "minority",
+  "phonetic": "/maɪˈnɒrəti/",
+  "pos": "n.",
+  "meaning": "少数；少数群体；少数民族",
+  "forms": "minor adj. 较小的；minority-owned adj. 少数群体拥有的；majority n. 多数",
+  "family": [
+    "minor adj. 较小的；minority-owned adj. 少数群体拥有的；majority n. 多数"
+  ],
+  "collocations": [
+    "minority group",
+    "the minority",
+    "minority language"
+  ],
+  "example": "Only a small minority disagreed with the plan.",
+  "translation": "只有一小部分人不同意这项计划。",
+  "note": "a minority of后接名词；谓语单复数需结合后面名词和语义。",
+  "collocationTranslations": [
+    "少数群体",
+    "少数派",
+    "少数民族语言"
+  ]
+},
+{
+  "word": "mixture",
+  "phonetic": "/ˈmɪkstʃə(r)/",
+  "pos": "n.",
+  "meaning": "混合物；混合；结合",
+  "forms": "mix v./n. 混合；mixed adj. 混合的；mixing n. 混合",
+  "family": [
+    "mix v./n. 混合；mixed adj. 混合的；mixing n. 混合"
+  ],
+  "collocations": [
+    "a mixture of",
+    "mixture of gases",
+    "stir the mixture"
+  ],
+  "example": "Air is a mixture of different gases.",
+  "translation": "空气是多种气体的混合物。",
+  "note": "mixture强调不同成分混合在一起；化学中要区分混合物与纯净物。",
+  "collocationTranslations": [
+    "……的混合物",
+    "气体混合物",
+    "搅拌混合物"
+  ]
 }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
