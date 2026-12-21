@@ -752,6 +752,11 @@ const VOCAB=[
     ],
     "example": "Children acquire language through interaction.",
     "translation": "儿童通过互动习得语言。",
-    "note": "acquire常强调逐步获得知识、技能或资产；gain更宽泛。"
+    "note": "acquire常强调逐步获得知识、技能或资产；gain更宽泛。",
+    "collocationTranslations": [
+      "获取知识",
+      "掌握一项技能",
+      "收购一家公司"
+    ]
   }
 ];
