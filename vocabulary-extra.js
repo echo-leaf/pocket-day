@@ -8847,6 +8847,629 @@ const VOCAB_EXTRA = [
     "example": "We need to reduce plastic waste.",
     "translation": "我们需要减少塑料垃圾。",
     "note": "reduce by表示减少了多少；reduce to表示减少到多少。"
+  },
+  {
+    "word": "safety",
+    "phonetic": "/ˈseɪfti/",
+    "pos": "n.",
+    "meaning": "安全；安全性；安全措施",
+    "forms": "safe adj. 安全的；safely adv. 安全地；safeguard n./v. 保障",
+    "family": [
+      "safe adj. 安全的",
+      "safely adv. 安全地",
+      "safeguard n./v. 保障"
+    ],
+    "collocations": [
+      "road safety",
+      "safety measures",
+      "for safety reasons"
+    ],
+    "collocationTranslations": [
+      "道路安全",
+      "安全措施",
+      "出于安全原因"
+    ],
+    "example": "Road safety is everyone's responsibility.",
+    "translation": "道路安全是每个人的责任。",
+    "note": "safety是名词，safe是形容词；safety measures表示安全措施。"
+  },
+  {
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "pos": "n.",
+    "meaning": "薪水；薪资",
+    "forms": "salaried adj. 领薪水的；salaryman n. 工薪族",
+    "family": [
+      "salaried adj. 领薪水的",
+      "salaryman n. 工薪族"
+    ],
+    "collocations": [
+      "annual salary",
+      "earn a salary",
+      "salary increase"
+    ],
+    "collocationTranslations": [
+      "年薪",
+      "领取薪水",
+      "加薪"
+    ],
+    "example": "She earns a good annual salary.",
+    "translation": "她的年薪不错。",
+    "note": "salary通常指按月或按年领取的固定薪水；wage常指按小时或周计算的工资。"
+  },
+  {
+    "word": "satisfy",
+    "phonetic": "/ˈsætɪsfaɪ/",
+    "pos": "v.",
+    "meaning": "使满意；满足；符合",
+    "forms": "satisfaction n. 满意；satisfactory adj. 令人满意的；satisfied adj. 满意的",
+    "family": [
+      "satisfaction n. 满意",
+      "satisfactory adj. 令人满意的",
+      "satisfied adj. 满意的"
+    ],
+    "collocations": [
+      "satisfy a need",
+      "be satisfied with",
+      "satisfy the requirements"
+    ],
+    "collocationTranslations": [
+      "满足需求",
+      "对……感到满意",
+      "符合要求"
+    ],
+    "example": "The result did not satisfy the customers.",
+    "translation": "这个结果没有让顾客满意。",
+    "note": "satisfy是动词；satisfied描述人的感受，satisfactory描述事物令人满意。"
+  },
+  {
+    "word": "save",
+    "phonetic": "/seɪv/",
+    "pos": "v./n.",
+    "meaning": "拯救；节省；储蓄；保存",
+    "forms": "saving n. 储蓄；savings n. 存款；saved adj. 获救的",
+    "family": [
+      "saving n. 储蓄",
+      "savings n. 存款",
+      "saved adj. 获救的"
+    ],
+    "collocations": [
+      "save money",
+      "save time",
+      "save one's life"
+    ],
+    "collocationTranslations": [
+      "存钱",
+      "节省时间",
+      "挽救某人的生命"
+    ],
+    "example": "Taking the bus can save time.",
+    "translation": "乘公交车可以节省时间。",
+    "note": "save可表示节约、储蓄或拯救；save one's life表示救某人的命。"
+  },
+  {
+    "word": "scale",
+    "phonetic": "/skeɪl/",
+    "pos": "n./v.",
+    "meaning": "规模；比例尺；等级；攀登",
+    "forms": "scalable adj. 可扩展的；scaling n. 缩放；scale up 扩大规模",
+    "family": [
+      "scalable adj. 可扩展的",
+      "scaling n. 缩放",
+      "scale up 扩大规模"
+    ],
+    "collocations": [
+      "on a large scale",
+      "scale model",
+      "scale up production"
+    ],
+    "collocationTranslations": [
+      "大规模地",
+      "比例模型",
+      "扩大生产规模"
+    ],
+    "example": "The project was carried out on a large scale.",
+    "translation": "这个项目是大规模开展的。",
+    "note": "on a large scale表示大规模地；scale model表示按比例缩小的模型。"
+  },
+  {
+    "word": "scene",
+    "phonetic": "/siːn/",
+    "pos": "n.",
+    "meaning": "场景；现场；景色；场面",
+    "forms": "scenic adj. 风景优美的；scenery n. 风景；scene-setting n. 场景设置",
+    "family": [
+      "scenic adj. 风景优美的",
+      "scenery n. 风景",
+      "scene-setting n. 场景设置"
+    ],
+    "collocations": [
+      "at the scene",
+      "a beautiful scene",
+      "scene of the accident"
+    ],
+    "collocationTranslations": [
+      "在现场",
+      "美丽的景色",
+      "事故现场"
+    ],
+    "example": "The police arrived at the scene quickly.",
+    "translation": "警察迅速赶到了现场。",
+    "note": "scene可指具体场景或事件现场；scenery通常指自然风景，不可数。"
+  },
+  {
+    "word": "schedule",
+    "phonetic": "/ˈʃedjuːl/",
+    "pos": "n./v.",
+    "meaning": "日程安排；时间表；安排",
+    "forms": "scheduled adj. 预定的；scheduler n. 调度员；scheduling n. 排期",
+    "family": [
+      "scheduled adj. 预定的",
+      "scheduler n. 调度员",
+      "scheduling n. 排期"
+    ],
+    "collocations": [
+      "on schedule",
+      "ahead of schedule",
+      "schedule a meeting"
+    ],
+    "collocationTranslations": [
+      "按计划；准时",
+      "提前",
+      "安排会议"
+    ],
+    "example": "The train arrived on schedule.",
+    "translation": "火车准时到达。",
+    "note": "on schedule表示按计划；ahead of schedule表示提前。"
+  },
+  {
+    "word": "science",
+    "phonetic": "/ˈsaɪəns/",
+    "pos": "n.",
+    "meaning": "科学；理科",
+    "forms": "scientist n. 科学家；scientific adj. 科学的；scientifically adv. 科学地",
+    "family": [
+      "scientist n. 科学家",
+      "scientific adj. 科学的",
+      "scientifically adv. 科学地"
+    ],
+    "collocations": [
+      "science fiction",
+      "modern science",
+      "science education"
+    ],
+    "collocationTranslations": [
+      "科幻小说",
+      "现代科学",
+      "科学教育"
+    ],
+    "example": "Science helps us understand the world.",
+    "translation": "科学帮助我们理解世界。",
+    "note": "science通常不可数；science fiction常缩写为sci-fi。"
+  },
+  {
+    "word": "scientific",
+    "phonetic": "/ˌsaɪənˈtɪfɪk/",
+    "pos": "adj.",
+    "meaning": "科学的；系统的",
+    "forms": "scientifically adv. 科学地；scientist n. 科学家；science n. 科学",
+    "family": [
+      "scientifically adv. 科学地",
+      "scientist n. 科学家",
+      "science n. 科学"
+    ],
+    "collocations": [
+      "scientific research",
+      "scientific method",
+      "scientific evidence"
+    ],
+    "collocationTranslations": [
+      "科学研究",
+      "科学方法",
+      "科学证据"
+    ],
+    "example": "The claim needs scientific evidence.",
+    "translation": "这一说法需要科学证据。",
+    "note": "scientific作形容词；scientifically作副词，修饰动词或形容词。"
+  },
+  {
+    "word": "score",
+    "phonetic": "/skɔː(r)/",
+    "pos": "n./v.",
+    "meaning": "分数；得分；比分；刻划",
+    "forms": "scorer n. 得分者；scoring n. 得分；scoreless adj. 零分的",
+    "family": [
+      "scorer n. 得分者",
+      "scoring n. 得分",
+      "scoreless adj. 零分的"
+    ],
+    "collocations": [
+      "get a high score",
+      "score a goal",
+      "keep score"
+    ],
+    "collocationTranslations": [
+      "取得高分",
+      "进球得分",
+      "记分"
+    ],
+    "example": "Our team scored two goals.",
+    "translation": "我们队进了两个球。",
+    "note": "score作动词表示得分；score a goal表示进球。"
+  },
+  {
+    "word": "search",
+    "phonetic": "/sɜːtʃ/",
+    "pos": "v./n.",
+    "meaning": "搜索；搜查；寻找",
+    "forms": "research n./v. 研究；researcher n. 研究人员；searchable adj. 可检索的",
+    "family": [
+      "research n./v. 研究",
+      "researcher n. 研究人员",
+      "searchable adj. 可检索的"
+    ],
+    "collocations": [
+      "search for",
+      "search a place",
+      "in search of"
+    ],
+    "collocationTranslations": [
+      "寻找",
+      "搜查某个地方",
+      "寻找；寻求"
+    ],
+    "example": "They searched for the missing child.",
+    "translation": "他们寻找失踪的孩子。",
+    "note": "search for强调寻找目标；search a place表示搜查某地。"
+  },
+  {
+    "word": "season",
+    "phonetic": "/ˈsiːzn/",
+    "pos": "n./v.",
+    "meaning": "季节；时期；给……调味",
+    "forms": "seasonal adj. 季节性的；seasoning n. 调味料；seasoned adj. 经验丰富的",
+    "family": [
+      "seasonal adj. 季节性的",
+      "seasoning n. 调味料",
+      "seasoned adj. 经验丰富的"
+    ],
+    "collocations": [
+      "rainy season",
+      "holiday season",
+      "in season"
+    ],
+    "collocationTranslations": [
+      "雨季",
+      "假日季",
+      "当季；应季"
+    ],
+    "example": "Many birds migrate during the winter season.",
+    "translation": "许多鸟在冬季迁徙。",
+    "note": "season可指一年四季之一，也可指特定活动时期。"
+  },
+  {
+    "word": "secure",
+    "phonetic": "/sɪˈkjʊə(r)/",
+    "pos": "adj./v.",
+    "meaning": "安全的；稳固的；获得；保护",
+    "forms": "security n. 安全；securely adv. 安全地；insecure adj. 不安全的",
+    "family": [
+      "security n. 安全",
+      "securely adv. 安全地",
+      "insecure adj. 不安全的"
+    ],
+    "collocations": [
+      "secure a job",
+      "secure the building",
+      "a secure connection"
+    ],
+    "collocationTranslations": [
+      "获得一份工作",
+      "确保建筑物安全",
+      "安全连接"
+    ],
+    "example": "We need to secure the doors before leaving.",
+    "translation": "离开前我们需要锁好门。",
+    "note": "secure作动词可表示获得或使安全；security是名词“安全”。"
+  },
+  {
+    "word": "security",
+    "phonetic": "/sɪˈkjʊərəti/",
+    "pos": "n.",
+    "meaning": "安全；保障；安保；证券",
+    "forms": "secure adj./v. 安全的；security guard n. 保安；insecurity n. 不安全",
+    "family": [
+      "secure adj./v. 安全的",
+      "security guard n. 保安",
+      "insecurity n. 不安全"
+    ],
+    "collocations": [
+      "national security",
+      "security check",
+      "financial security"
+    ],
+    "collocationTranslations": [
+      "国家安全",
+      "安全检查",
+      "经济保障"
+    ],
+    "example": "Security checks are required at the entrance.",
+    "translation": "入口处需要进行安全检查。",
+    "note": "security可指安全状态、安保措施或经济保障。"
+  },
+  {
+    "word": "seek",
+    "phonetic": "/siːk/",
+    "pos": "v.",
+    "meaning": "寻找；寻求；试图",
+    "forms": "sought 过去式/过去分词；seeker n. 寻求者；sought-after adj. 受欢迎的",
+    "family": [
+      "sought 过去式/过去分词",
+      "seeker n. 寻求者",
+      "sought-after adj. 受欢迎的"
+    ],
+    "collocations": [
+      "seek advice",
+      "seek help",
+      "seek to do"
+    ],
+    "collocationTranslations": [
+      "征求建议",
+      "寻求帮助",
+      "试图做某事"
+    ],
+    "example": "You should seek advice from a teacher.",
+    "translation": "你应该向老师征求建议。",
+    "note": "seek较正式，常用于seek help/advice；过去式和过去分词为sought。"
+  },
+  {
+    "word": "select",
+    "phonetic": "/sɪˈlekt/",
+    "pos": "v./adj.",
+    "meaning": "选择；挑选；精选的",
+    "forms": "selection n. 选择；selective adj. 有选择性的；selectively adv. 有选择地",
+    "family": [
+      "selection n. 选择",
+      "selective adj. 有选择性的",
+      "selectively adv. 有选择地"
+    ],
+    "collocations": [
+      "select a candidate",
+      "carefully selected",
+      "select from"
+    ],
+    "collocationTranslations": [
+      "挑选一名候选人",
+      "精心挑选的",
+      "从……中选择"
+    ],
+    "example": "Please select one answer.",
+    "translation": "请选择一个答案。",
+    "note": "select较正式，强调经过考虑的挑选；selection是名词。"
+  },
+  {
+    "word": "serious",
+    "phonetic": "/ˈsɪəriəs/",
+    "pos": "adj.",
+    "meaning": "严肃的；严重的；认真的",
+    "forms": "seriously adv. 严肃地；seriousness n. 严重性；认真",
+    "family": [
+      "seriously adv. 严肃地",
+      "seriousness n. 严重性",
+      "认真"
+    ],
+    "collocations": [
+      "a serious problem",
+      "take sth. seriously",
+      "serious about"
+    ],
+    "collocationTranslations": [
+      "严重的问题",
+      "认真对待某事",
+      "对……认真"
+    ],
+    "example": "We should take environmental problems seriously.",
+    "translation": "我们应该认真对待环境问题。",
+    "note": "take sth. seriously表示认真对待某事；serious about表示对某事认真。"
+  },
+  {
+    "word": "serve",
+    "phonetic": "/sɜːv/",
+    "pos": "v.",
+    "meaning": "服务；服役；供应；担任",
+    "forms": "service n. 服务；servant n. 仆人；server n. 服务员/服务器；serving n. 一份",
+    "family": [
+      "service n. 服务",
+      "servant n. 仆人",
+      "server n. 服务员/服务器"
+    ],
+    "collocations": [
+      "serve the public",
+      "serve as",
+      "serve a meal"
+    ],
+    "collocationTranslations": [
+      "为公众服务",
+      "担任；充当",
+      "供应饭菜"
+    ],
+    "example": "The building serves as a library.",
+    "translation": "这栋楼用作图书馆。",
+    "note": "serve as表示担任或充当；serve sb.表示为某人服务。"
+  },
+  {
+    "word": "service",
+    "phonetic": "/ˈsɜːvɪs/",
+    "pos": "n./v.",
+    "meaning": "服务；公共事业；维修；服役",
+    "forms": "serve v. 服务；servant n. 仆人；serviceable adj. 耐用的",
+    "family": [
+      "serve v. 服务",
+      "servant n. 仆人",
+      "serviceable adj. 耐用的"
+    ],
+    "collocations": [
+      "customer service",
+      "public service",
+      "out of service"
+    ],
+    "collocationTranslations": [
+      "客户服务",
+      "公共服务",
+      "停止服务；不能使用"
+    ],
+    "example": "Good customer service is important.",
+    "translation": "良好的客户服务很重要。",
+    "note": "service可指服务或公共事业；out of service表示暂停使用。"
+  },
+  {
+    "word": "set",
+    "phonetic": "/set/",
+    "pos": "v./n.",
+    "meaning": "放置；设定；一套；集合",
+    "forms": "setting n. 环境；设置；settable adj. 可设置的；set-up n. 组织；安排",
+    "family": [
+      "setting n. 环境",
+      "设置",
+      "settable adj. 可设置的"
+    ],
+    "collocations": [
+      "set a goal",
+      "set an example",
+      "set off"
+    ],
+    "collocationTranslations": [
+      "设定目标",
+      "树立榜样",
+      "出发；引爆"
+    ],
+    "example": "She set a good example for the team.",
+    "translation": "她为团队树立了好榜样。",
+    "note": "set的过去式和过去分词均为set；set off可表示出发或引爆。"
+  },
+  {
+    "word": "settle",
+    "phonetic": "/ˈsetl/",
+    "pos": "v.",
+    "meaning": "解决；定居；安顿；结账",
+    "forms": "settlement n. 定居点；解决；settler n. 定居者；settled adj. 稳定的",
+    "family": [
+      "settlement n. 定居点",
+      "解决",
+      "settler n. 定居者"
+    ],
+    "collocations": [
+      "settle a problem",
+      "settle down",
+      "settle in"
+    ],
+    "collocationTranslations": [
+      "解决问题",
+      "安定下来",
+      "适应新环境；安顿下来"
+    ],
+    "example": "They decided to settle in the countryside.",
+    "translation": "他们决定在乡下定居。",
+    "note": "settle down表示安定下来；settle in表示适应新环境。"
+  },
+  {
+    "word": "several",
+    "phonetic": "/ˈsevrəl/",
+    "pos": "det./pron.",
+    "meaning": "几个；数个；各自的",
+    "forms": "severally adv. 分别地；severalty n. 分别所有",
+    "family": [
+      "severally adv. 分别地",
+      "severalty n. 分别所有"
+    ],
+    "collocations": [
+      "several times",
+      "several reasons",
+      "several of"
+    ],
+    "collocationTranslations": [
+      "好几次",
+      "几个原因",
+      "……中的几个"
+    ],
+    "example": "I have visited the city several times.",
+    "translation": "我去过这座城市好几次。",
+    "note": "several修饰可数名词复数，表示数量不多的几个。"
+  },
+  {
+    "word": "share",
+    "phonetic": "/ʃeə(r)/",
+    "pos": "v./n.",
+    "meaning": "分享；分担；股份；份额",
+    "forms": "shared adj. 共享的；sharing n. 分享；shareholder n. 股东",
+    "family": [
+      "shared adj. 共享的",
+      "sharing n. 分享",
+      "shareholder n. 股东"
+    ],
+    "collocations": [
+      "share sth. with sb.",
+      "share an opinion",
+      "a fair share"
+    ],
+    "collocationTranslations": [
+      "与某人分享某物",
+      "持有相同观点",
+      "公平的一份"
+    ],
+    "example": "Please share your ideas with the group.",
+    "translation": "请与小组分享你的想法。",
+    "note": "share sth. with sb.表示与某人分享某物；share也可指股份。"
+  },
+  {
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪfɪkənt/",
+    "pos": "adj.",
+    "meaning": "重要的；显著的；有意义的",
+    "forms": "significance n. 重要性；significantly adv. 显著地；signify v. 表示",
+    "family": [
+      "significance n. 重要性",
+      "significantly adv. 显著地",
+      "signify v. 表示"
+    ],
+    "collocations": [
+      "a significant change",
+      "significant difference",
+      "be significant to"
+    ],
+    "collocationTranslations": [
+      "显著变化",
+      "显著差异",
+      "对……有重要意义"
+    ],
+    "example": "There has been a significant improvement.",
+    "translation": "已经有了显著的改善。",
+    "note": "significant强调重要或显著；significance是名词“重要性”。"
+  },
+  {
+    "word": "similar",
+    "phonetic": "/ˈsɪmələ(r)/",
+    "pos": "adj.",
+    "meaning": "相似的；类似的",
+    "forms": "similarity n. 相似性；similarly adv. 同样地；dissimilar adj. 不同的",
+    "family": [
+      "similarity n. 相似性",
+      "similarly adv. 同样地",
+      "dissimilar adj. 不同的"
+    ],
+    "collocations": [
+      "be similar to",
+      "similar in size",
+      "a similar situation"
+    ],
+    "collocationTranslations": [
+      "与……相似",
+      "大小相似",
+      "类似的情况"
+    ],
+    "example": "My answer is similar to yours.",
+    "translation": "我的答案和你的相似。",
+    "note": "similar to表示与……相似；similarity表示相似之处。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
