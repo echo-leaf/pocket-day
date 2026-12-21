@@ -7985,5 +7985,620 @@ const VOCAB_EXTRA = [
     "note": "necessary常用于It is necessary for sb to do sth句型。"
   }
 ]
+,
+[
+  {
+    "word": "observe",
+    "phonetic": "/əbˈzɜːv/",
+    "pos": "v.",
+    "meaning": "观察；遵守；评论",
+    "forms": "observation n. 观察；observer n. 观察者；observant adj. 善于观察的",
+    "family": [
+      "observation n. 观察",
+      "observer n. 观察者",
+      "observant adj. 善于观察的"
+    ],
+    "collocations": [
+      "observe a change",
+      "observe the rules",
+      "closely observe"
+    ],
+    "collocationTranslations": [
+      "观察到变化",
+      "遵守规则",
+      "仔细观察"
+    ],
+    "example": "Scientists observed a change in the experiment.",
+    "translation": "科学家观察到了实验中的变化。",
+    "note": "observe既可表示观察，也可表示遵守规则或法律。"
+  },
+  {
+    "word": "obtain",
+    "phonetic": "/əbˈteɪn/",
+    "pos": "v.",
+    "meaning": "获得；得到",
+    "forms": "obtainable adj. 可获得的；obtaining n. 获得",
+    "family": [
+      "obtainable adj. 可获得的",
+      "obtaining n. 获得"
+    ],
+    "collocations": [
+      "obtain permission",
+      "obtain information",
+      "obtain a degree"
+    ],
+    "collocationTranslations": [
+      "获得许可",
+      "获取信息",
+      "取得学位"
+    ],
+    "example": "You must obtain permission before entering.",
+    "translation": "进入前必须获得许可。",
+    "note": "obtain较正式，强调通过努力或程序取得。"
+  },
+  {
+    "word": "obvious",
+    "phonetic": "/ˈɒbviəs/",
+    "pos": "adj.",
+    "meaning": "明显的；显而易见的",
+    "forms": "obviously adv. 显然；obviousness n. 明显",
+    "family": [
+      "obviously adv. 显然",
+      "obviousness n. 明显"
+    ],
+    "collocations": [
+      "an obvious reason",
+      "it is obvious that",
+      "obvious mistake"
+    ],
+    "collocationTranslations": [
+      "明显的原因",
+      "显然……",
+      "明显的错误"
+    ],
+    "example": "It is obvious that she is unhappy.",
+    "translation": "显然她不开心。",
+    "note": "It is obvious that...是常见表达；obvious不等于简单的simple。"
+  },
+  {
+    "word": "occasion",
+    "phonetic": "/əˈkeɪʒn/",
+    "pos": "n.",
+    "meaning": "场合；时机；时刻；理由",
+    "forms": "occasional adj. 偶尔的；occasionally adv. 偶尔",
+    "family": [
+      "occasional adj. 偶尔的",
+      "occasionally adv. 偶尔"
+    ],
+    "collocations": [
+      "on this occasion",
+      "special occasion",
+      "on occasion"
+    ],
+    "collocationTranslations": [
+      "这一次；在这种情况下",
+      "特殊场合",
+      "有时；偶尔"
+    ],
+    "example": "We met on a special occasion.",
+    "translation": "我们在一个特殊场合相遇。",
+    "note": "occasion常指特定场合；on occasion表示有时。"
+  },
+  {
+    "word": "occupy",
+    "phonetic": "/ˈɒkjupaɪ/",
+    "pos": "v.",
+    "meaning": "占据；占用；使忙碌",
+    "forms": "occupation n. 职业；占领；occupied adj. 忙碌的；occupant n. 居住者",
+    "family": [
+      "occupation n. 职业",
+      "占领",
+      "occupied adj. 忙碌的"
+    ],
+    "collocations": [
+      "occupy a seat",
+      "be occupied with",
+      "occupy one's time"
+    ],
+    "collocationTranslations": [
+      "占一个座位",
+      "忙于……",
+      "占用某人的时间"
+    ],
+    "example": "The desk is occupied with books.",
+    "translation": "桌子上堆满了书。",
+    "note": "be occupied with sth表示忙于某事；occupation也表示职业。"
+  },
+  {
+    "word": "occur",
+    "phonetic": "/əˈkɜː(r)/",
+    "pos": "v.",
+    "meaning": "发生；出现；想到",
+    "forms": "occurrence n. 发生的事；reoccur v. 再次发生",
+    "family": [
+      "occurrence n. 发生的事",
+      "reoccur v. 再次发生"
+    ],
+    "collocations": [
+      "occur to sb",
+      "occur frequently",
+      "an error occurs"
+    ],
+    "collocationTranslations": [
+      "某人突然想到",
+      "频繁发生",
+      "出现错误"
+    ],
+    "example": "A good idea occurred to me.",
+    "translation": "我突然想到一个好主意。",
+    "note": "sth occur to sb表示某人突然想到某事；occur不用于被动语态表达发生。"
+  },
+  {
+    "word": "ocean",
+    "phonetic": "/ˈəʊʃn/",
+    "pos": "n.",
+    "meaning": "海洋；洋",
+    "forms": "oceanic adj. 海洋的；oceanographer n. 海洋学家",
+    "family": [
+      "oceanic adj. 海洋的",
+      "oceanographer n. 海洋学家"
+    ],
+    "collocations": [
+      "ocean pollution",
+      "across the ocean",
+      "ocean currents"
+    ],
+    "collocationTranslations": [
+      "海洋污染",
+      "横渡海洋",
+      "洋流"
+    ],
+    "example": "Ocean pollution threatens marine life.",
+    "translation": "海洋污染威胁海洋生物。",
+    "note": "ocean通常指大洋；sea多指海或近海。"
+  },
+  {
+    "word": "offer",
+    "phonetic": "/ˈɒfə(r)/",
+    "pos": "v./n.",
+    "meaning": "提供；主动提出；提议；报价",
+    "forms": "offering n. 提供物；offerer n. 提供者",
+    "family": [
+      "offering n. 提供物",
+      "offerer n. 提供者"
+    ],
+    "collocations": [
+      "offer to help",
+      "offer sb sth",
+      "accept an offer"
+    ],
+    "collocationTranslations": [
+      "主动提出帮忙",
+      "给某人提供某物",
+      "接受提议/录用"
+    ],
+    "example": "He offered to carry my bag.",
+    "translation": "他主动提出帮我拿包。",
+    "note": "offer to do sth表示主动提出做某事；offer sb sth也可说offer sth to sb。"
+  },
+  {
+    "word": "officer",
+    "phonetic": "/ˈɒfɪsə(r)/",
+    "pos": "n.",
+    "meaning": "官员；军官；警官；办事员",
+    "forms": "office n. 办公室；official adj./n. 官方的；官员",
+    "family": [
+      "office n. 办公室",
+      "official adj./n. 官方的",
+      "官员"
+    ],
+    "collocations": [
+      "police officer",
+      "officer in charge",
+      "senior officer"
+    ],
+    "collocationTranslations": [
+      "警官",
+      "主管人员",
+      "高级官员/军官"
+    ],
+    "example": "The police officer asked a few questions.",
+    "translation": "警官问了几个问题。",
+    "note": "officer指具体职务人员；official既可作形容词也可作名词。"
+  },
+  {
+    "word": "official",
+    "phonetic": "/əˈfɪʃl/",
+    "pos": "adj./n.",
+    "meaning": "官方的；正式的；官员",
+    "forms": "officially adv. 官方地；office n. 办公室；officialdom n. 官场",
+    "family": [
+      "officially adv. 官方地",
+      "office n. 办公室",
+      "officialdom n. 官场"
+    ],
+    "collocations": [
+      "official language",
+      "official announcement",
+      "official website"
+    ],
+    "collocationTranslations": [
+      "官方语言",
+      "正式公告",
+      "官方网站"
+    ],
+    "example": "The results will be announced on the official website.",
+    "translation": "结果将在官方网站上公布。",
+    "note": "official作形容词表示官方的；an official表示一名官员。"
+  },
+  {
+    "word": "operate",
+    "phonetic": "/ˈɒpəreɪt/",
+    "pos": "v.",
+    "meaning": "操作；运转；经营；做手术",
+    "forms": "operation n. 操作；手术；operator n. 操作员；operational adj. 运作中的",
+    "family": [
+      "operation n. 操作",
+      "手术",
+      "operator n. 操作员"
+    ],
+    "collocations": [
+      "operate a machine",
+      "operate on sb",
+      "operate efficiently"
+    ],
+    "collocationTranslations": [
+      "操作机器",
+      "给某人做手术",
+      "高效运转"
+    ],
+    "example": "Only trained staff can operate the machine.",
+    "translation": "只有受过训练的员工才能操作这台机器。",
+    "note": "operate on sb表示给某人做手术；operate a machine表示操作机器。"
+  },
+  {
+    "word": "opinion",
+    "phonetic": "/əˈpɪnjən/",
+    "pos": "n.",
+    "meaning": "意见；看法；评价",
+    "forms": "opinionated adj. 固执己见的；opinionatedly adv. 固执地",
+    "family": [
+      "opinionated adj. 固执己见的",
+      "opinionatedly adv. 固执地"
+    ],
+    "collocations": [
+      "in my opinion",
+      "have an opinion about",
+      "ask for an opinion"
+    ],
+    "collocationTranslations": [
+      "在我看来",
+      "对……有看法",
+      "征求意见"
+    ],
+    "example": "In my opinion, the plan is practical.",
+    "translation": "在我看来，这个计划切实可行。",
+    "note": "表达观点常用in my opinion；ask for one's opinion表示征求某人意见。"
+  },
+  {
+    "word": "opportunity",
+    "phonetic": "/ˌɒpəˈtjuːnəti/",
+    "pos": "n.",
+    "meaning": "机会；时机",
+    "forms": "opportune adj. 适当的；opportunely adv. 恰好地",
+    "family": [
+      "opportune adj. 适当的",
+      "opportunely adv. 恰好地"
+    ],
+    "collocations": [
+      "an opportunity to do",
+      "miss an opportunity",
+      "take the opportunity"
+    ],
+    "collocationTranslations": [
+      "做某事的机会",
+      "错过机会",
+      "抓住机会"
+    ],
+    "example": "This is a good opportunity to learn.",
+    "translation": "这是一个学习的好机会。",
+    "note": "opportunity后常接to do sth；也可说an opportunity for sb。"
+  },
+  {
+    "word": "oppose",
+    "phonetic": "/əˈpəʊz/",
+    "pos": "v.",
+    "meaning": "反对；抵制；使对立",
+    "forms": "opposition n. 反对；opposed adj. 反对的；opposing adj. 对立的",
+    "family": [
+      "opposition n. 反对",
+      "opposed adj. 反对的",
+      "opposing adj. 对立的"
+    ],
+    "collocations": [
+      "oppose the plan",
+      "be opposed to",
+      "strongly oppose"
+    ],
+    "collocationTranslations": [
+      "反对这个计划",
+      "反对……",
+      "强烈反对"
+    ],
+    "example": "Many residents oppose the new road.",
+    "translation": "许多居民反对修建这条新道路。",
+    "note": "oppose是及物动词；be opposed to中的to是介词，后接名词或动名词。"
+  },
+  {
+    "word": "option",
+    "phonetic": "/ˈɒpʃn/",
+    "pos": "n.",
+    "meaning": "选择；选项；选择权",
+    "forms": "optional adj. 可选择的；optionally adv. 可选择地",
+    "family": [
+      "optional adj. 可选择的",
+      "optionally adv. 可选择地"
+    ],
+    "collocations": [
+      "have no option but to",
+      "choose an option",
+      "optional course"
+    ],
+    "collocationTranslations": [
+      "除了……别无选择",
+      "选择一个选项",
+      "选修课"
+    ],
+    "example": "We had no option but to wait.",
+    "translation": "我们除了等待别无选择。",
+    "note": "have no option but to do表示除了做某事别无选择。"
+  },
+  {
+    "word": "ordinary",
+    "phonetic": "/ˈɔːdnri/",
+    "pos": "adj.",
+    "meaning": "普通的；平常的",
+    "forms": "ordinarily adv. 通常；extraordinary adj. 非凡的",
+    "family": [
+      "ordinarily adv. 通常",
+      "extraordinary adj. 非凡的"
+    ],
+    "collocations": [
+      "ordinary people",
+      "an ordinary day",
+      "nothing out of the ordinary"
+    ],
+    "collocationTranslations": [
+      "普通人",
+      "平常的一天",
+      "没有什么特别之处"
+    ],
+    "example": "It was just an ordinary day.",
+    "translation": "那只是平常的一天。",
+    "note": "ordinary强调普通；extraordinary表示非凡的、不同寻常的。"
+  },
+  {
+    "word": "organize",
+    "phonetic": "/ˈɔːɡənaɪz/",
+    "pos": "v.",
+    "meaning": "组织；安排；整理",
+    "forms": "organization n. 组织；organizer n. 组织者；organized adj. 有条理的",
+    "family": [
+      "organization n. 组织",
+      "organizer n. 组织者",
+      "organized adj. 有条理的"
+    ],
+    "collocations": [
+      "organize an event",
+      "organize information",
+      "well-organized"
+    ],
+    "collocationTranslations": [
+      "组织活动",
+      "整理信息",
+      "有条理的"
+    ],
+    "example": "The students organized a charity event.",
+    "translation": "学生们组织了一场慈善活动。",
+    "note": "organize可表示组织活动，也可表示整理材料；英式拼写organise。"
+  },
+  {
+    "word": "origin",
+    "phonetic": "/ˈɒrɪdʒɪn/",
+    "pos": "n.",
+    "meaning": "起源；来源；出身",
+    "forms": "original adj./n. 原来的；原作；originally adv. 最初；originate v. 起源",
+    "family": [
+      "original adj./n. 原来的",
+      "原作",
+      "originally adv. 最初"
+    ],
+    "collocations": [
+      "the origin of",
+      "of Chinese origin",
+      "country of origin"
+    ],
+    "collocationTranslations": [
+      "……的起源",
+      "有中国血统/来源于中国",
+      "原产国"
+    ],
+    "example": "No one knows the origin of the custom.",
+    "translation": "没人知道这个习俗的起源。",
+    "note": "origin强调起源或来源；original表示最初的或原创的。"
+  },
+  {
+    "word": "original",
+    "phonetic": "/əˈrɪdʒənl/",
+    "pos": "adj./n.",
+    "meaning": "原来的；原创的；原作",
+    "forms": "originality n. 独创性；originally adv. 最初；originate v. 起源",
+    "family": [
+      "originality n. 独创性",
+      "originally adv. 最初",
+      "originate v. 起源"
+    ],
+    "collocations": [
+      "original idea",
+      "original version",
+      "an original work"
+    ],
+    "collocationTranslations": [
+      "原创想法",
+      "原始版本",
+      "原创作品"
+    ],
+    "example": "The original plan was much simpler.",
+    "translation": "最初的计划简单得多。",
+    "note": "original可指最初版本，也可指原创作品；originally表示起初。"
+  },
+  {
+    "word": "otherwise",
+    "phonetic": "/ˈʌðəwaɪz/",
+    "pos": "adv./conj.",
+    "meaning": "否则；除此以外；在其他方面",
+    "forms": "other adj./pron. 其他的；otherwise adv. 否则",
+    "family": [
+      "other adj./pron. 其他的",
+      "otherwise adv. 否则"
+    ],
+    "collocations": [
+      "or otherwise",
+      "unless otherwise stated",
+      "think otherwise"
+    ],
+    "collocationTranslations": [
+      "或其他情况",
+      "除非另有说明",
+      "持不同看法"
+    ],
+    "example": "Hurry up; otherwise, we will be late.",
+    "translation": "快点，否则我们会迟到。",
+    "note": "otherwise常表示否则，连接两个分句时前面常用分号或逗号加连词语境。"
+  },
+  {
+    "word": "outcome",
+    "phonetic": "/ˈaʊtkʌm/",
+    "pos": "n.",
+    "meaning": "结果；结局",
+    "forms": "outcome-based adj. 以结果为导向的；come out phr. 出现；出版",
+    "family": [
+      "outcome-based adj. 以结果为导向的",
+      "come out phr. 出现",
+      "出版"
+    ],
+    "collocations": [
+      "the outcome of",
+      "a positive outcome",
+      "expected outcome"
+    ],
+    "collocationTranslations": [
+      "……的结果",
+      "积极的结果",
+      "预期结果"
+    ],
+    "example": "The outcome of the test was surprising.",
+    "translation": "测试结果令人惊讶。",
+    "note": "outcome强调行动或过程最终产生的结果。"
+  },
+  {
+    "word": "outdoor",
+    "phonetic": "/ˈaʊtdɔː(r)/",
+    "pos": "adj.",
+    "meaning": "户外的；露天的",
+    "forms": "outdoors adv./n. 在户外；outdoor activity n. 户外活动",
+    "family": [
+      "outdoors adv./n. 在户外",
+      "outdoor activity n. 户外活动"
+    ],
+    "collocations": [
+      "outdoor activities",
+      "outdoor sports",
+      "outdoor equipment"
+    ],
+    "collocationTranslations": [
+      "户外活动",
+      "户外运动",
+      "户外装备"
+    ],
+    "example": "Outdoor activities are good for health.",
+    "translation": "户外活动有益健康。",
+    "note": "outdoor作形容词修饰名词；outdoors作副词或名词。"
+  },
+  {
+    "word": "overall",
+    "phonetic": "/ˌəʊvərˈɔːl/",
+    "pos": "adj./adv./n.",
+    "meaning": "总体的；全面的；总的来说",
+    "forms": "over adj./prep. 超过；all pron./det. 全部",
+    "family": [
+      "over adj./prep. 超过",
+      "all pron./det. 全部"
+    ],
+    "collocations": [
+      "overall performance",
+      "overall effect",
+      "overall, ..."
+    ],
+    "collocationTranslations": [
+      "整体表现",
+      "总体影响",
+      "总的来说……"
+    ],
+    "example": "Overall, the project was successful.",
+    "translation": "总的来说，这个项目很成功。",
+    "note": "overall可作形容词、副词；overall assessment表示总体评价。"
+  },
+  {
+    "word": "overcome",
+    "phonetic": "/ˌəʊvəˈkʌm/",
+    "pos": "v.",
+    "meaning": "克服；战胜；受到……困扰",
+    "forms": "overcame 过去式；overcome 过去分词；overcoming 现在分词",
+    "family": [
+      "overcame 过去式",
+      "overcome 过去分词",
+      "overcoming 现在分词"
+    ],
+    "collocations": [
+      "overcome difficulties",
+      "overcome fear",
+      "be overcome with"
+    ],
+    "collocationTranslations": [
+      "克服困难",
+      "战胜恐惧",
+      "因……而不能自持"
+    ],
+    "example": "She worked hard to overcome her fear.",
+    "translation": "她努力克服自己的恐惧。",
+    "note": "overcome是不规则动词：overcome—overcame—overcome。"
+  },
+  {
+    "word": "own",
+    "phonetic": "/əʊn/",
+    "pos": "adj./pron./v.",
+    "meaning": "自己的；拥有；承认",
+    "forms": "owner n. 所有人；ownership n. 所有权；owning n. 拥有",
+    "family": [
+      "owner n. 所有人",
+      "ownership n. 所有权",
+      "owning n. 拥有"
+    ],
+    "collocations": [
+      "on one's own",
+      "of one's own",
+      "own a business"
+    ],
+    "collocationTranslations": [
+      "独自；靠自己",
+      "属于自己的",
+      "拥有一家企业"
+    ],
+    "example": "He learned to live on his own.",
+    "translation": "他学会了独立生活。",
+    "note": "on one's own表示独自；of one's own表示属于某人自己的。"
+  }
+]
 ];
 VOCAB.push(...VOCAB_EXTRA);
