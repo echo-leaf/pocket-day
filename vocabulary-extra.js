@@ -13944,6 +13944,631 @@ const VOCAB_EXTRA = [
     "example": "Everyone has strengths and weaknesses.",
     "translation": "每个人都有优点和缺点。",
     "note": "weakness可指身体虚弱、性格弱点或某方面的缺点。"
+  },
+  {
+    "word": "subject",
+    "phonetic": "/ˈsʌbdʒɪkt/",
+    "pos": "n./adj./v.",
+    "meaning": "主题；学科；对象；受……支配的",
+    "forms": "subjective adj. 主观的；subject matter n. 主题；subjected adj. 遭受的",
+    "family": [
+      "subjective adj. 主观的",
+      "subject matter n. 主题",
+      "subjected adj. 遭受的"
+    ],
+    "collocations": [
+      "school subject",
+      "subject to",
+      "the subject of"
+    ],
+    "collocationTranslations": [
+      "学校科目",
+      "受……支配；取决于",
+      "……的主题"
+    ],
+    "example": "English is my favourite school subject.",
+    "translation": "英语是我最喜欢的学校科目。",
+    "note": "subject可指学科、主题或对象；be subject to表示受……影响或支配。"
+  },
+  {
+    "word": "succeed",
+    "phonetic": "/səkˈsiːd/",
+    "pos": "v.",
+    "meaning": "成功；继承；接替",
+    "forms": "success n. 成功；successful adj. 成功的；successfully adv. 成功地",
+    "family": [
+      "success n. 成功",
+      "successful adj. 成功的",
+      "successfully adv. 成功地"
+    ],
+    "collocations": [
+      "succeed in doing",
+      "succeed as",
+      "succeed to the throne"
+    ],
+    "collocationTranslations": [
+      "成功做成某事",
+      "作为……而成功",
+      "继承王位"
+    ],
+    "example": "She succeeded in passing the exam.",
+    "translation": "她成功通过了考试。",
+    "note": "succeed in doing表示成功做成某事；succeed后接in，不接to表示成功。"
+  },
+  {
+    "word": "success",
+    "phonetic": "/səkˈses/",
+    "pos": "n.",
+    "meaning": "成功；成就；成功的人或事",
+    "forms": "successful adj. 成功的；successfully adv. 成功地；succeed v. 成功",
+    "family": [
+      "successful adj. 成功的",
+      "successfully adv. 成功地",
+      "succeed v. 成功"
+    ],
+    "collocations": [
+      "achieve success",
+      "a great success",
+      "success in life"
+    ],
+    "collocationTranslations": [
+      "取得成功",
+      "非常成功的人/事",
+      "人生成功"
+    ],
+    "example": "Hard work is the key to success.",
+    "translation": "努力是成功的关键。",
+    "note": "success通常不可数，表示成功；a success可指成功的人或事。"
+  },
+  {
+    "word": "successful",
+    "phonetic": "/səkˈsesfl/",
+    "pos": "adj.",
+    "meaning": "成功的；达到目的的",
+    "forms": "success n. 成功；successfully adv. 成功地；succeed v. 成功",
+    "family": [
+      "success n. 成功",
+      "successfully adv. 成功地",
+      "succeed v. 成功"
+    ],
+    "collocations": [
+      "a successful business",
+      "be successful in",
+      "successful attempt"
+    ],
+    "collocationTranslations": [
+      "成功的企业",
+      "在……方面成功",
+      "成功的尝试"
+    ],
+    "example": "The experiment was successful.",
+    "translation": "实验成功了。",
+    "note": "be successful in表示在某方面成功；successful是形容词。"
+  },
+  {
+    "word": "successfully",
+    "phonetic": "/səkˈsesfəli/",
+    "pos": "adv.",
+    "meaning": "成功地；顺利地",
+    "forms": "success n. 成功；successful adj. 成功的；succeed v. 成功",
+    "family": [
+      "success n. 成功",
+      "successful adj. 成功的",
+      "succeed v. 成功"
+    ],
+    "collocations": [
+      "complete successfully",
+      "successfully solve",
+      "launch successfully"
+    ],
+    "collocationTranslations": [
+      "成功完成",
+      "成功解决",
+      "成功发射/推出"
+    ],
+    "example": "The team successfully completed the project.",
+    "translation": "团队成功完成了这个项目。",
+    "note": "successfully是副词，修饰动词，表示顺利完成。"
+  },
+  {
+    "word": "suffer",
+    "phonetic": "/ˈsʌfə(r)/",
+    "pos": "v.",
+    "meaning": "遭受；受苦；患病；变差",
+    "forms": "suffering n. 痛苦；sufferer n. 患者；suffered adj. 遭受的",
+    "family": [
+      "suffering n. 痛苦",
+      "sufferer n. 患者",
+      "suffered adj. 遭受的"
+    ],
+    "collocations": [
+      "suffer from",
+      "suffer a loss",
+      "suffer greatly"
+    ],
+    "collocationTranslations": [
+      "患有；遭受",
+      "遭受损失",
+      "遭受巨大痛苦"
+    ],
+    "example": "Many people suffer from lack of sleep.",
+    "translation": "许多人因睡眠不足而受苦。",
+    "note": "suffer from常接疾病或问题；suffer a loss表示遭受损失。"
+  },
+  {
+    "word": "sufficient",
+    "phonetic": "/səˈfɪʃnt/",
+    "pos": "adj.",
+    "meaning": "足够的；充分的",
+    "forms": "sufficiently adv. 足够地；sufficiency n. 充足；insufficient adj. 不足的",
+    "family": [
+      "sufficiently adv. 足够地",
+      "sufficiency n. 充足",
+      "insufficient adj. 不足的"
+    ],
+    "collocations": [
+      "sufficient evidence",
+      "be sufficient for",
+      "sufficient to do"
+    ],
+    "collocationTranslations": [
+      "充分的证据",
+      "足以满足……",
+      "足以做某事"
+    ],
+    "example": "There is sufficient evidence to support the claim.",
+    "translation": "有充分的证据支持这一说法。",
+    "note": "sufficient to do表示足以做某事；insufficient表示不足的。"
+  },
+  {
+    "word": "suggest",
+    "phonetic": "/səˈdʒest/",
+    "pos": "v.",
+    "meaning": "建议；提议；暗示；表明",
+    "forms": "suggestion n. 建议；suggestive adj. 暗示的；suggested adj. 建议的",
+    "family": [
+      "suggestion n. 建议",
+      "suggestive adj. 暗示的",
+      "suggested adj. 建议的"
+    ],
+    "collocations": [
+      "suggest doing",
+      "suggest that",
+      "suggest an idea"
+    ],
+    "collocationTranslations": [
+      "建议做某事",
+      "建议/暗示……",
+      "提出一个想法"
+    ],
+    "example": "I suggest taking a short break.",
+    "translation": "我建议短暂休息一下。",
+    "note": "suggest后接动名词或that从句；不能说suggest sb. to do。"
+  },
+  {
+    "word": "suggestion",
+    "phonetic": "/səˈdʒestʃən/",
+    "pos": "n.",
+    "meaning": "建议；提议；暗示",
+    "forms": "suggest v. 建议；suggestive adj. 暗示的；suggestible adj. 易受暗示的",
+    "family": [
+      "suggest v. 建议",
+      "suggestive adj. 暗示的",
+      "suggestible adj. 易受暗示的"
+    ],
+    "collocations": [
+      "make a suggestion",
+      "a useful suggestion",
+      "suggestion box"
+    ],
+    "collocationTranslations": [
+      "提出建议",
+      "有用的建议",
+      "意见箱"
+    ],
+    "example": "Thank you for your helpful suggestion.",
+    "translation": "谢谢你提出的有用建议。",
+    "note": "suggestion是可数名词；make a suggestion表示提出建议。"
+  },
+  {
+    "word": "suitable",
+    "phonetic": "/ˈsuːtəbl/",
+    "pos": "adj.",
+    "meaning": "合适的；适宜的；适当的",
+    "forms": "suit v. 适合；suitability n. 适合性；unsuitable adj. 不合适的",
+    "family": [
+      "suit v. 适合",
+      "suitability n. 适合性",
+      "unsuitable adj. 不合适的"
+    ],
+    "collocations": [
+      "be suitable for",
+      "a suitable candidate",
+      "suitable to do"
+    ],
+    "collocationTranslations": [
+      "适合……",
+      "合适的候选人",
+      "适合做某事"
+    ],
+    "example": "This book is suitable for beginners.",
+    "translation": "这本书适合初学者。",
+    "note": "be suitable for表示适合某人或某用途；suit是动词。"
+  },
+  {
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "pos": "n./v.",
+    "meaning": "供应；供给；补给；供应量",
+    "forms": "supplier n. 供应商；supplied adj. 提供的；supply chain n. 供应链",
+    "family": [
+      "supplier n. 供应商",
+      "supplied adj. 提供的",
+      "supply chain n. 供应链"
+    ],
+    "collocations": [
+      "supply sb. with sth.",
+      "a supply of",
+      "electricity supply"
+    ],
+    "collocationTranslations": [
+      "向某人提供某物",
+      "一批；大量的",
+      "电力供应"
+    ],
+    "example": "The farm supplies the town with fresh vegetables.",
+    "translation": "这个农场向镇上供应新鲜蔬菜。",
+    "note": "supply sb. with sth.表示向某人提供某物；supply也可作名词。"
+  },
+  {
+    "word": "support",
+    "phonetic": "/səˈpɔːt/",
+    "pos": "v./n.",
+    "meaning": "支持；支撑；援助；证据",
+    "forms": "supporter n. 支持者；supportive adj. 支持的；supporting adj. 辅助的",
+    "family": [
+      "supporter n. 支持者",
+      "supportive adj. 支持的",
+      "supporting adj. 辅助的"
+    ],
+    "collocations": [
+      "support an idea",
+      "give support to",
+      "emotional support"
+    ],
+    "collocationTranslations": [
+      "支持一种观点",
+      "给予支持",
+      "情感支持"
+    ],
+    "example": "Her family supported her decision.",
+    "translation": "她的家人支持她的决定。",
+    "note": "support既可表示支持观点，也可表示支撑物或援助。"
+  },
+  {
+    "word": "suppose",
+    "phonetic": "/səˈpəʊz/",
+    "pos": "v.",
+    "meaning": "认为；猜想；假定；应该",
+    "forms": "supposed adj. 预期的；supposedly adv. 据说；supposition n. 假设",
+    "family": [
+      "supposed adj. 预期的",
+      "supposedly adv. 据说",
+      "supposition n. 假设"
+    ],
+    "collocations": [
+      "be supposed to do",
+      "suppose that",
+      "let's suppose"
+    ],
+    "collocationTranslations": [
+      "应该做某事；被期望做某事",
+      "认为……",
+      "假设……"
+    ],
+    "example": "Students are supposed to arrive on time.",
+    "translation": "学生应该准时到达。",
+    "note": "be supposed to do表示按规定或期望应该做某事。"
+  },
+  {
+    "word": "surface",
+    "phonetic": "/ˈsɜːfɪs/",
+    "pos": "n./v./adj.",
+    "meaning": "表面；外观；浮出水面；表层的",
+    "forms": "surface-level adj. 表面的；surface area n. 表面积；resurface v. 重新出现",
+    "family": [
+      "surface-level adj. 表面的",
+      "surface area n. 表面积",
+      "resurface v. 重新出现"
+    ],
+    "collocations": [
+      "on the surface",
+      "surface water",
+      "surface of the earth"
+    ],
+    "collocationTranslations": [
+      "表面上",
+      "地表水",
+      "地球表面"
+    ],
+    "example": "The surface of the lake was calm.",
+    "translation": "湖面很平静。",
+    "note": "surface可指物体表面或地表；on the surface表示表面上。"
+  },
+  {
+    "word": "survey",
+    "phonetic": "/ˈsɜːveɪ/",
+    "pos": "n./v.",
+    "meaning": "调查；测量；概述；问卷",
+    "forms": "surveyor n. 测量员；surveying n. 测量；surveyed adj. 接受调查的",
+    "family": [
+      "surveyor n. 测量员",
+      "surveying n. 测量",
+      "surveyed adj. 接受调查的"
+    ],
+    "collocations": [
+      "conduct a survey",
+      "survey results",
+      "a survey of"
+    ],
+    "collocationTranslations": [
+      "开展调查",
+      "调查结果",
+      "对……的调查"
+    ],
+    "example": "The survey included 1,000 people.",
+    "translation": "这项调查包括一千人。",
+    "note": "survey作名词重音在第一音节，作动词重音在第二音节。"
+  },
+  {
+    "word": "survive",
+    "phonetic": "/səˈvaɪv/",
+    "pos": "v.",
+    "meaning": "生存；幸存；挺过；比……活得久",
+    "forms": "survival n. 生存；survivor n. 幸存者；survivable adj. 可存活的",
+    "family": [
+      "survival n. 生存",
+      "survivor n. 幸存者",
+      "survivable adj. 可存活的"
+    ],
+    "collocations": [
+      "survive a disaster",
+      "survive on",
+      "barely survive"
+    ],
+    "collocationTranslations": [
+      "在灾难中幸存",
+      "靠……生存",
+      "勉强活下来"
+    ],
+    "example": "Few plants can survive in this desert.",
+    "translation": "很少有植物能在这片沙漠中生存。",
+    "note": "survive可表示幸存或艰难维持；survive on表示靠……生存。"
+  },
+  {
+    "word": "survival",
+    "phonetic": "/səˈvaɪvl/",
+    "pos": "n.",
+    "meaning": "生存；幸存；存活能力",
+    "forms": "survive v. 生存；survivor n. 幸存者；survivalist n. 生存主义者",
+    "family": [
+      "survive v. 生存",
+      "survivor n. 幸存者",
+      "survivalist n. 生存主义者"
+    ],
+    "collocations": [
+      "survival skills",
+      "survival rate",
+      "for survival"
+    ],
+    "collocationTranslations": [
+      "生存技能",
+      "存活率",
+      "为了生存"
+    ],
+    "example": "The course teaches basic survival skills.",
+    "translation": "这门课程教授基本的生存技能。",
+    "note": "survival既可指生存状态，也可指生存能力。"
+  },
+  {
+    "word": "suspect",
+    "phonetic": "/səˈspekt/",
+    "pos": "v./n./adj.",
+    "meaning": "怀疑；嫌疑人；不可信的",
+    "forms": "suspicion n. 怀疑；suspicious adj. 可疑的；suspected adj. 被怀疑的",
+    "family": [
+      "suspicion n. 怀疑",
+      "suspicious adj. 可疑的",
+      "suspected adj. 被怀疑的"
+    ],
+    "collocations": [
+      "suspect sb. of",
+      "a murder suspect",
+      "suspect that"
+    ],
+    "collocationTranslations": [
+      "怀疑某人……",
+      "谋杀案嫌疑人",
+      "怀疑/猜想……"
+    ],
+    "example": "Police suspect him of stealing the car.",
+    "translation": "警方怀疑他偷了这辆车。",
+    "note": "suspect sb. of doing表示怀疑某人做了某事；作名词时指嫌疑人。"
+  },
+  {
+    "word": "symbol",
+    "phonetic": "/ˈsɪmbl/",
+    "pos": "n.",
+    "meaning": "象征；符号；标志",
+    "forms": "symbolic adj. 象征性的；symbolize v. 象征；symbolically adv. 象征性地",
+    "family": [
+      "symbolic adj. 象征性的",
+      "symbolize v. 象征",
+      "symbolically adv. 象征性地"
+    ],
+    "collocations": [
+      "a symbol of",
+      "chemical symbol",
+      "national symbol"
+    ],
+    "collocationTranslations": [
+      "……的象征",
+      "化学符号",
+      "国家象征"
+    ],
+    "example": "The dove is a symbol of peace.",
+    "translation": "鸽子是和平的象征。",
+    "note": "symbol of表示……的象征；chemical symbol表示化学元素符号。"
+  },
+  {
+    "word": "system",
+    "phonetic": "/ˈsɪstəm/",
+    "pos": "n.",
+    "meaning": "系统；制度；体系；方法",
+    "forms": "systematic adj. 系统的；systematically adv. 系统地；systematize v. 使系统化",
+    "family": [
+      "systematic adj. 系统的",
+      "systematically adv. 系统地",
+      "systematize v. 使系统化"
+    ],
+    "collocations": [
+      "a system of",
+      "education system",
+      "operating system"
+    ],
+    "collocationTranslations": [
+      "一套……体系",
+      "教育制度",
+      "操作系统"
+    ],
+    "example": "The school has a new education system.",
+    "translation": "这所学校有一套新的教育制度。",
+    "note": "system可指设备系统、制度或方法；operating system常缩写为OS。"
+  },
+  {
+    "word": "target",
+    "phonetic": "/ˈtɑːɡɪt/",
+    "pos": "n./v.",
+    "meaning": "目标；对象；把……作为目标",
+    "forms": "targeted adj. 有针对性的；targeting n. 定向；target audience 目标受众",
+    "family": [
+      "targeted adj. 有针对性的",
+      "targeting n. 定向",
+      "target audience 目标受众"
+    ],
+    "collocations": [
+      "achieve a target",
+      "target audience",
+      "meet the target"
+    ],
+    "collocationTranslations": [
+      "达到目标",
+      "目标受众",
+      "完成指标"
+    ],
+    "example": "The company reached its sales target.",
+    "translation": "公司达到了销售目标。",
+    "note": "target可作名词或动词；target audience表示目标受众。"
+  },
+  {
+    "word": "technical",
+    "phonetic": "/ˈteknɪkl/",
+    "pos": "adj.",
+    "meaning": "技术的；专业的；工艺的",
+    "forms": "technically adv. 技术上；technician n. 技术员；technique n. 技术",
+    "family": [
+      "technically adv. 技术上",
+      "technician n. 技术员",
+      "technique n. 技术"
+    ],
+    "collocations": [
+      "technical support",
+      "technical skills",
+      "technical problem"
+    ],
+    "collocationTranslations": [
+      "技术支持",
+      "专业技能",
+      "技术问题"
+    ],
+    "example": "Contact technical support if the app fails.",
+    "translation": "如果应用出故障，请联系技术支持。",
+    "note": "technical强调技术或专业方面；technician指技术人员。"
+  },
+  {
+    "word": "technique",
+    "phonetic": "/tekˈniːk/",
+    "pos": "n.",
+    "meaning": "技巧；技术；方法",
+    "forms": "technical adj. 技术的；technician n. 技术员；technically adv. 技术上",
+    "family": [
+      "technical adj. 技术的",
+      "technician n. 技术员",
+      "technically adv. 技术上"
+    ],
+    "collocations": [
+      "learning technique",
+      "teaching technique",
+      "master a technique"
+    ],
+    "collocationTranslations": [
+      "学习技巧",
+      "教学方法",
+      "掌握一项技巧"
+    ],
+    "example": "Practice is the best way to master a technique.",
+    "translation": "练习是掌握一项技巧的最佳方式。",
+    "note": "technique强调完成任务的方法或技巧；technology更偏技术体系。"
+  },
+  {
+    "word": "temperature",
+    "phonetic": "/ˈtemprətʃə(r)/",
+    "pos": "n.",
+    "meaning": "温度；气温；体温",
+    "forms": "temperate adj. 温和的；temperature-controlled adj. 温控的；thermometer n. 温度计",
+    "family": [
+      "temperate adj. 温和的",
+      "temperature-controlled adj. 温控的",
+      "thermometer n. 温度计"
+    ],
+    "collocations": [
+      "room temperature",
+      "body temperature",
+      "temperature rise"
+    ],
+    "collocationTranslations": [
+      "室温",
+      "体温",
+      "温度上升"
+    ],
+    "example": "Store the medicine at room temperature.",
+    "translation": "请将药品存放在室温下。",
+    "note": "temperature表示温度；room temperature表示室温。"
+  },
+  {
+    "word": "tendency",
+    "phonetic": "/ˈtendənsi/",
+    "pos": "n.",
+    "meaning": "倾向；趋势；习性",
+    "forms": "tend v. 倾向于；tendentious adj. 有倾向性的；tendency-based adj. 基于趋势的",
+    "family": [
+      "tend v. 倾向于",
+      "tendentious adj. 有倾向性的",
+      "tendency-based adj. 基于趋势的"
+    ],
+    "collocations": [
+      "have a tendency to",
+      "a growing tendency",
+      "natural tendency"
+    ],
+    "collocationTranslations": [
+      "有……的倾向",
+      "日益增长的趋势",
+      "自然倾向"
+    ],
+    "example": "He has a tendency to worry too much.",
+    "translation": "他容易过度担心。",
+    "note": "have a tendency to do表示有做某事的倾向。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
