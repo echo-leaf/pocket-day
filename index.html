@@ -12,6 +12,27 @@
 <section id="quiz" class="page"><div class="head"><h2>随机练习</h2><span class="pill" id="quizBankCount">题库统计中</span></div><div class="quiz-hero"><div class="eyebrow">PRACTICE · REVIEW · IMPROVE</div><h2 style="margin:6px 0">每天练一点，知识更牢固。</h2><p class="muted">从六科课程的随堂练习中随机抽题。每轮最多10题，同一轮不重复；答题后立即显示正确答案和解析。</p></div><div class="card"><b>选择练习范围</b><div class="chips" id="quizSubjects" style="flex-wrap:wrap"></div><div class="row" style="margin-top:12px"><button class="btn primary grow" onclick="startRandomQuiz()">开始随机练习</button><button class="btn grow" onclick="startRandomQuiz(1)">随机单题</button></div><p class="sub" id="quizScopeHint">当前范围：全部学科</p></div><div class="card" id="quizPlay"><div class="empty">点击“开始随机练习”，系统会从已收录的课程题目中随机抽题。</div></div></section><section id="exam" class="page">
 <div class="head"><h2>试卷中心</h2><span class="pill" id="examPaperCount">0 份试卷</span></div>
 <div class="quiz-hero"><div class="eyebrow">EXAM CENTER · MOCK & CUSTOM</div><h2 style="margin:6px 0">整卷练习，认真交卷。</h2><p class="muted">用课程题库生成原创模拟卷，也可以录入你手里的试卷，保存后随时作答。</p></div>
+<div class="card">
+ <div class="eyebrow">PAPER LIBRARY · SEARCH & FILTER</div>
+ <h3 style="margin:5px 0 10px">试卷分类检索</h3>
+ <input class="field" id="examSearch" placeholder="搜索试卷名称、科目、年份、地区、题目关键词…" oninput="renderExamCenter()">
+ <div class="grid exam-grid">
+  <select class="field" id="examCategory" onchange="renderExamCenter()">
+   <option value="">全部试卷类型</option><option>高考真题</option><option>各省市模拟卷</option><option>月考试卷</option><option>期中试卷</option><option>期末试卷</option><option>联考试卷</option><option>专题训练</option><option>竞赛试卷</option><option>原创模拟卷</option><option>其他</option>
+  </select>
+  <select class="field" id="examProvince" onchange="renderExamCenter()">
+   <option value="">全部地区</option><option>全国</option><option>北京</option><option>天津</option><option>上海</option><option>重庆</option><option>河北</option><option>山西</option><option>辽宁</option><option>吉林</option><option>黑龙江</option><option>江苏</option><option>浙江</option><option>安徽</option><option>福建</option><option>江西</option><option>山东</option><option>河南</option><option>湖北</option><option>湖南</option><option>广东</option><option>海南</option><option>四川</option><option>贵州</option><option>云南</option><option>陕西</option><option>甘肃</option><option>青海</option><option>台湾</option><option>内蒙古</option><option>广西</option><option>西藏</option><option>宁夏</option><option>新疆</option><option>香港</option><option>澳门</option>
+  </select>
+ </div>
+ <div class="grid exam-grid">
+  <select class="field" id="examSubjectFilter" onchange="renderExamCenter()"><option value="">全部学科</option><option>语文</option><option>数学</option><option>英语</option><option>物理</option><option>化学</option><option>生物</option><option>政治</option><option>历史</option><option>地理</option><option>综合</option></select>
+  <select class="field" id="examYearFilter" onchange="renderExamCenter()"><option value="">全部年份</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2014</option><option>2013</option><option>2012</option><option>2011</option><option>2010</option><option>2009</option><option>2008</option><option>2007</option><option>2006</option><option>2005</option><option>2004</option><option>2003</option><option>2002</option><option>2001</option><option>2000</option></select>
+ </div>
+ <div class="sub">分类独立：高考真题单独归档；各省试卷按省份筛选；月考、期中、期末、联考和专题卷分别管理。搜索会同时匹配标题与题目内容。</div>
+</div>
+<div class="head"><h2>试卷库</h2><span class="sub" id="examResultCount">0 份</span></div>
+<div id="examPaperList"><div class="empty">试卷库暂时为空。导入试卷后会自动出现在对应分类中。</div></div>
+<div class="card"><b>试卷来源说明</b><p class="sub">这里展示本地导入或已收录的试卷。分类目录覆盖全国各省市及常见考试类型；不会把空目录伪装成已经收录的真题。你可以导入自己持有的 PDF 转文字内容、TXT 或 JSON 试卷。</p></div>
 <div class="grid exam-grid">
 <button class="btn primary" onclick="openGenerateExam()">✦ 原创组卷</button>
 <button class="btn" onclick="openImportExam()">＋ 录入 / 导入试卷</button>
@@ -310,8 +331,14 @@ function collectExamBank(subject){
  }return bank;
 }
 function renderExamCenter(){
- $("examPaperCount").textContent=data.examPapers.length+" 份试卷";
- $("examPaperList").innerHTML=data.examPapers.length?data.examPapers.map(p=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(p.subject||"综合")+'</span><span class="sub">'+(p.minutes||0)+' 分钟 · '+p.questions.length+' 题</span></div><h3>'+esc(p.title)+'</h3><p class="sub">'+esc(p.origin||"自定义试卷")+' · '+(p.questions.filter(q=>q.type!=="text").length)+' 道客观题'+(p.questions.some(q=>q.type==="text")?' · 含主观题':'')+'</p><div class="row"><button class="btn primary grow" onclick="startExam('+jsArg(p.id)+')">开始考试</button><button class="btn" onclick="deleteExam('+jsArg(p.id)+')">删除</button></div></article>').join(""):'<div class="empty">还没有试卷。可以从课程题库组一份原创卷，或把手头的试卷录入进来。</div>';
+ const all=data.examPapers||[],q=($("examSearch")?.value||"").trim().toLowerCase(),cat=$("examCategory")?.value||"",prov=$("examProvince")?.value||"",sub=$("examSubjectFilter")?.value||"",year=$("examYearFilter")?.value||"";
+ const filtered=all.filter(p=>{
+  const hay=[p.title,p.subject,p.origin,p.category,p.province,p.year,p.grade,p.term,...(p.questions||[]).map(x=>x.q)].join(" ").toLowerCase();
+  return (!q||hay.includes(q))&&(!cat||(p.category||"未分类")===cat)&&(!prov||(p.province||"全国")===prov)&&(!sub||(p.subject||"综合")===sub)&&(!year||String(p.year||"")===year);
+ });
+ $("examPaperCount").textContent=all.length+" 份试卷";
+ $("examResultCount").textContent=filtered.length+" / "+all.length+" 份";
+ $("examPaperList").innerHTML=filtered.length?filtered.map(p=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(p.category||"未分类")+'</span><span class="sub">'+esc(p.province||"全国")+' · '+esc(p.year||"年份未标")+'</span></div><h3>'+esc(p.title)+'</h3><p class="sub">'+esc(p.subject||"综合")+' · '+esc(p.grade||"年级未标")+' · '+esc(p.term||"考试场次未标")+'</p><p class="sub">'+(p.minutes||0)+' 分钟 · '+(p.questions||[]).length+' 题 · '+esc(p.origin||"自定义试卷")+'</p><div class="row"><button class="btn primary grow" onclick="startExam('+jsArg(p.id)+')">开始考试</button><button class="btn" onclick="deleteExam('+jsArg(p.id)+')">删除</button></div></article>').join(""):'<div class="empty">'+(all.length?'没有找到符合条件的试卷，试试清空筛选或更换关键词。':'当前还没有已收录试卷。可以先导入一份，目录不会用虚构试卷填充。')+'</div>';
 }
 function openGenerateExam(){
  openModal("原创组卷",'<label class="sub">试卷名称</label><input class="field" id="egTitle" value="原创模拟试卷"><label class="sub">学科范围</label><select class="field" id="egSubject"><option>全部</option>'+Object.keys(CURRICULUM).map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">题目数量</label><select class="field" id="egCount"><option value="10">10 题</option><option value="20">20 题</option><option value="30">30 题</option><option value="50">50 题</option></select><label class="sub">考试时长</label><select class="field" id="egMinutes"><option value="20">20 分钟</option><option value="40" selected>40 分钟</option><option value="60">60 分钟</option><option value="90">90 分钟</option><option value="120">120 分钟</option></select><button class="btn primary" style="width:100%;margin-top:10px" onclick="generateExam()">生成并保存试卷</button><p class="sub">从现有课程题库抽题并随机排序；这是本应用生成的练习卷，不冒充真实出版试卷。</p>');
@@ -321,11 +348,11 @@ function generateExam(){
  if(!bank.length){alert("这个范围暂无可用题目。");return;}
  for(let i=bank.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bank[i],bank[j]]=[bank[j],bank[i]];}
  const qs=bank.slice(0,Math.min(count,bank.length));
- const paper={id:uid(),title:$("egTitle").value.trim()||"原创模拟试卷",subject,minutes:Number($("egMinutes").value),origin:"课程题库原创组卷",createdAt:Date.now(),questions:qs};
+ const paper={id:uid(),title:$("egTitle").value.trim()||"原创模拟试卷",subject,minutes:Number($("egMinutes").value),category:"原创模拟卷",province:"全国",year:new Date().getFullYear(),origin:"课程题库原创组卷",createdAt:Date.now(),questions:qs};
  data.examPapers.unshift(paper);save();closeModal();renderExamCenter();alert("组卷完成："+qs.length+" 道题。");
 }
 function openImportExam(){
- openModal("录入 / 导入试卷",'<label class="sub">试卷名称</label><input class="field" id="eiTitle" placeholder="例如：高三数学月考试卷"><label class="sub">学科</label><select class="field" id="eiSubject"><option>综合</option>'+Object.keys(CURRICULUM).map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">考试时长（分钟）</label><input class="field" id="eiMinutes" type="number" min="0" value="90"><label class="sub">粘贴试卷文本</label><textarea class="field exam-textarea" id="eiText" placeholder="支持按题号分题，例如：&#10;1. 下列说法正确的是？&#10;A. 选项一&#10;B. 选项二&#10;C. 选项三&#10;D. 选项四&#10;答案：B&#10;解析：这里填写解析。&#10;&#10;2. 第二道题……"></textarea><label class="sub">或导入 JSON 文件</label><input class="field" id="eiFile" type="file" accept=".json,.txt,text/plain,application/json" onchange="loadExamFile(event)"><button class="btn primary" style="width:100%;margin-top:10px" onclick="importExamText()">解析并保存试卷</button><p class="sub">文本格式：每题以“1.”等题号开头；选项使用 A. B. C. D.；答案写“答案：B”；解析写“解析：……”。也可导入 JSON 试卷。扫描版 PDF / 图片目前需先复制文字或转成文字，应用暂不含 OCR。</p>');
+ openModal("录入 / 导入试卷",'<label class="sub">试卷名称</label><input class="field" id="eiTitle" placeholder="例如：高三数学月考试卷"><label class="sub">学科</label><select class="field" id="eiSubject"><option>综合</option>'+Object.keys(CURRICULUM).map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">试卷类型</label><select class="field" id="eiCategory"><option>高考真题</option><option>各省市模拟卷</option><option>月考试卷</option><option>期中试卷</option><option>期末试卷</option><option>联考试卷</option><option>专题训练</option><option>竞赛试卷</option><option selected>其他</option></select><label class="sub">省份 / 地区</label><select class="field" id="eiProvince"><option>全国</option><option>北京</option><option>天津</option><option>上海</option><option>重庆</option><option>河北</option><option>山西</option><option>辽宁</option><option>吉林</option><option>黑龙江</option><option>江苏</option><option>浙江</option><option>安徽</option><option>福建</option><option>江西</option><option>山东</option><option>河南</option><option>湖北</option><option>湖南</option><option>广东</option><option>海南</option><option>四川</option><option>贵州</option><option>云南</option><option>陕西</option><option>甘肃</option><option>青海</option><option>台湾</option><option>内蒙古</option><option>广西</option><option>西藏</option><option>宁夏</option><option>新疆</option><option>香港</option><option>澳门</option></select><label class="sub">年份</label><input class="field" id="eiYear" type="number" min="1977" max="2100" placeholder="例如 2026"><label class="sub">年级 / 考试场次（可选）</label><input class="field" id="eiGrade" placeholder="例如：高三"><input class="field" id="eiTerm" placeholder="例如：上学期期中 / 省级联考"><label class="sub">考试时长（分钟）</label><input class="field" id="eiMinutes" type="number" min="0" value="90"><label class="sub">粘贴试卷文本</label><textarea class="field exam-textarea" id="eiText" placeholder="支持按题号分题，例如：&#10;1. 下列说法正确的是？&#10;A. 选项一&#10;B. 选项二&#10;C. 选项三&#10;D. 选项四&#10;答案：B&#10;解析：这里填写解析。&#10;&#10;2. 第二道题……"></textarea><label class="sub">或导入 JSON 文件</label><input class="field" id="eiFile" type="file" accept=".json,.txt,text/plain,application/json" onchange="loadExamFile(event)"><button class="btn primary" style="width:100%;margin-top:10px" onclick="importExamText()">解析并保存试卷</button><p class="sub">文本格式：每题以“1.”等题号开头；选项使用 A. B. C. D.；答案写“答案：B”；解析写“解析：……”。也可导入 JSON 试卷。扫描版 PDF / 图片目前需先复制文字或转成文字，应用暂不含 OCR。</p>');
 }
 function loadExamFile(event){
  const f=event.target.files?.[0];if(!f)return;const reader=new FileReader();reader.onload=()=>{$("eiText").value=String(reader.result||"");};reader.readAsText(f);
@@ -358,7 +385,7 @@ function importExamText(){
   else{if(!answerText&&typeof answer==="string")answerText=answer;answer=-1;}
   return {...q,type,options,answer,answerText,explain:q.explain||"",subject};
  });
- const paper={id:uid(),title,subject,minutes,origin:"用户录入 / 导入",createdAt:Date.now(),questions};
+ const paper={id:uid(),title,subject,minutes,category:$("eiCategory").value,province:$("eiProvince").value,year:Number($("eiYear").value)||"",grade:$("eiGrade").value.trim(),term:$("eiTerm").value.trim(),origin:"用户录入 / 导入",createdAt:Date.now(),questions};
  data.examPapers.unshift(paper);save();closeModal();renderExamCenter();alert("已保存 "+questions.length+" 道题。");
 }
 function deleteExam(id){if(!confirm("删除这份试卷？"))return;data.examPapers=data.examPapers.filter(p=>p.id!==id);save();renderExamCenter();}
