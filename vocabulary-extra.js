@@ -19,9 +19,9 @@ const VOCAB_EXTRA = [
     "translation": "平衡学习与休息很重要。",
     "note": "balance作动词常接A with B；keep a balance表示保持平衡。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "保持平衡",
+      "工作与生活的平衡",
+      "使A与B保持平衡"
     ]
   },
   {
@@ -44,9 +44,9 @@ const VOCAB_EXTRA = [
     "translation": "你应该先掌握基本规则。",
     "note": "basic强调基础；basis是名词，on the basis of表示以……为基础。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "基本技能",
+      "基础知识",
+      "……的基础知识"
     ]
   },
   {
@@ -69,9 +69,9 @@ const VOCAB_EXTRA = [
     "translation": "学生可以从定期阅读中受益。",
     "note": "benefit from表示从……中受益；be beneficial to表示对……有益。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "从……中受益",
+      "对……有益",
+      "为了……的利益"
     ]
   },
   {
@@ -93,9 +93,9 @@ const VOCAB_EXTRA = [
     "translation": "这个问题超出了我的能力范围。",
     "note": "beyond可表示空间、程度或能力上的超出。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "超出某人的控制范围",
+      "毫无疑问",
+      "超出限制"
     ]
   },
   {
@@ -117,9 +117,9 @@ const VOCAB_EXTRA = [
     "translation": "不要把自己的错误归咎于别人。",
     "note": "blame sb for sth；be to blame表示应负责任，主动形式表达被动含义。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "因某事责备某人",
+      "把某事归咎于某人",
+      "应受责备"
     ]
   },
   {
@@ -141,9 +141,9 @@ const VOCAB_EXTRA = [
     "translation": "我从图书馆借了这本书。",
     "note": "borrow是借入，lend是借出；borrow from与lend to方向相反。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "向某人借某物",
+      "借一本书",
+      "借钱"
     ]
   },
   {
@@ -166,9 +166,9 @@ const VOCAB_EXTRA = [
     "translation": "花一点时间深呼吸。",
     "note": "breathe是动词，结尾读/ð/；breath是名词，结尾读/θ/。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "深呼吸",
+      "屏住呼吸",
+      "气喘吁吁"
     ]
   },
   {
@@ -190,9 +190,9 @@ const VOCAB_EXTRA = [
     "translation": "让我给你作一个简短介绍。",
     "note": "in brief表示简言之；briefly是副词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "简短介绍",
+      "简而言之",
+      "向某人简要说明某事"
     ]
   },
   {
@@ -214,9 +214,9 @@ const VOCAB_EXTRA = [
     "translation": "她想出了一个绝妙的解决办法。",
     "note": "可形容才智、表现，也可形容光线明亮。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "绝妙的主意",
+      "聪明的学生",
+      "出色的表现"
     ]
   },
   {
@@ -238,9 +238,9 @@ const VOCAB_EXTRA = [
     "translation": "这门课程涵盖广泛的主题。",
     "note": "broad强调范围广；wide常强调物理宽度，但两者有交叉。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "广泛的……",
+      "广博的知识",
+      "广泛共识"
     ]
   },
   {
@@ -262,9 +262,9 @@ const VOCAB_EXTRA = [
     "translation": "我们需要把开支控制在预算之内。",
     "note": "within budget表示不超预算；budget for sth表示为某事预留预算。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "预算紧张",
+      "在预算范围内",
+      "为某事编列预算"
     ]
   },
   {
@@ -287,9 +287,9 @@ const VOCAB_EXTRA = [
     "translation": "阅读有助于积累词汇。",
     "note": "build up常表示逐步积累或增强；过去式和过去分词均为built。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "建造房屋",
+      "建立信心",
+      "积累经验"
     ]
   },
   {
@@ -311,9 +311,9 @@ const VOCAB_EXTRA = [
     "translation": "这两家公司有业务往来。",
     "note": "business作“生意”时常不可数；具体企业或事项可数。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "与……做生意",
+      "营业时间",
+      "创业；从商"
     ]
   },
   {
@@ -336,9 +336,9 @@ const VOCAB_EXTRA = [
     "translation": "购买材料前先计算面积。",
     "note": "calculate强调通过计算得出；calculation为名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "计算成本",
+      "计算结果",
+      "旨在做某事；预定做某事"
     ]
   },
   {
@@ -361,9 +361,9 @@ const VOCAB_EXTRA = [
     "translation": "考试时尽量保持镇静。",
     "note": "calm down可作不及物或及物短语；calm的l不发音。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "保持冷静",
+      "冷静下来",
+      "平静的海面"
     ]
   },
   {
@@ -385,9 +385,9 @@ const VOCAB_EXTRA = [
     "translation": "他们发起了一场保护环境的活动。",
     "note": "campaign for表示支持并争取某事；campaign against表示反对某事。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "发起一场活动",
+      "为……而开展运动",
+      "广告宣传活动"
     ]
   },
   {
@@ -409,9 +409,9 @@ const VOCAB_EXTRA = [
     "translation": "比赛因下雨而取消。",
     "note": "英式拼写常双写l（cancelled），美式常写canceled。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "取消会议",
+      "取消订单",
+      "航班取消"
     ]
   },
   {
@@ -434,9 +434,9 @@ const VOCAB_EXTRA = [
     "translation": "她有能力解决这个问题。",
     "note": "capable of后接名词或动名词；不要写成capable to do。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "有能力做某事",
+      "能力很强",
+      "能干的人手"
     ]
   },
   {
@@ -458,9 +458,9 @@ const VOCAB_EXTRA = [
     "translation": "这张照片捕捉到了一个宁静的瞬间。",
     "note": "capture attention表示吸引注意；也可指用图像、文字记录瞬间。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "吸引注意力",
+      "拍摄图像",
+      "攻占一座城市"
     ]
   },
   {
@@ -482,9 +482,9 @@ const VOCAB_EXTRA = [
     "translation": "她想从事科学研究事业。",
     "note": "career强调长期职业发展；job通常指具体工作或职位。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "职业发展",
+      "职业道路",
+      "追求一份事业"
     ]
   },
   {
@@ -507,9 +507,9 @@ const VOCAB_EXTRA = [
     "translation": "过马路时要小心。",
     "note": "careful about强调对某事谨慎；careful with强调使用或处理某物时小心。",
     "collocationTranslations": [
-      "",
-      "",
-      "照顾；照料"
+      "小心使用……",
+      "注意……；对……谨慎",
+      ""
     ]
   },
   {
@@ -532,9 +532,9 @@ const VOCAB_EXTRA = [
     "translation": "暴雨造成了严重洪灾。",
     "note": "cause sb to do sth；cause是原因，result是结果，注意因果方向。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "造成损害",
+      "……的原因",
+      "使某人做某事"
     ]
   },
   {
@@ -557,9 +557,9 @@ const VOCAB_EXTRA = [
     "translation": "我们聚在一起庆祝她的成功。",
     "note": "celebrate通常接节日、事件或成就；庆祝活动是celebration。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "庆祝生日",
+      "庆祝成功",
+      "为……举行庆祝活动"
     ]
   },
   {
@@ -7374,9 +7374,7 @@ const VOCAB_EXTRA = [
     "example": "She managed to finish the work on time.",
     "translation": "她设法按时完成了工作。",
     "note": "manage to do强调设法成功做到。"
-  }
-,
-[
+  },
   {
     "word": "manner",
     "phonetic": "/ˈmænə(r)/",
@@ -7983,155 +7981,6 @@ const VOCAB_EXTRA = [
     "example": "It is necessary to check your answers.",
     "translation": "检查答案是有必要的。",
     "note": "necessary常用于It is necessary for sb to do sth句型。"
-  }
-]
-,
-[
-  {
-    "word": "observe",
-    "phonetic": "/əbˈzɜːv/",
-    "pos": "v.",
-    "meaning": "观察；遵守；评论",
-    "forms": "observation n. 观察；observer n. 观察者；observant adj. 善于观察的",
-    "family": [
-      "observation n. 观察",
-      "observer n. 观察者",
-      "observant adj. 善于观察的"
-    ],
-    "collocations": [
-      "observe a change",
-      "observe the rules",
-      "closely observe"
-    ],
-    "collocationTranslations": [
-      "观察到变化",
-      "遵守规则",
-      "仔细观察"
-    ],
-    "example": "Scientists observed a change in the experiment.",
-    "translation": "科学家观察到了实验中的变化。",
-    "note": "observe既可表示观察，也可表示遵守规则或法律。"
-  },
-  {
-    "word": "obtain",
-    "phonetic": "/əbˈteɪn/",
-    "pos": "v.",
-    "meaning": "获得；得到",
-    "forms": "obtainable adj. 可获得的；obtaining n. 获得",
-    "family": [
-      "obtainable adj. 可获得的",
-      "obtaining n. 获得"
-    ],
-    "collocations": [
-      "obtain permission",
-      "obtain information",
-      "obtain a degree"
-    ],
-    "collocationTranslations": [
-      "获得许可",
-      "获取信息",
-      "取得学位"
-    ],
-    "example": "You must obtain permission before entering.",
-    "translation": "进入前必须获得许可。",
-    "note": "obtain较正式，强调通过努力或程序取得。"
-  },
-  {
-    "word": "obvious",
-    "phonetic": "/ˈɒbviəs/",
-    "pos": "adj.",
-    "meaning": "明显的；显而易见的",
-    "forms": "obviously adv. 显然；obviousness n. 明显",
-    "family": [
-      "obviously adv. 显然",
-      "obviousness n. 明显"
-    ],
-    "collocations": [
-      "an obvious reason",
-      "it is obvious that",
-      "obvious mistake"
-    ],
-    "collocationTranslations": [
-      "明显的原因",
-      "显然……",
-      "明显的错误"
-    ],
-    "example": "It is obvious that she is unhappy.",
-    "translation": "显然她不开心。",
-    "note": "It is obvious that...是常见表达；obvious不等于简单的simple。"
-  },
-  {
-    "word": "occasion",
-    "phonetic": "/əˈkeɪʒn/",
-    "pos": "n.",
-    "meaning": "场合；时机；时刻；理由",
-    "forms": "occasional adj. 偶尔的；occasionally adv. 偶尔",
-    "family": [
-      "occasional adj. 偶尔的",
-      "occasionally adv. 偶尔"
-    ],
-    "collocations": [
-      "on this occasion",
-      "special occasion",
-      "on occasion"
-    ],
-    "collocationTranslations": [
-      "这一次；在这种情况下",
-      "特殊场合",
-      "有时；偶尔"
-    ],
-    "example": "We met on a special occasion.",
-    "translation": "我们在一个特殊场合相遇。",
-    "note": "occasion常指特定场合；on occasion表示有时。"
-  },
-  {
-    "word": "occupy",
-    "phonetic": "/ˈɒkjupaɪ/",
-    "pos": "v.",
-    "meaning": "占据；占用；使忙碌",
-    "forms": "occupation n. 职业；占领；occupied adj. 忙碌的；occupant n. 居住者",
-    "family": [
-      "occupation n. 职业",
-      "占领",
-      "occupied adj. 忙碌的"
-    ],
-    "collocations": [
-      "occupy a seat",
-      "be occupied with",
-      "occupy one's time"
-    ],
-    "collocationTranslations": [
-      "占一个座位",
-      "忙于……",
-      "占用某人的时间"
-    ],
-    "example": "The desk is occupied with books.",
-    "translation": "桌子上堆满了书。",
-    "note": "be occupied with sth表示忙于某事；occupation也表示职业。"
-  },
-  {
-    "word": "occur",
-    "phonetic": "/əˈkɜː(r)/",
-    "pos": "v.",
-    "meaning": "发生；出现；想到",
-    "forms": "occurrence n. 发生的事；reoccur v. 再次发生",
-    "family": [
-      "occurrence n. 发生的事",
-      "reoccur v. 再次发生"
-    ],
-    "collocations": [
-      "occur to sb",
-      "occur frequently",
-      "an error occurs"
-    ],
-    "collocationTranslations": [
-      "某人突然想到",
-      "频繁发生",
-      "出现错误"
-    ],
-    "example": "A good idea occurred to me.",
-    "translation": "我突然想到一个好主意。",
-    "note": "sth occur to sb表示某人突然想到某事；occur不用于被动语态表达发生。"
   },
   {
     "word": "ocean",
@@ -8207,56 +8056,6 @@ const VOCAB_EXTRA = [
     "note": "officer指具体职务人员；official既可作形容词也可作名词。"
   },
   {
-    "word": "official",
-    "phonetic": "/əˈfɪʃl/",
-    "pos": "adj./n.",
-    "meaning": "官方的；正式的；官员",
-    "forms": "officially adv. 官方地；office n. 办公室；officialdom n. 官场",
-    "family": [
-      "officially adv. 官方地",
-      "office n. 办公室",
-      "officialdom n. 官场"
-    ],
-    "collocations": [
-      "official language",
-      "official announcement",
-      "official website"
-    ],
-    "collocationTranslations": [
-      "官方语言",
-      "正式公告",
-      "官方网站"
-    ],
-    "example": "The results will be announced on the official website.",
-    "translation": "结果将在官方网站上公布。",
-    "note": "official作形容词表示官方的；an official表示一名官员。"
-  },
-  {
-    "word": "operate",
-    "phonetic": "/ˈɒpəreɪt/",
-    "pos": "v.",
-    "meaning": "操作；运转；经营；做手术",
-    "forms": "operation n. 操作；手术；operator n. 操作员；operational adj. 运作中的",
-    "family": [
-      "operation n. 操作",
-      "手术",
-      "operator n. 操作员"
-    ],
-    "collocations": [
-      "operate a machine",
-      "operate on sb",
-      "operate efficiently"
-    ],
-    "collocationTranslations": [
-      "操作机器",
-      "给某人做手术",
-      "高效运转"
-    ],
-    "example": "Only trained staff can operate the machine.",
-    "translation": "只有受过训练的员工才能操作这台机器。",
-    "note": "operate on sb表示给某人做手术；operate a machine表示操作机器。"
-  },
-  {
     "word": "opinion",
     "phonetic": "/əˈpɪnjən/",
     "pos": "n.",
@@ -8281,55 +8080,6 @@ const VOCAB_EXTRA = [
     "note": "表达观点常用in my opinion；ask for one's opinion表示征求某人意见。"
   },
   {
-    "word": "opportunity",
-    "phonetic": "/ˌɒpəˈtjuːnəti/",
-    "pos": "n.",
-    "meaning": "机会；时机",
-    "forms": "opportune adj. 适当的；opportunely adv. 恰好地",
-    "family": [
-      "opportune adj. 适当的",
-      "opportunely adv. 恰好地"
-    ],
-    "collocations": [
-      "an opportunity to do",
-      "miss an opportunity",
-      "take the opportunity"
-    ],
-    "collocationTranslations": [
-      "做某事的机会",
-      "错过机会",
-      "抓住机会"
-    ],
-    "example": "This is a good opportunity to learn.",
-    "translation": "这是一个学习的好机会。",
-    "note": "opportunity后常接to do sth；也可说an opportunity for sb。"
-  },
-  {
-    "word": "oppose",
-    "phonetic": "/əˈpəʊz/",
-    "pos": "v.",
-    "meaning": "反对；抵制；使对立",
-    "forms": "opposition n. 反对；opposed adj. 反对的；opposing adj. 对立的",
-    "family": [
-      "opposition n. 反对",
-      "opposed adj. 反对的",
-      "opposing adj. 对立的"
-    ],
-    "collocations": [
-      "oppose the plan",
-      "be opposed to",
-      "strongly oppose"
-    ],
-    "collocationTranslations": [
-      "反对这个计划",
-      "反对……",
-      "强烈反对"
-    ],
-    "example": "Many residents oppose the new road.",
-    "translation": "许多居民反对修建这条新道路。",
-    "note": "oppose是及物动词；be opposed to中的to是介词，后接名词或动名词。"
-  },
-  {
     "word": "option",
     "phonetic": "/ˈɒpʃn/",
     "pos": "n.",
@@ -8352,154 +8102,6 @@ const VOCAB_EXTRA = [
     "example": "We had no option but to wait.",
     "translation": "我们除了等待别无选择。",
     "note": "have no option but to do表示除了做某事别无选择。"
-  },
-  {
-    "word": "ordinary",
-    "phonetic": "/ˈɔːdnri/",
-    "pos": "adj.",
-    "meaning": "普通的；平常的",
-    "forms": "ordinarily adv. 通常；extraordinary adj. 非凡的",
-    "family": [
-      "ordinarily adv. 通常",
-      "extraordinary adj. 非凡的"
-    ],
-    "collocations": [
-      "ordinary people",
-      "an ordinary day",
-      "nothing out of the ordinary"
-    ],
-    "collocationTranslations": [
-      "普通人",
-      "平常的一天",
-      "没有什么特别之处"
-    ],
-    "example": "It was just an ordinary day.",
-    "translation": "那只是平常的一天。",
-    "note": "ordinary强调普通；extraordinary表示非凡的、不同寻常的。"
-  },
-  {
-    "word": "organize",
-    "phonetic": "/ˈɔːɡənaɪz/",
-    "pos": "v.",
-    "meaning": "组织；安排；整理",
-    "forms": "organization n. 组织；organizer n. 组织者；organized adj. 有条理的",
-    "family": [
-      "organization n. 组织",
-      "organizer n. 组织者",
-      "organized adj. 有条理的"
-    ],
-    "collocations": [
-      "organize an event",
-      "organize information",
-      "well-organized"
-    ],
-    "collocationTranslations": [
-      "组织活动",
-      "整理信息",
-      "有条理的"
-    ],
-    "example": "The students organized a charity event.",
-    "translation": "学生们组织了一场慈善活动。",
-    "note": "organize可表示组织活动，也可表示整理材料；英式拼写organise。"
-  },
-  {
-    "word": "origin",
-    "phonetic": "/ˈɒrɪdʒɪn/",
-    "pos": "n.",
-    "meaning": "起源；来源；出身",
-    "forms": "original adj./n. 原来的；原作；originally adv. 最初；originate v. 起源",
-    "family": [
-      "original adj./n. 原来的",
-      "原作",
-      "originally adv. 最初"
-    ],
-    "collocations": [
-      "the origin of",
-      "of Chinese origin",
-      "country of origin"
-    ],
-    "collocationTranslations": [
-      "……的起源",
-      "有中国血统/来源于中国",
-      "原产国"
-    ],
-    "example": "No one knows the origin of the custom.",
-    "translation": "没人知道这个习俗的起源。",
-    "note": "origin强调起源或来源；original表示最初的或原创的。"
-  },
-  {
-    "word": "original",
-    "phonetic": "/əˈrɪdʒənl/",
-    "pos": "adj./n.",
-    "meaning": "原来的；原创的；原作",
-    "forms": "originality n. 独创性；originally adv. 最初；originate v. 起源",
-    "family": [
-      "originality n. 独创性",
-      "originally adv. 最初",
-      "originate v. 起源"
-    ],
-    "collocations": [
-      "original idea",
-      "original version",
-      "an original work"
-    ],
-    "collocationTranslations": [
-      "原创想法",
-      "原始版本",
-      "原创作品"
-    ],
-    "example": "The original plan was much simpler.",
-    "translation": "最初的计划简单得多。",
-    "note": "original可指最初版本，也可指原创作品；originally表示起初。"
-  },
-  {
-    "word": "otherwise",
-    "phonetic": "/ˈʌðəwaɪz/",
-    "pos": "adv./conj.",
-    "meaning": "否则；除此以外；在其他方面",
-    "forms": "other adj./pron. 其他的；otherwise adv. 否则",
-    "family": [
-      "other adj./pron. 其他的",
-      "otherwise adv. 否则"
-    ],
-    "collocations": [
-      "or otherwise",
-      "unless otherwise stated",
-      "think otherwise"
-    ],
-    "collocationTranslations": [
-      "或其他情况",
-      "除非另有说明",
-      "持不同看法"
-    ],
-    "example": "Hurry up; otherwise, we will be late.",
-    "translation": "快点，否则我们会迟到。",
-    "note": "otherwise常表示否则，连接两个分句时前面常用分号或逗号加连词语境。"
-  },
-  {
-    "word": "outcome",
-    "phonetic": "/ˈaʊtkʌm/",
-    "pos": "n.",
-    "meaning": "结果；结局",
-    "forms": "outcome-based adj. 以结果为导向的；come out phr. 出现；出版",
-    "family": [
-      "outcome-based adj. 以结果为导向的",
-      "come out phr. 出现",
-      "出版"
-    ],
-    "collocations": [
-      "the outcome of",
-      "a positive outcome",
-      "expected outcome"
-    ],
-    "collocationTranslations": [
-      "……的结果",
-      "积极的结果",
-      "预期结果"
-    ],
-    "example": "The outcome of the test was surprising.",
-    "translation": "测试结果令人惊讶。",
-    "note": "outcome强调行动或过程最终产生的结果。"
   },
   {
     "word": "outdoor",
@@ -8550,207 +8152,6 @@ const VOCAB_EXTRA = [
     "note": "overall可作形容词、副词；overall assessment表示总体评价。"
   },
   {
-    "word": "overcome",
-    "phonetic": "/ˌəʊvəˈkʌm/",
-    "pos": "v.",
-    "meaning": "克服；战胜；受到……困扰",
-    "forms": "overcame 过去式；overcome 过去分词；overcoming 现在分词",
-    "family": [
-      "overcame 过去式",
-      "overcome 过去分词",
-      "overcoming 现在分词"
-    ],
-    "collocations": [
-      "overcome difficulties",
-      "overcome fear",
-      "be overcome with"
-    ],
-    "collocationTranslations": [
-      "克服困难",
-      "战胜恐惧",
-      "因……而不能自持"
-    ],
-    "example": "She worked hard to overcome her fear.",
-    "translation": "她努力克服自己的恐惧。",
-    "note": "overcome是不规则动词：overcome—overcame—overcome。"
-  },
-  {
-    "word": "own",
-    "phonetic": "/əʊn/",
-    "pos": "adj./pron./v.",
-    "meaning": "自己的；拥有；承认",
-    "forms": "owner n. 所有人；ownership n. 所有权；owning n. 拥有",
-    "family": [
-      "owner n. 所有人",
-      "ownership n. 所有权",
-      "owning n. 拥有"
-    ],
-    "collocations": [
-      "on one's own",
-      "of one's own",
-      "own a business"
-    ],
-    "collocationTranslations": [
-      "独自；靠自己",
-      "属于自己的",
-      "拥有一家企业"
-    ],
-    "example": "He learned to live on his own.",
-    "translation": "他学会了独立生活。",
-    "note": "on one's own表示独自；of one's own表示属于某人自己的。"
-  }
-]
-,
-[
-  {
-    "word": "participate",
-    "phonetic": "/pɑːˈtɪsɪpeɪt/",
-    "pos": "v.",
-    "meaning": "参加；参与",
-    "forms": "participation n. 参与；participant n. 参与者；participatory adj. 参与式的",
-    "family": [
-      "participation n. 参与",
-      "participant n. 参与者",
-      "participatory adj. 参与式的"
-    ],
-    "collocations": [
-      "participate in an activity",
-      "active participation",
-      "participate fully"
-    ],
-    "collocationTranslations": [
-      "参加一项活动",
-      "积极参与",
-      "充分参与"
-    ],
-    "example": "All students should participate in the discussion.",
-    "translation": "所有学生都应该参与讨论。",
-    "note": "participate是不及物动词，后接介词in。"
-  },
-  {
-    "word": "particular",
-    "phonetic": "/pəˈtɪkjələ(r)/",
-    "pos": "adj./n.",
-    "meaning": "特定的；特别的；详情",
-    "forms": "particularly adv. 尤其；particularity n. 特性",
-    "family": [
-      "particularly adv. 尤其",
-      "particularity n. 特性"
-    ],
-    "collocations": [
-      "in particular",
-      "a particular reason",
-      "be particular about"
-    ],
-    "collocationTranslations": [
-      "尤其；特别",
-      "特定原因",
-      "对……讲究；挑剔"
-    ],
-    "example": "I like fruit, apples in particular.",
-    "translation": "我喜欢水果，尤其是苹果。",
-    "note": "in particular表示尤其；be particular about表示对某事很讲究。"
-  },
-  {
-    "word": "passage",
-    "phonetic": "/ˈpæsɪdʒ/",
-    "pos": "n.",
-    "meaning": "段落；通道；经过；航程",
-    "forms": "pass v. 经过；passageway n. 走廊；passing n. 经过",
-    "family": [
-      "pass v. 经过",
-      "passageway n. 走廊",
-      "passing n. 经过"
-    ],
-    "collocations": [
-      "a passage from a book",
-      "read the passage",
-      "passage of time"
-    ],
-    "collocationTranslations": [
-      "书中的一段文字",
-      "阅读这段文章",
-      "时间的流逝"
-    ],
-    "example": "Read the passage and answer the questions.",
-    "translation": "阅读这段文章并回答问题。",
-    "note": "passage在阅读题中常指文章段落或选文。"
-  },
-  {
-    "word": "patient",
-    "phonetic": "/ˈpeɪʃnt/",
-    "pos": "adj./n.",
-    "meaning": "有耐心的；病人",
-    "forms": "patience n. 耐心；patiently adv. 耐心地；impatient adj. 不耐烦的",
-    "family": [
-      "patience n. 耐心",
-      "patiently adv. 耐心地",
-      "impatient adj. 不耐烦的"
-    ],
-    "collocations": [
-      "be patient with",
-      "a patient teacher",
-      "lose patience"
-    ],
-    "collocationTranslations": [
-      "对……有耐心",
-      "有耐心的老师",
-      "失去耐心"
-    ],
-    "example": "You should be patient with beginners.",
-    "translation": "你应该对初学者有耐心。",
-    "note": "patient作形容词表示有耐心的，作名词表示病人；patience为不可数名词。"
-  },
-  {
-    "word": "pattern",
-    "phonetic": "/ˈpætn/",
-    "pos": "n.",
-    "meaning": "模式；图案；方式",
-    "forms": "patterned adj. 有图案的；patterning n. 模式形成",
-    "family": [
-      "patterned adj. 有图案的",
-      "patterning n. 模式形成"
-    ],
-    "collocations": [
-      "a pattern of behaviour",
-      "follow a pattern",
-      "recognize a pattern"
-    ],
-    "collocationTranslations": [
-      "行为模式",
-      "遵循一种模式",
-      "识别规律"
-    ],
-    "example": "The data show a clear pattern.",
-    "translation": "这些数据呈现出明显的规律。",
-    "note": "pattern既可指视觉图案，也可指行为或数据规律。"
-  },
-  {
-    "word": "perform",
-    "phonetic": "/pəˈfɔːm/",
-    "pos": "v.",
-    "meaning": "表演；执行；表现；履行",
-    "forms": "performance n. 表演；表现；performer n. 表演者；performing adj. 表演的",
-    "family": [
-      "performance n. 表演",
-      "表现",
-      "performer n. 表演者"
-    ],
-    "collocations": [
-      "perform a task",
-      "perform on stage",
-      "perform well"
-    ],
-    "collocationTranslations": [
-      "执行任务",
-      "在舞台上表演",
-      "表现出色"
-    ],
-    "example": "The team performed well under pressure.",
-    "translation": "这支队伍在压力下表现出色。",
-    "note": "perform a task表示执行任务；perform on stage表示登台表演。"
-  },
-  {
     "word": "perhaps",
     "phonetic": "/pəˈhæps/",
     "pos": "adv.",
@@ -8773,106 +8174,6 @@ const VOCAB_EXTRA = [
     "example": "Perhaps we should try another way.",
     "translation": "也许我们应该试试另一种方法。",
     "note": "perhaps语气较委婉，常用于提出建议或表达不确定判断。"
-  },
-  {
-    "word": "period",
-    "phonetic": "/ˈpɪəriəd/",
-    "pos": "n.",
-    "meaning": "时期；阶段；课时；句号",
-    "forms": "periodic adj. 周期的；periodically adv. 定期地；periodical n. 期刊",
-    "family": [
-      "periodic adj. 周期的",
-      "periodically adv. 定期地",
-      "periodical n. 期刊"
-    ],
-    "collocations": [
-      "a period of time",
-      "during this period",
-      "historical period"
-    ],
-    "collocationTranslations": [
-      "一段时间",
-      "在此期间",
-      "历史时期"
-    ],
-    "example": "The city changed greatly during this period.",
-    "translation": "在这一时期，这座城市发生了巨大变化。",
-    "note": "period可指时间段、学时或句号，需结合语境判断。"
-  },
-  {
-    "word": "permit",
-    "phonetic": "/pəˈmɪt/",
-    "pos": "v./n.",
-    "meaning": "允许；许可；许可证",
-    "forms": "permission n. 允许；permitted adj. 获准的；permissible adj. 可允许的",
-    "family": [
-      "permission n. 允许",
-      "permitted adj. 获准的",
-      "permissible adj. 可允许的"
-    ],
-    "collocations": [
-      "permit sb to do",
-      "weather permitting",
-      "obtain a permit"
-    ],
-    "collocationTranslations": [
-      "允许某人做某事",
-      "天气允许的话",
-      "取得许可证"
-    ],
-    "example": "The rules do not permit students to use phones.",
-    "translation": "规定不允许学生使用手机。",
-    "note": "permit sb to do sth；permit doing sth。名词permit表示许可证。"
-  },
-  {
-    "word": "persuade",
-    "phonetic": "/pəˈsweɪd/",
-    "pos": "v.",
-    "meaning": "说服；劝服",
-    "forms": "persuasion n. 说服；persuasive adj. 有说服力的；persuasively adv. 有说服力地",
-    "family": [
-      "persuasion n. 说服",
-      "persuasive adj. 有说服力的",
-      "persuasively adv. 有说服力地"
-    ],
-    "collocations": [
-      "persuade sb to do",
-      "persuade sb into doing",
-      "persuade sb of sth"
-    ],
-    "collocationTranslations": [
-      "说服某人做某事",
-      "劝说某人做某事",
-      "使某人相信某事"
-    ],
-    "example": "She persuaded me to join the club.",
-    "translation": "她说服我加入了俱乐部。",
-    "note": "persuade sb to do强调说服成功；try to persuade只表示努力劝说。"
-  },
-  {
-    "word": "physical",
-    "phonetic": "/ˈfɪzɪkl/",
-    "pos": "adj.",
-    "meaning": "身体的；物理的；客观存在的",
-    "forms": "physically adv. 身体上；physics n. 物理学；physicist n. 物理学家",
-    "family": [
-      "physically adv. 身体上",
-      "physics n. 物理学",
-      "physicist n. 物理学家"
-    ],
-    "collocations": [
-      "physical exercise",
-      "physical health",
-      "physical environment"
-    ],
-    "collocationTranslations": [
-      "体育锻炼",
-      "身体健康",
-      "物理环境"
-    ],
-    "example": "Regular physical exercise is important.",
-    "translation": "规律的体育锻炼很重要。",
-    "note": "physical可表示身体方面或物理方面；physics是学科“物理学”。"
   },
   {
     "word": "physician",
@@ -8922,280 +8223,6 @@ const VOCAB_EXTRA = [
     "example": "We should reduce the use of plastic bags.",
     "translation": "我们应该减少塑料袋的使用。",
     "note": "plastic作名词时常作不可数名词；plastics可指塑料材料或制品。"
-  },
-  {
-    "word": "policy",
-    "phonetic": "/ˈpɒləsi/",
-    "pos": "n.",
-    "meaning": "政策；方针；保险单",
-    "forms": "policies n. 政策（复数）；policy-maker n. 政策制定者",
-    "family": [
-      "policies n. 政策（复数）",
-      "policy-maker n. 政策制定者"
-    ],
-    "collocations": [
-      "government policy",
-      "education policy",
-      "company policy"
-    ],
-    "collocationTranslations": [
-      "政府政策",
-      "教育政策",
-      "公司规定"
-    ],
-    "example": "The new policy will take effect next month.",
-    "translation": "新政策将于下个月生效。",
-    "note": "policy强调原则或制度；politics表示政治，二者不要混淆。"
-  },
-  {
-    "word": "political",
-    "phonetic": "/pəˈlɪtɪkl/",
-    "pos": "adj.",
-    "meaning": "政治的；政党的",
-    "forms": "politics n. 政治；politician n. 政治家；politically adv. 政治上",
-    "family": [
-      "politics n. 政治",
-      "politician n. 政治家",
-      "politically adv. 政治上"
-    ],
-    "collocations": [
-      "political system",
-      "political party",
-      "political debate"
-    ],
-    "collocationTranslations": [
-      "政治制度",
-      "政党",
-      "政治辩论"
-    ],
-    "example": "The country has a different political system.",
-    "translation": "这个国家有不同的政治制度。",
-    "note": "political是形容词；politics通常作单数名词表示政治。"
-  },
-  {
-    "word": "popular",
-    "phonetic": "/ˈpɒpjələ(r)/",
-    "pos": "adj.",
-    "meaning": "受欢迎的；流行的；大众的",
-    "forms": "popularity n. 受欢迎；popularize v. 普及；popularly adv. 广泛地",
-    "family": [
-      "popularity n. 受欢迎",
-      "popularize v. 普及",
-      "popularly adv. 广泛地"
-    ],
-    "collocations": [
-      "be popular with",
-      "popular culture",
-      "gain popularity"
-    ],
-    "collocationTranslations": [
-      "受……欢迎",
-      "流行文化",
-      "获得人气"
-    ],
-    "example": "The song is popular with young people.",
-    "translation": "这首歌受到年轻人的欢迎。",
-    "note": "be popular with sb表示受某人欢迎；popular among也可表示在某群体中流行。"
-  },
-  {
-    "word": "population",
-    "phonetic": "/ˌpɒpjuˈleɪʃn/",
-    "pos": "n.",
-    "meaning": "人口；种群",
-    "forms": "populate v. 居住于；populous adj. 人口稠密的；overpopulation n. 人口过剩",
-    "family": [
-      "populate v. 居住于",
-      "populous adj. 人口稠密的",
-      "overpopulation n. 人口过剩"
-    ],
-    "collocations": [
-      "the population of",
-      "a growing population",
-      "population growth"
-    ],
-    "collocationTranslations": [
-      "……的人口",
-      "不断增长的人口",
-      "人口增长"
-    ],
-    "example": "The population of the city is increasing.",
-    "translation": "这座城市的人口正在增长。",
-    "note": "population作整体人口时通常视为单数；表示人口数量用large/small。"
-  },
-  {
-    "word": "positive",
-    "phonetic": "/ˈpɒzətɪv/",
-    "pos": "adj.",
-    "meaning": "积极的；肯定的；正面的；阳性的",
-    "forms": "positively adv. 积极地；positivity n. 积极性；positive-minded adj. 乐观的",
-    "family": [
-      "positively adv. 积极地",
-      "positivity n. 积极性",
-      "positive-minded adj. 乐观的"
-    ],
-    "collocations": [
-      "a positive attitude",
-      "positive effects",
-      "be positive about"
-    ],
-    "collocationTranslations": [
-      "积极的态度",
-      "积极影响",
-      "对……持乐观态度"
-    ],
-    "example": "Try to keep a positive attitude.",
-    "translation": "尽量保持积极的态度。",
-    "note": "positive与negative相对；positive result也可指检测呈阳性。"
-  },
-  {
-    "word": "possess",
-    "phonetic": "/pəˈzes/",
-    "pos": "v.",
-    "meaning": "拥有；具有；支配",
-    "forms": "possession n. 拥有；财产；possessive adj. 占有欲强的；possessor n. 所有人",
-    "family": [
-      "possession n. 拥有",
-      "财产",
-      "possessive adj. 占有欲强的"
-    ],
-    "collocations": [
-      "possess the ability",
-      "be in possession of",
-      "personal possessions"
-    ],
-    "collocationTranslations": [
-      "具有这种能力",
-      "拥有；持有",
-      "个人财物"
-    ],
-    "example": "She possesses excellent communication skills.",
-    "translation": "她具有出色的沟通能力。",
-    "note": "possess较正式，表示拥有特质或财物；possession可指所有物。"
-  },
-  {
-    "word": "potential",
-    "phonetic": "/pəˈtenʃl/",
-    "pos": "adj./n.",
-    "meaning": "潜在的；可能的；潜力",
-    "forms": "potentially adv. 潜在地；potentiality n. 潜能",
-    "family": [
-      "potentially adv. 潜在地",
-      "potentiality n. 潜能"
-    ],
-    "collocations": [
-      "potential danger",
-      "reach one's potential",
-      "potential customer"
-    ],
-    "collocationTranslations": [
-      "潜在危险",
-      "发挥某人的潜力",
-      "潜在客户"
-    ],
-    "example": "Every child has the potential to learn.",
-    "translation": "每个孩子都有学习的潜力。",
-    "note": "potential可作形容词或名词；reach one's potential表示发挥潜能。"
-  },
-  {
-    "word": "practical",
-    "phonetic": "/ˈpræktɪkl/",
-    "pos": "adj.",
-    "meaning": "实际的；实用的；切实可行的",
-    "forms": "practically adv. 实际上；practicality n. 实用性；practicable adj. 可行的",
-    "family": [
-      "practically adv. 实际上",
-      "practicality n. 实用性",
-      "practicable adj. 可行的"
-    ],
-    "collocations": [
-      "practical experience",
-      "practical advice",
-      "a practical solution"
-    ],
-    "collocationTranslations": [
-      "实践经验",
-      "实用建议",
-      "切实可行的解决办法"
-    ],
-    "example": "The course provides practical experience.",
-    "translation": "这门课程提供实践经验。",
-    "note": "practical强调实际应用；practice是名词“练习/实践”或动词“练习”。"
-  },
-  {
-    "word": "predict",
-    "phonetic": "/prɪˈdɪkt/",
-    "pos": "v.",
-    "meaning": "预测；预言",
-    "forms": "prediction n. 预测；predictable adj. 可预见的；predictor n. 预测因素",
-    "family": [
-      "prediction n. 预测",
-      "predictable adj. 可预见的",
-      "predictor n. 预测因素"
-    ],
-    "collocations": [
-      "predict the future",
-      "predict that",
-      "be difficult to predict"
-    ],
-    "collocationTranslations": [
-      "预测未来",
-      "预测……",
-      "难以预测"
-    ],
-    "example": "It is difficult to predict the result.",
-    "translation": "很难预测结果。",
-    "note": "predict后可接名词或that从句；prediction是名词。"
-  },
-  {
-    "word": "prefer",
-    "phonetic": "/prɪˈfɜː(r)/",
-    "pos": "v.",
-    "meaning": "更喜欢；宁愿",
-    "forms": "preference n. 偏爱；preferable adj. 更可取的；preferably adv. 最好",
-    "family": [
-      "preference n. 偏爱",
-      "preferable adj. 更可取的",
-      "preferably adv. 最好"
-    ],
-    "collocations": [
-      "prefer A to B",
-      "prefer to do",
-      "would prefer to do"
-    ],
-    "collocationTranslations": [
-      "比起B更喜欢A",
-      "更喜欢做某事",
-      "宁愿做某事"
-    ],
-    "example": "I prefer tea to coffee.",
-    "translation": "比起咖啡，我更喜欢茶。",
-    "note": "prefer A to B中的to是介词，后接名词或动名词；prefer to do rather than do。"
-  },
-  {
-    "word": "prepare",
-    "phonetic": "/prɪˈpeə(r)/",
-    "pos": "v.",
-    "meaning": "准备；预备；使有准备",
-    "forms": "preparation n. 准备；prepared adj. 有准备的；preparatory adj. 预备的",
-    "family": [
-      "preparation n. 准备",
-      "prepared adj. 有准备的",
-      "preparatory adj. 预备的"
-    ],
-    "collocations": [
-      "prepare for an exam",
-      "prepare a meal",
-      "be prepared to do"
-    ],
-    "collocationTranslations": [
-      "为考试做准备",
-      "准备一顿饭",
-      "准备好做某事"
-    ],
-    "example": "We are preparing for the final exam.",
-    "translation": "我们正在为期末考试做准备。",
-    "note": "prepare for sth表示为某事做准备；prepare sth表示准备某物。"
   }
-]
 ];
-for (const item of VOCAB_EXTRA.flat()) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
+for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
