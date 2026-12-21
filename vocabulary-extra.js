@@ -507,8 +507,8 @@ const VOCAB_EXTRA = [
     "translation": "过马路时要小心。",
     "note": "careful about强调对某事谨慎；careful with强调使用或处理某物时小心。",
     "collocationTranslations": [
-      "小心使用……",
-      "注意……；对……谨慎",
+      "照料；照顾",
+      "小心处理……",
       ""
     ]
   },
@@ -1338,9 +1338,9 @@ const VOCAB_EXTRA = [
     "translation": "她当选为学生会主席。",
     "note": "elect sb. + 职位表示选举某人担任某职；被动结构be elected常见于新闻和正式文本。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "选某人担任总统",
+      "被选入……",
+      "举行选举"
     ]
   },
   {
@@ -1362,9 +1362,9 @@ const VOCAB_EXTRA = [
     "translation": "音乐能够表达语言无法表达的情感。",
     "note": "emotion强调具体情感或情绪；emotional可表示情绪激动，也可表示情感丰富。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "表达情感",
+      "控制自己的情绪",
+      "强烈的情绪"
     ]
   },
   {
@@ -1387,9 +1387,9 @@ const VOCAB_EXTRA = [
     "translation": "父母鼓励我尝试新事物。",
     "note": "encourage sb. to do sth.表示鼓励某人做某事；encouraging描述事物令人鼓舞。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "鼓励某人做某事",
+      "促进……的发展",
+      "鼓励的话语"
     ]
   },
   {
@@ -1411,9 +1411,9 @@ const VOCAB_EXTRA = [
     "translation": "太阳能正得到越来越广泛的应用。",
     "note": "energy可指物理学中的能量、日常精力或能源；物理语境中通常不可数。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "节约能源",
+      "可再生能源",
+      "精力充沛"
     ]
   },
   {
@@ -1435,9 +1435,9 @@ const VOCAB_EXTRA = [
     "translation": "每个人都应该为保护环境做些事情。",
     "note": "environment通常作可数名词表示某种环境，也可泛指自然环境；environmental为形容词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "保护环境",
+      "自然环境",
+      "工作环境"
     ]
   },
   {
@@ -1460,9 +1460,9 @@ const VOCAB_EXTRA = [
     "translation": "所有学生都应该拥有平等的机会。",
     "note": "be equal to表示等于或胜任；equal作动词表示在数量、程度等方面与……相等。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "等于；胜任",
+      "平等权利",
+      "平等对待某人"
     ]
   },
   {
@@ -1485,9 +1485,9 @@ const VOCAB_EXTRA = [
     "translation": "这条建议对初学者尤其有用。",
     "note": "especially用于突出某个对象或情况；specially常强调为了某一特定目的。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "尤其重要",
+      "尤其是在……的时候",
+      "尤其对……而言"
     ]
   },
   {
@@ -1508,9 +1508,9 @@ const VOCAB_EXTRA = [
     "translation": "我们必须一起面对这个问题。",
     "note": "face作动词表示勇敢面对；face to face表示面对面。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "面对问题",
+      "面对面",
+      "面对；尽管"
     ]
   },
   {
@@ -1531,9 +1531,9 @@ const VOCAB_EXTRA = [
     "translation": "他没能遵守诺言。",
     "note": "fail to do表示未能做某事；failure既可指失败，也可指失败的人或事。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "未能做某事",
+      "考试不及格",
+      "一定；必定"
     ]
   },
   {
@@ -1554,9 +1554,9 @@ const VOCAB_EXTRA = [
     "translation": "每个人都应该得到公平的机会。",
     "note": "fair强调公平或合理；fairly也可表示相当地。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "公平的机会",
+      "公平竞争",
+      "公平对待……"
     ]
   },
   {
@@ -1577,9 +1577,9 @@ const VOCAB_EXTRA = [
     "translation": "她对自己的学生充满信心。",
     "note": "faith in sb./sth.表示对某人或某事有信心。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "信任；相信",
+      "失去信心",
+      "保持信念"
     ]
   },
   {
@@ -1600,9 +1600,9 @@ const VOCAB_EXTRA = [
     "translation": "你熟悉这款软件吗？",
     "note": "be familiar with表示某人熟悉某物；be familiar to表示某物为某人所熟悉。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "熟悉……",
+      "为……所熟悉",
+      "使自己熟悉……"
     ]
   },
   {
@@ -1623,8 +1623,8 @@ const VOCAB_EXTRA = [
     "translation": "这座小镇以古老建筑而闻名。",
     "note": "for说明出名原因；as说明出名身份。",
     "collocationTranslations": [
-      "因……而闻名",
-      "",
+      "以……身份/作为……而出名",
+      "变得出名",
       ""
     ]
   },
@@ -1646,9 +1646,9 @@ const VOCAB_EXTRA = [
     "translation": "你想去散散步吗？",
     "note": "fancy作动词表示想要时可接动名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "想做某事",
+      "华丽的衣服",
+      "喜欢上；爱上"
     ]
   },
   {
@@ -1669,9 +1669,9 @@ const VOCAB_EXTRA = [
     "translation": "车站离这里不远。",
     "note": "farther多指实际距离；further还可表示进一步。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "远非；远离",
+      "到目前为止",
+      "就……而言；至于"
     ]
   },
   {
@@ -1692,9 +1692,9 @@ const VOCAB_EXTRA = [
     "translation": "科技正在快速发展。",
     "note": "fast既可作形容词也可作副词；不要误用fastly。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "熟睡",
+      "跑得快",
+      "快速增长"
     ]
   },
   {
@@ -1715,9 +1715,9 @@ const VOCAB_EXTRA = [
     "translation": "我们错过公交车是我的错。",
     "note": "find fault with表示挑剔；at fault表示有过错。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "有过错；有责任",
+      "挑剔；找茬",
+      "是我的错"
     ]
   },
   {
@@ -1738,9 +1738,9 @@ const VOCAB_EXTRA = [
     "translation": "许多人害怕犯错。",
     "note": "fear doing sth.表示害怕做某事；for fear of后接名词或动名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "害怕做某事",
+      "唯恐；以免",
+      "恐惧地"
     ]
   },
   {
@@ -1761,9 +1761,9 @@ const VOCAB_EXTRA = [
     "translation": "这款应用的一个特点是设计简洁。",
     "note": "feature作动词可表示以某人或某物为特色。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "主要特征",
+      "在……中担任重要角色/出现",
+      "专题报道"
     ]
   },
   {
@@ -1784,9 +1784,9 @@ const VOCAB_EXTRA = [
     "translation": "奶牛以草为食。",
     "note": "feed on表示以……为食；feed...with...表示给……提供。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "以……为食",
+      "给某人提供……",
+      "反馈；回馈"
     ]
   },
   {
@@ -1807,9 +1807,9 @@ const VOCAB_EXTRA = [
     "translation": "我和一位同学讨论了这个想法。",
     "note": "fellow常放在名词前表示同伴或同类的。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "同学们",
+      "同事；同伴",
+      "同胞；同国人"
     ]
   },
   {
@@ -1830,9 +1830,9 @@ const VOCAB_EXTRA = [
     "translation": "我弄不清这台机器是如何工作的。",
     "note": "figure out是高频短语，表示理解、弄清或计算出。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "弄清楚；计算出",
+      "公众人物",
+      "参与；是……的一部分"
     ]
   },
   {
@@ -1853,9 +1853,9 @@ const VOCAB_EXTRA = [
     "translation": "请把文档保存为PDF文件。",
     "note": "file可指计算机文件或纸质档案；file a report表示提交报告。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "一列；一排",
+      "提交报告",
+      "存档"
     ]
   },
   {
@@ -1876,9 +1876,9 @@ const VOCAB_EXTRA = [
     "translation": "我们已经作出了最终决定。",
     "note": "final强调最后阶段或最终结果；finally常作句子副词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "最终决定",
+      "在决赛中",
+      "最终结果"
     ]
   },
   {
@@ -1899,9 +1899,9 @@ const VOCAB_EXTRA = [
     "translation": "这个项目由公共财政支持。",
     "note": "finance可作名词或动词；financial是常见派生形容词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "个人理财",
+      "为项目提供资金",
+      "财政支持"
     ]
   },
   {
@@ -1923,10 +1923,9 @@ const VOCAB_EXTRA = [
     "translation": "这件夹克不适合我。",
     "note": "fit作动词表示尺寸合适；fit in表示融入。",
     "collocationTranslations": [
-      "",
-      "",
-      "",
-      ""
+      "适应；融入",
+      "适合……；融入……",
+      "适合……"
     ]
   },
   {
@@ -1947,9 +1946,9 @@ const VOCAB_EXTRA = [
     "translation": "我们需要修好破损的窗户。",
     "note": "fix既可表示修理，也可表示安排日期或集中注意力。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "解决问题",
+      "把注意力集中在……",
+      "确定日期"
     ]
   },
   {
@@ -1970,9 +1969,9 @@ const VOCAB_EXTRA = [
     "translation": "尽量一次专注于一项任务。",
     "note": "focus on后接名词、代词或动名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "集中于；关注",
+      "使……成为焦点",
+      "……的重点"
     ]
   },
   {
@@ -1993,9 +1992,9 @@ const VOCAB_EXTRA = [
     "translation": "这些规定迫使企业减少浪费。",
     "note": "force sb. to do表示迫使某人做某事；被动结构为be forced to do。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "迫使某人做某事",
+      "用武力",
+      "生效；开始实施"
     ]
   },
   {
@@ -2016,9 +2015,9 @@ const VOCAB_EXTRA = [
     "translation": "学习一门外语需要练习。",
     "note": "foreign是形容词；foreigner是名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "外语",
+      "外国",
+      "对……陌生"
     ]
   },
   {
@@ -2039,9 +2038,9 @@ const VOCAB_EXTRA = [
     "translation": "这片森林是许多野生动物的家园。",
     "note": "forest指较大面积的树林；注意与wood(s)的用法差异。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "热带森林",
+      "森林火灾",
+      "保护森林"
     ]
   },
   {
@@ -2062,9 +2061,9 @@ const VOCAB_EXTRA = [
     "translation": "养成一个好习惯需要时间。",
     "note": "form作动词可表示形成或组成；fill in/out a form表示填写表格。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "养成习惯",
+      "填写表格",
+      "采取……形式"
     ]
   },
   {
