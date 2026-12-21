@@ -1,5 +1,5 @@
 const fs=require("node:fs");
-const files=["curriculum.js","curriculum-extra.js","curriculum-enhance.js","vocabulary.js","vocabulary-extra.js","phrases.js"];
+const files=["curriculum.js","curriculum-extra.js","curriculum-enhance.js","curriculum-round9.js","vocabulary.js","vocabulary-extra.js","phrases.js"];
 const index=fs.readFileSync("index.html","utf8");
 const inline=[...index.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]).filter(Boolean);
 const app=inline.at(-1);
