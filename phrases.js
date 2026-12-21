@@ -1039,4 +1039,89 @@ const PHRASES = [
   "example": "Each team member is responsible for one task.",
   "translation": "每位团队成员负责一项任务。",
   "note": "responsible后接介词for；responsibility是名词“责任”。"
-}];
+},
+{
+  "phrase": "help sb. (to) do sth.",
+  "meaning": "帮助某人做某事",
+  "example": "My brother helped me (to) carry the boxes.",
+  "translation": "我哥哥帮我搬这些箱子。",
+  "note": "help后可接带to或不带to的不定式；被动语态中to通常保留。"
+},
+{
+  "phrase": "have difficulty (in) doing sth.",
+  "meaning": "做某事有困难",
+  "example": "She has difficulty (in) remembering new words.",
+  "translation": "她记新单词有困难。",
+  "note": "difficulty通常用单数或不可数形式；in可以省略，后接doing。"
+},
+{
+  "phrase": "be used to doing sth.",
+  "meaning": "习惯于做某事",
+  "example": "I am used to getting up early.",
+  "translation": "我习惯早起。",
+  "note": "这里to是介词，后接名词或动名词；区别于used to do（过去常常）。"
+},
+{
+  "phrase": "look forward to doing sth.",
+  "meaning": "期待做某事",
+  "example": "We look forward to meeting you again.",
+  "translation": "我们期待再次见到你。",
+  "note": "to是介词，后接名词或动名词，不接动词原形。"
+},
+{
+  "phrase": "spend time (in) doing sth.",
+  "meaning": "花时间做某事",
+  "example": "He spends an hour reading every evening.",
+  "translation": "他每天晚上花一个小时阅读。",
+  "note": "主语通常是人；spend time on sth.也可表示在某事上花时间。"
+},
+{
+  "phrase": "make it possible for sb. to do sth.",
+  "meaning": "使某人做某事成为可能",
+  "example": "The Internet makes it possible for us to learn anywhere.",
+  "translation": "互联网使我们能够在任何地方学习。",
+  "note": "it是形式宾语，真正宾语是后面的不定式短语。"
+},
+{
+  "phrase": "provide sb. with sth.",
+  "meaning": "向某人提供某物",
+  "example": "The school provides students with free lunch.",
+  "translation": "学校为学生提供免费午餐。",
+  "note": "也可说provide sth. for sb.；注意provide后面的宾语顺序。"
+},
+{
+  "phrase": "prevent sb. from doing sth.",
+  "meaning": "阻止某人做某事",
+  "example": "The heavy rain prevented us from playing outside.",
+  "translation": "大雨使我们无法在户外玩耍。",
+  "note": "from通常保留；被动语态中也常用be prevented from doing。"
+},
+{
+  "phrase": "be worth doing sth.",
+  "meaning": "值得做某事",
+  "example": "The book is worth reading twice.",
+  "translation": "这本书值得读两遍。",
+  "note": "worth后接动名词主动形式表达被动意义；不说be worth to do。"
+},
+{
+  "phrase": "prefer doing A to doing B",
+  "meaning": "比起做B更喜欢做A",
+  "example": "I prefer walking to taking a bus.",
+  "translation": "比起坐公交车，我更喜欢步行。",
+  "note": "这里to是介词，前后形式保持平行。"
+},
+{
+  "phrase": "remind sb. to do sth.",
+  "meaning": "提醒某人做某事",
+  "example": "Please remind me to call the teacher.",
+  "translation": "请提醒我给老师打电话。",
+  "note": "remind sb. of sth.表示使某人想起某事；remind sb. that...表示提醒某人……。"
+},
+{
+  "phrase": "succeed in doing sth.",
+  "meaning": "成功做成某事",
+  "example": "She succeeded in passing the exam.",
+  "translation": "她成功通过了考试。",
+  "note": "succeed in后接名词或动名词；名词形式为success。"
+}
+];
