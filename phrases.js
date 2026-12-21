@@ -1004,4 +1004,39 @@ const PHRASES = [
     "translation": "大雨使比赛无法继续。",
     "note": "prevent...from...的被动形式，from通常保留。"
   }
-];
+,
+{
+  "phrase": "make a decision",
+  "meaning": "作出决定",
+  "example": "We need to make a decision before Friday.",
+  "translation": "我们需要在星期五之前作出决定。",
+  "note": "make + 名词构成固定搭配；decision前常用a。"
+},
+{
+  "phrase": "make progress",
+  "meaning": "取得进步",
+  "example": "She has made great progress in English.",
+  "translation": "她的英语取得了很大进步。",
+  "note": "progress通常是不可数名词，不说make progresses。"
+},
+{
+  "phrase": "do research",
+  "meaning": "做研究；开展调查",
+  "example": "The students are doing research on local history.",
+  "translation": "学生们正在研究当地历史。",
+  "note": "research通常不可数；do research on表示研究某个主题。"
+},
+{
+  "phrase": "take part in sth.",
+  "meaning": "参加某事",
+  "example": "Many students took part in the science competition.",
+  "translation": "许多学生参加了科学竞赛。",
+  "note": "part后接介词in；强调参与活动。"
+},
+{
+  "phrase": "be responsible for sth.",
+  "meaning": "对某事负责",
+  "example": "Each team member is responsible for one task.",
+  "translation": "每位团队成员负责一项任务。",
+  "note": "responsible后接介词for；responsibility是名词“责任”。"
+}];
