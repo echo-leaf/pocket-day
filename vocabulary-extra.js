@@ -13319,6 +13319,631 @@ const VOCAB_EXTRA = [
     "example": "Time is the independent variable in this experiment.",
     "translation": "在这个实验中，时间是自变量。",
     "note": "variable在数学和科学中常表示变量；independent variable是自变量。"
+  },
+  {
+    "word": "vehicle",
+    "phonetic": "/ˈviːəkl/",
+    "pos": "n.",
+    "meaning": "车辆；交通工具；媒介",
+    "forms": "vehicular adj. 车辆的；vehicle-related adj. 与车辆有关的；vehicle emissions 车辆排放",
+    "family": [
+      "vehicular adj. 车辆的",
+      "vehicle-related adj. 与车辆有关的",
+      "vehicle emissions 车辆排放"
+    ],
+    "collocations": [
+      "electric vehicle",
+      "public vehicle",
+      "vehicle emissions"
+    ],
+    "collocationTranslations": [
+      "电动汽车",
+      "公共交通工具",
+      "车辆排放"
+    ],
+    "example": "Electric vehicles are becoming more popular.",
+    "translation": "电动汽车正变得越来越受欢迎。",
+    "note": "vehicle是车辆的统称；electric vehicle常缩写为EV。"
+  },
+  {
+    "word": "version",
+    "phonetic": "/ˈvɜːʃn/",
+    "pos": "n.",
+    "meaning": "版本；说法；译本",
+    "forms": "versioning n. 版本管理；version control 版本控制；reversion n. 恢复",
+    "family": [
+      "versioning n. 版本管理",
+      "version control 版本控制",
+      "reversion n. 恢复"
+    ],
+    "collocations": [
+      "the latest version",
+      "a different version",
+      "version of a story"
+    ],
+    "collocationTranslations": [
+      "最新版本",
+      "不同版本",
+      "一个故事的不同说法"
+    ],
+    "example": "Please download the latest version of the app.",
+    "translation": "请下载这个应用的最新版本。",
+    "note": "version可指软件版本、译本或对事件的不同说法。"
+  },
+  {
+    "word": "victim",
+    "phonetic": "/ˈvɪktɪm/",
+    "pos": "n.",
+    "meaning": "受害者；牺牲品；受骗者",
+    "forms": "victimize v. 使受害；victimization n. 受害；victimless adj. 无受害者的",
+    "family": [
+      "victimize v. 使受害",
+      "victimization n. 受害",
+      "victimless adj. 无受害者的"
+    ],
+    "collocations": [
+      "victim of a crime",
+      "innocent victim",
+      "fall victim to"
+    ],
+    "collocationTranslations": [
+      "犯罪受害者",
+      "无辜受害者",
+      "成为……的受害者"
+    ],
+    "example": "The victim received help from the community.",
+    "translation": "受害者得到了社区的帮助。",
+    "note": "victim of表示……的受害者；fall victim to表示成为某种情况的受害者。"
+  },
+  {
+    "word": "victory",
+    "phonetic": "/ˈvɪktəri/",
+    "pos": "n.",
+    "meaning": "胜利；成功",
+    "forms": "victorious adj. 获胜的；victor n. 胜利者；victoriously adv. 获胜地",
+    "family": [
+      "victorious adj. 获胜的",
+      "victor n. 胜利者",
+      "victoriously adv. 获胜地"
+    ],
+    "collocations": [
+      "a great victory",
+      "win a victory",
+      "victory over"
+    ],
+    "collocationTranslations": [
+      "一场重大胜利",
+      "取得胜利",
+      "战胜……"
+    ],
+    "example": "The team celebrated its victory.",
+    "translation": "球队庆祝了胜利。",
+    "note": "victory是名词；victorious是形容词“获胜的”。"
+  },
+  {
+    "word": "view",
+    "phonetic": "/vjuː/",
+    "pos": "n./v.",
+    "meaning": "观点；景色；看法；观看",
+    "forms": "viewer n. 观看者；viewpoint n. 观点；viewed adj. 被看作的",
+    "family": [
+      "viewer n. 观看者",
+      "viewpoint n. 观点",
+      "viewed adj. 被看作的"
+    ],
+    "collocations": [
+      "in my view",
+      "take a view of",
+      "view sth. as"
+    ],
+    "collocationTranslations": [
+      "在我看来",
+      "观看；看待",
+      "把某事看作"
+    ],
+    "example": "In my view, education should be accessible to all.",
+    "translation": "在我看来，教育应该向所有人开放。",
+    "note": "in my view表示在我看来；view sth. as表示把某事看作。"
+  },
+  {
+    "word": "viewer",
+    "phonetic": "/ˈvjuːə(r)/",
+    "pos": "n.",
+    "meaning": "观看者；观众；查看器",
+    "forms": "view v./n. 观看；viewership n. 观众人数；viewing n. 观看",
+    "family": [
+      "view v./n. 观看",
+      "viewership n. 观众人数",
+      "viewing n. 观看"
+    ],
+    "collocations": [
+      "TV viewers",
+      "online viewer",
+      "image viewer"
+    ],
+    "collocationTranslations": [
+      "电视观众",
+      "在线观看者",
+      "图片查看器"
+    ],
+    "example": "Millions of viewers watched the final.",
+    "translation": "数百万观众观看了决赛。",
+    "note": "viewer指观看节目、视频或图像的人，也可指查看软件。"
+  },
+  {
+    "word": "viewpoint",
+    "phonetic": "/ˈvjuːpɔɪnt/",
+    "pos": "n.",
+    "meaning": "观点；看法；角度",
+    "forms": "view n./v. 观点；point n. 点；viewpoint-based adj. 基于观点的",
+    "family": [
+      "view n./v. 观点",
+      "point n. 点",
+      "viewpoint-based adj. 基于观点的"
+    ],
+    "collocations": [
+      "from a different viewpoint",
+      "personal viewpoint",
+      "change one's viewpoint"
+    ],
+    "collocationTranslations": [
+      "从不同角度",
+      "个人观点",
+      "改变某人的看法"
+    ],
+    "example": "Try to see the issue from another viewpoint.",
+    "translation": "试着从另一个角度看待这个问题。",
+    "note": "viewpoint强调观察或思考问题的角度。"
+  },
+  {
+    "word": "violence",
+    "phonetic": "/ˈvaɪələns/",
+    "pos": "n.",
+    "meaning": "暴力；暴行；猛烈",
+    "forms": "violent adj. 暴力的；violently adv. 猛烈地；non-violent adj. 非暴力的",
+    "family": [
+      "violent adj. 暴力的",
+      "violently adv. 猛烈地",
+      "non-violent adj. 非暴力的"
+    ],
+    "collocations": [
+      "domestic violence",
+      "use violence",
+      "violence against women"
+    ],
+    "collocationTranslations": [
+      "家庭暴力",
+      "使用暴力",
+      "针对女性的暴力"
+    ],
+    "example": "The campaign aims to prevent domestic violence.",
+    "translation": "这项活动旨在预防家庭暴力。",
+    "note": "violence通常不可数；violent是形容词“暴力的”。"
+  },
+  {
+    "word": "violent",
+    "phonetic": "/ˈvaɪələnt/",
+    "pos": "adj.",
+    "meaning": "暴力的；猛烈的；激烈的",
+    "forms": "violence n. 暴力；violently adv. 猛烈地；non-violent adj. 非暴力的",
+    "family": [
+      "violence n. 暴力",
+      "violently adv. 猛烈地",
+      "non-violent adj. 非暴力的"
+    ],
+    "collocations": [
+      "violent storm",
+      "violent crime",
+      "violent reaction"
+    ],
+    "collocationTranslations": [
+      "猛烈的风暴",
+      "暴力犯罪",
+      "强烈反应"
+    ],
+    "example": "The region was hit by a violent storm.",
+    "translation": "该地区遭到猛烈风暴袭击。",
+    "note": "violent可描述暴力行为，也可描述天气或情绪的猛烈程度。"
+  },
+  {
+    "word": "virtually",
+    "phonetic": "/ˈvɜːtʃuəli/",
+    "pos": "adv.",
+    "meaning": "几乎；实际上；虚拟地",
+    "forms": "virtual adj. 虚拟的；virtue n. 美德；virtuality n. 虚拟性",
+    "family": [
+      "virtual adj. 虚拟的",
+      "virtue n. 美德",
+      "virtuality n. 虚拟性"
+    ],
+    "collocations": [
+      "virtually impossible",
+      "virtually identical",
+      "virtually every"
+    ],
+    "collocationTranslations": [
+      "几乎不可能",
+      "几乎完全相同",
+      "几乎每一个"
+    ],
+    "example": "The two designs are virtually identical.",
+    "translation": "这两个设计几乎完全相同。",
+    "note": "virtually常表示几乎或实际上；virtual表示虚拟的。"
+  },
+  {
+    "word": "visible",
+    "phonetic": "/ˈvɪzəbl/",
+    "pos": "adj.",
+    "meaning": "看得见的；明显的；可见的",
+    "forms": "visibility n. 能见度；visibly adv. 明显地；invisible adj. 看不见的",
+    "family": [
+      "visibility n. 能见度",
+      "visibly adv. 明显地",
+      "invisible adj. 看不见的"
+    ],
+    "collocations": [
+      "clearly visible",
+      "visible to the naked eye",
+      "become visible"
+    ],
+    "collocationTranslations": [
+      "清晰可见",
+      "肉眼可见",
+      "变得可见"
+    ],
+    "example": "The stars are visible tonight.",
+    "translation": "今晚能看见星星。",
+    "note": "visible to表示对……可见；invisible是反义词。"
+  },
+  {
+    "word": "vision",
+    "phonetic": "/ˈvɪʒn/",
+    "pos": "n.",
+    "meaning": "视力；视野；远见；想象",
+    "forms": "visual adj. 视觉的；visionary adj./n. 有远见的；visually adv. 视觉上",
+    "family": [
+      "visual adj. 视觉的",
+      "visionary adj./n. 有远见的",
+      "visually adv. 视觉上"
+    ],
+    "collocations": [
+      "a clear vision",
+      "vision of the future",
+      "vision problems"
+    ],
+    "collocationTranslations": [
+      "清晰的视力/愿景",
+      "对未来的构想",
+      "视力问题"
+    ],
+    "example": "The leader has a clear vision for the future.",
+    "translation": "这位领导者对未来有清晰的愿景。",
+    "note": "vision既可指视力，也可指对未来的规划和远见。"
+  },
+  {
+    "word": "visual",
+    "phonetic": "/ˈvɪʒuəl/",
+    "pos": "adj./n.",
+    "meaning": "视觉的；图像的；视觉资料",
+    "forms": "visually adv. 视觉上；visualize v. 使形象化；visualization n. 可视化",
+    "family": [
+      "visually adv. 视觉上",
+      "visualize v. 使形象化",
+      "visualization n. 可视化"
+    ],
+    "collocations": [
+      "visual effect",
+      "visual information",
+      "visual aid"
+    ],
+    "collocationTranslations": [
+      "视觉效果",
+      "视觉信息",
+      "直观教具"
+    ],
+    "example": "The presentation uses visual aids.",
+    "translation": "这个演示使用了视觉辅助材料。",
+    "note": "visual作形容词表示视觉的；visual aid表示直观教具。"
+  },
+  {
+    "word": "volunteer",
+    "phonetic": "/ˌvɒlənˈtɪə(r)/",
+    "pos": "n./v.",
+    "meaning": "志愿者；自愿做；主动提出",
+    "forms": "voluntary adj. 自愿的；volunteerism n. 志愿服务精神；volunteering n. 志愿服务",
+    "family": [
+      "voluntary adj. 自愿的",
+      "volunteerism n. 志愿服务精神",
+      "volunteering n. 志愿服务"
+    ],
+    "collocations": [
+      "volunteer to do",
+      "volunteer work",
+      "as a volunteer"
+    ],
+    "collocationTranslations": [
+      "自愿做某事",
+      "志愿工作",
+      "作为志愿者"
+    ],
+    "example": "Many students volunteer to help elderly people.",
+    "translation": "许多学生自愿帮助老年人。",
+    "note": "volunteer可作名词或动词；volunteer to do表示自愿做某事。"
+  },
+  {
+    "word": "voluntary",
+    "phonetic": "/ˈvɒləntri/",
+    "pos": "adj.",
+    "meaning": "自愿的；志愿的；非强制的",
+    "forms": "voluntarily adv. 自愿地；volunteer n./v. 志愿者；voluntarism n. 志愿主义",
+    "family": [
+      "voluntarily adv. 自愿地",
+      "volunteer n./v. 志愿者",
+      "voluntarism n. 志愿主义"
+    ],
+    "collocations": [
+      "voluntary work",
+      "voluntary service",
+      "voluntary agreement"
+    ],
+    "collocationTranslations": [
+      "志愿工作",
+      "志愿服务",
+      "自愿协议"
+    ],
+    "example": "The service is voluntary.",
+    "translation": "这项服务是自愿参加的。",
+    "note": "voluntary表示自愿的；voluntarily是副词。"
+  },
+  {
+    "word": "vote",
+    "phonetic": "/vəʊt/",
+    "pos": "n./v.",
+    "meaning": "投票；选举；表决",
+    "forms": "voter n. 选民；voting n. 投票；voteable adj. 可表决的",
+    "family": [
+      "voter n. 选民",
+      "voting n. 投票",
+      "voteable adj. 可表决的"
+    ],
+    "collocations": [
+      "vote for",
+      "vote against",
+      "cast a vote"
+    ],
+    "collocationTranslations": [
+      "投票支持",
+      "投票反对",
+      "投票"
+    ],
+    "example": "Everyone has the right to vote.",
+    "translation": "每个人都有投票的权利。",
+    "note": "vote for表示投票支持；vote against表示投票反对。"
+  },
+  {
+    "word": "voter",
+    "phonetic": "/ˈvəʊtə(r)/",
+    "pos": "n.",
+    "meaning": "选民；投票者",
+    "forms": "vote n./v. 投票；voting n. 投票；voter registration 选民登记",
+    "family": [
+      "vote n./v. 投票",
+      "voting n. 投票",
+      "voter registration 选民登记"
+    ],
+    "collocations": [
+      "eligible voter",
+      "voter turnout",
+      "register as a voter"
+    ],
+    "collocationTranslations": [
+      "有投票资格的选民",
+      "选民投票率",
+      "登记成为选民"
+    ],
+    "example": "Voter turnout was high.",
+    "translation": "选民投票率很高。",
+    "note": "voter turnout表示选民投票率；voter是vote的名词形式。"
+  },
+  {
+    "word": "voting",
+    "phonetic": "/ˈvəʊtɪŋ/",
+    "pos": "n./adj.",
+    "meaning": "投票；表决；投票的",
+    "forms": "vote v./n. 投票；voter n. 选民；voting system 投票制度",
+    "family": [
+      "vote v./n. 投票",
+      "voter n. 选民",
+      "voting system 投票制度"
+    ],
+    "collocations": [
+      "voting system",
+      "voting rights",
+      "voting process"
+    ],
+    "collocationTranslations": [
+      "投票制度",
+      "投票权",
+      "投票过程"
+    ],
+    "example": "The voting process was fair and transparent.",
+    "translation": "投票过程公平且透明。",
+    "note": "voting可作名词或形容词；voting rights表示投票权。"
+  },
+  {
+    "word": "warmth",
+    "phonetic": "/wɔːmθ/",
+    "pos": "n.",
+    "meaning": "温暖；热情；暖和",
+    "forms": "warm adj./v. 温暖的；warmly adv. 热情地；warmth n. 温暖",
+    "family": [
+      "warm adj./v. 温暖的",
+      "warmly adv. 热情地",
+      "warmth n. 温暖"
+    ],
+    "collocations": [
+      "the warmth of the sun",
+      "warmth and kindness",
+      "provide warmth"
+    ],
+    "collocationTranslations": [
+      "阳光的温暖",
+      "热情与善意",
+      "提供温暖"
+    ],
+    "example": "I was touched by her warmth and kindness.",
+    "translation": "她的热情与善意让我很感动。",
+    "note": "warmth既可指温度上的温暖，也可指待人的热情。"
+  },
+  {
+    "word": "warn",
+    "phonetic": "/wɔːn/",
+    "pos": "v.",
+    "meaning": "警告；提醒；预先通知",
+    "forms": "warning n. 警告；warned adj. 受到警告的；warningly adv. 警告地",
+    "family": [
+      "warning n. 警告",
+      "warned adj. 受到警告的",
+      "warningly adv. 警告地"
+    ],
+    "collocations": [
+      "warn sb. about",
+      "warn sb. not to do",
+      "warn of danger"
+    ],
+    "collocationTranslations": [
+      "提醒某人注意……",
+      "警告某人不要做某事",
+      "警告有危险"
+    ],
+    "example": "The teacher warned us not to be late.",
+    "translation": "老师提醒我们不要迟到。",
+    "note": "warn sb. not to do表示警告某人不要做某事；warning是名词。"
+  },
+  {
+    "word": "warning",
+    "phonetic": "/ˈwɔːnɪŋ/",
+    "pos": "n./adj.",
+    "meaning": "警告；警示；预警的",
+    "forms": "warn v. 警告；warningly adv. 警告地；warning sign 警示标志",
+    "family": [
+      "warn v. 警告",
+      "warningly adv. 警告地",
+      "warning sign 警示标志"
+    ],
+    "collocations": [
+      "give a warning",
+      "warning sign",
+      "without warning"
+    ],
+    "collocationTranslations": [
+      "发出警告",
+      "警示标志",
+      "毫无预兆地"
+    ],
+    "example": "The weather service issued a storm warning.",
+    "translation": "气象部门发布了风暴预警。",
+    "note": "warning可作名词或形容词；without warning表示毫无预兆地。"
+  },
+  {
+    "word": "waste",
+    "phonetic": "/weɪst/",
+    "pos": "n./v./adj.",
+    "meaning": "浪费；废物；废弃的；浪费掉",
+    "forms": "wasteful adj. 浪费的；wasted adj. 被浪费的；wastage n. 损耗",
+    "family": [
+      "wasteful adj. 浪费的",
+      "wasted adj. 被浪费的",
+      "wastage n. 损耗"
+    ],
+    "collocations": [
+      "waste time",
+      "reduce waste",
+      "a waste of money"
+    ],
+    "collocationTranslations": [
+      "浪费时间",
+      "减少废弃物",
+      "浪费钱"
+    ],
+    "example": "Don't waste your time on meaningless things.",
+    "translation": "不要把时间浪费在无意义的事情上。",
+    "note": "waste time表示浪费时间；a waste of表示……的浪费。"
+  },
+  {
+    "word": "wasteful",
+    "phonetic": "/ˈweɪstfl/",
+    "pos": "adj.",
+    "meaning": "浪费的；挥霍的",
+    "forms": "waste v./n. 浪费；wastefully adv. 浪费地；wastefulness n. 浪费行为",
+    "family": [
+      "waste v./n. 浪费",
+      "wastefully adv. 浪费地",
+      "wastefulness n. 浪费行为"
+    ],
+    "collocations": [
+      "wasteful use of",
+      "wasteful spending",
+      "a wasteful habit"
+    ],
+    "collocationTranslations": [
+      "对……的浪费使用",
+      "铺张浪费的开支",
+      "浪费的习惯"
+    ],
+    "example": "Leaving the lights on is wasteful.",
+    "translation": "一直开着灯是一种浪费。",
+    "note": "wasteful描述造成不必要浪费的行为或方式。"
+  },
+  {
+    "word": "weak",
+    "phonetic": "/wiːk/",
+    "pos": "adj.",
+    "meaning": "虚弱的；薄弱的；不牢固的；差的",
+    "forms": "weakness n. 弱点；weaken v. 削弱；weakly adv. 虚弱地",
+    "family": [
+      "weakness n. 弱点",
+      "weaken v. 削弱",
+      "weakly adv. 虚弱地"
+    ],
+    "collocations": [
+      "weak point",
+      "weak signal",
+      "feel weak"
+    ],
+    "collocationTranslations": [
+      "弱点",
+      "信号弱",
+      "感到虚弱"
+    ],
+    "example": "The argument has a weak point.",
+    "translation": "这个论点有一个薄弱之处。",
+    "note": "weak可指身体虚弱、力量不足或论据薄弱。"
+  },
+  {
+    "word": "weakness",
+    "phonetic": "/ˈwiːknəs/",
+    "pos": "n.",
+    "meaning": "弱点；缺点；虚弱；软弱",
+    "forms": "weak adj. 虚弱的；weaken v. 削弱；weakly adv. 虚弱地",
+    "family": [
+      "weak adj. 虚弱的",
+      "weaken v. 削弱",
+      "weakly adv. 虚弱地"
+    ],
+    "collocations": [
+      "a weakness for",
+      "show weakness",
+      "overcome a weakness"
+    ],
+    "collocationTranslations": [
+      "特别喜欢……；对……没有抵抗力",
+      "表现出软弱",
+      "克服一个弱点"
+    ],
+    "example": "Everyone has strengths and weaknesses.",
+    "translation": "每个人都有优点和缺点。",
+    "note": "weakness可指身体虚弱、性格弱点或某方面的缺点。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
