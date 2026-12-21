@@ -8600,5 +8600,602 @@ const VOCAB_EXTRA = [
     "note": "on one's own表示独自；of one's own表示属于某人自己的。"
   }
 ]
+,
+[
+  {
+    "word": "participate",
+    "phonetic": "/pɑːˈtɪsɪpeɪt/",
+    "pos": "v.",
+    "meaning": "参加；参与",
+    "forms": "participation n. 参与；participant n. 参与者；participatory adj. 参与式的",
+    "family": [
+      "participation n. 参与",
+      "participant n. 参与者",
+      "participatory adj. 参与式的"
+    ],
+    "collocations": [
+      "participate in an activity",
+      "active participation",
+      "participate fully"
+    ],
+    "collocationTranslations": [
+      "参加一项活动",
+      "积极参与",
+      "充分参与"
+    ],
+    "example": "All students should participate in the discussion.",
+    "translation": "所有学生都应该参与讨论。",
+    "note": "participate是不及物动词，后接介词in。"
+  },
+  {
+    "word": "particular",
+    "phonetic": "/pəˈtɪkjələ(r)/",
+    "pos": "adj./n.",
+    "meaning": "特定的；特别的；详情",
+    "forms": "particularly adv. 尤其；particularity n. 特性",
+    "family": [
+      "particularly adv. 尤其",
+      "particularity n. 特性"
+    ],
+    "collocations": [
+      "in particular",
+      "a particular reason",
+      "be particular about"
+    ],
+    "collocationTranslations": [
+      "尤其；特别",
+      "特定原因",
+      "对……讲究；挑剔"
+    ],
+    "example": "I like fruit, apples in particular.",
+    "translation": "我喜欢水果，尤其是苹果。",
+    "note": "in particular表示尤其；be particular about表示对某事很讲究。"
+  },
+  {
+    "word": "passage",
+    "phonetic": "/ˈpæsɪdʒ/",
+    "pos": "n.",
+    "meaning": "段落；通道；经过；航程",
+    "forms": "pass v. 经过；passageway n. 走廊；passing n. 经过",
+    "family": [
+      "pass v. 经过",
+      "passageway n. 走廊",
+      "passing n. 经过"
+    ],
+    "collocations": [
+      "a passage from a book",
+      "read the passage",
+      "passage of time"
+    ],
+    "collocationTranslations": [
+      "书中的一段文字",
+      "阅读这段文章",
+      "时间的流逝"
+    ],
+    "example": "Read the passage and answer the questions.",
+    "translation": "阅读这段文章并回答问题。",
+    "note": "passage在阅读题中常指文章段落或选文。"
+  },
+  {
+    "word": "patient",
+    "phonetic": "/ˈpeɪʃnt/",
+    "pos": "adj./n.",
+    "meaning": "有耐心的；病人",
+    "forms": "patience n. 耐心；patiently adv. 耐心地；impatient adj. 不耐烦的",
+    "family": [
+      "patience n. 耐心",
+      "patiently adv. 耐心地",
+      "impatient adj. 不耐烦的"
+    ],
+    "collocations": [
+      "be patient with",
+      "a patient teacher",
+      "lose patience"
+    ],
+    "collocationTranslations": [
+      "对……有耐心",
+      "有耐心的老师",
+      "失去耐心"
+    ],
+    "example": "You should be patient with beginners.",
+    "translation": "你应该对初学者有耐心。",
+    "note": "patient作形容词表示有耐心的，作名词表示病人；patience为不可数名词。"
+  },
+  {
+    "word": "pattern",
+    "phonetic": "/ˈpætn/",
+    "pos": "n.",
+    "meaning": "模式；图案；方式",
+    "forms": "patterned adj. 有图案的；patterning n. 模式形成",
+    "family": [
+      "patterned adj. 有图案的",
+      "patterning n. 模式形成"
+    ],
+    "collocations": [
+      "a pattern of behaviour",
+      "follow a pattern",
+      "recognize a pattern"
+    ],
+    "collocationTranslations": [
+      "行为模式",
+      "遵循一种模式",
+      "识别规律"
+    ],
+    "example": "The data show a clear pattern.",
+    "translation": "这些数据呈现出明显的规律。",
+    "note": "pattern既可指视觉图案，也可指行为或数据规律。"
+  },
+  {
+    "word": "perform",
+    "phonetic": "/pəˈfɔːm/",
+    "pos": "v.",
+    "meaning": "表演；执行；表现；履行",
+    "forms": "performance n. 表演；表现；performer n. 表演者；performing adj. 表演的",
+    "family": [
+      "performance n. 表演",
+      "表现",
+      "performer n. 表演者"
+    ],
+    "collocations": [
+      "perform a task",
+      "perform on stage",
+      "perform well"
+    ],
+    "collocationTranslations": [
+      "执行任务",
+      "在舞台上表演",
+      "表现出色"
+    ],
+    "example": "The team performed well under pressure.",
+    "translation": "这支队伍在压力下表现出色。",
+    "note": "perform a task表示执行任务；perform on stage表示登台表演。"
+  },
+  {
+    "word": "perhaps",
+    "phonetic": "/pəˈhæps/",
+    "pos": "adv.",
+    "meaning": "也许；可能",
+    "forms": "perchance adv. 或许（较旧）；perhaps的近义表达maybe",
+    "family": [
+      "perchance adv. 或许（较旧）",
+      "perhaps的近义表达maybe"
+    ],
+    "collocations": [
+      "perhaps because",
+      "perhaps later",
+      "perhaps the best way"
+    ],
+    "collocationTranslations": [
+      "也许是因为",
+      "也许晚些时候",
+      "或许是最好的办法"
+    ],
+    "example": "Perhaps we should try another way.",
+    "translation": "也许我们应该试试另一种方法。",
+    "note": "perhaps语气较委婉，常用于提出建议或表达不确定判断。"
+  },
+  {
+    "word": "period",
+    "phonetic": "/ˈpɪəriəd/",
+    "pos": "n.",
+    "meaning": "时期；阶段；课时；句号",
+    "forms": "periodic adj. 周期的；periodically adv. 定期地；periodical n. 期刊",
+    "family": [
+      "periodic adj. 周期的",
+      "periodically adv. 定期地",
+      "periodical n. 期刊"
+    ],
+    "collocations": [
+      "a period of time",
+      "during this period",
+      "historical period"
+    ],
+    "collocationTranslations": [
+      "一段时间",
+      "在此期间",
+      "历史时期"
+    ],
+    "example": "The city changed greatly during this period.",
+    "translation": "在这一时期，这座城市发生了巨大变化。",
+    "note": "period可指时间段、学时或句号，需结合语境判断。"
+  },
+  {
+    "word": "permit",
+    "phonetic": "/pəˈmɪt/",
+    "pos": "v./n.",
+    "meaning": "允许；许可；许可证",
+    "forms": "permission n. 允许；permitted adj. 获准的；permissible adj. 可允许的",
+    "family": [
+      "permission n. 允许",
+      "permitted adj. 获准的",
+      "permissible adj. 可允许的"
+    ],
+    "collocations": [
+      "permit sb to do",
+      "weather permitting",
+      "obtain a permit"
+    ],
+    "collocationTranslations": [
+      "允许某人做某事",
+      "天气允许的话",
+      "取得许可证"
+    ],
+    "example": "The rules do not permit students to use phones.",
+    "translation": "规定不允许学生使用手机。",
+    "note": "permit sb to do sth；permit doing sth。名词permit表示许可证。"
+  },
+  {
+    "word": "persuade",
+    "phonetic": "/pəˈsweɪd/",
+    "pos": "v.",
+    "meaning": "说服；劝服",
+    "forms": "persuasion n. 说服；persuasive adj. 有说服力的；persuasively adv. 有说服力地",
+    "family": [
+      "persuasion n. 说服",
+      "persuasive adj. 有说服力的",
+      "persuasively adv. 有说服力地"
+    ],
+    "collocations": [
+      "persuade sb to do",
+      "persuade sb into doing",
+      "persuade sb of sth"
+    ],
+    "collocationTranslations": [
+      "说服某人做某事",
+      "劝说某人做某事",
+      "使某人相信某事"
+    ],
+    "example": "She persuaded me to join the club.",
+    "translation": "她说服我加入了俱乐部。",
+    "note": "persuade sb to do强调说服成功；try to persuade只表示努力劝说。"
+  },
+  {
+    "word": "physical",
+    "phonetic": "/ˈfɪzɪkl/",
+    "pos": "adj.",
+    "meaning": "身体的；物理的；客观存在的",
+    "forms": "physically adv. 身体上；physics n. 物理学；physicist n. 物理学家",
+    "family": [
+      "physically adv. 身体上",
+      "physics n. 物理学",
+      "physicist n. 物理学家"
+    ],
+    "collocations": [
+      "physical exercise",
+      "physical health",
+      "physical environment"
+    ],
+    "collocationTranslations": [
+      "体育锻炼",
+      "身体健康",
+      "物理环境"
+    ],
+    "example": "Regular physical exercise is important.",
+    "translation": "规律的体育锻炼很重要。",
+    "note": "physical可表示身体方面或物理方面；physics是学科“物理学”。"
+  },
+  {
+    "word": "physician",
+    "phonetic": "/fɪˈzɪʃn/",
+    "pos": "n.",
+    "meaning": "内科医生；医师",
+    "forms": "physician's adj. 医师的；physical adj. 身体的",
+    "family": [
+      "physician's adj. 医师的",
+      "physical adj. 身体的"
+    ],
+    "collocations": [
+      "consult a physician",
+      "family physician",
+      "qualified physician"
+    ],
+    "collocationTranslations": [
+      "咨询医生",
+      "家庭医生",
+      "合格的医师"
+    ],
+    "example": "You should consult a physician if the pain continues.",
+    "translation": "如果疼痛持续，你应该咨询医生。",
+    "note": "physician较正式，常指医生；doctor是更常用的泛称。"
+  },
+  {
+    "word": "plastic",
+    "phonetic": "/ˈplæstɪk/",
+    "pos": "n./adj.",
+    "meaning": "塑料；塑料制的；可塑的",
+    "forms": "plastics n. 塑料制品；plasticity n. 可塑性；plasticize v. 塑化",
+    "family": [
+      "plastics n. 塑料制品",
+      "plasticity n. 可塑性",
+      "plasticize v. 塑化"
+    ],
+    "collocations": [
+      "plastic bags",
+      "plastic pollution",
+      "plastic surgery"
+    ],
+    "collocationTranslations": [
+      "塑料袋",
+      "塑料污染",
+      "整形外科；整形手术"
+    ],
+    "example": "We should reduce the use of plastic bags.",
+    "translation": "我们应该减少塑料袋的使用。",
+    "note": "plastic作名词时常作不可数名词；plastics可指塑料材料或制品。"
+  },
+  {
+    "word": "policy",
+    "phonetic": "/ˈpɒləsi/",
+    "pos": "n.",
+    "meaning": "政策；方针；保险单",
+    "forms": "policies n. 政策（复数）；policy-maker n. 政策制定者",
+    "family": [
+      "policies n. 政策（复数）",
+      "policy-maker n. 政策制定者"
+    ],
+    "collocations": [
+      "government policy",
+      "education policy",
+      "company policy"
+    ],
+    "collocationTranslations": [
+      "政府政策",
+      "教育政策",
+      "公司规定"
+    ],
+    "example": "The new policy will take effect next month.",
+    "translation": "新政策将于下个月生效。",
+    "note": "policy强调原则或制度；politics表示政治，二者不要混淆。"
+  },
+  {
+    "word": "political",
+    "phonetic": "/pəˈlɪtɪkl/",
+    "pos": "adj.",
+    "meaning": "政治的；政党的",
+    "forms": "politics n. 政治；politician n. 政治家；politically adv. 政治上",
+    "family": [
+      "politics n. 政治",
+      "politician n. 政治家",
+      "politically adv. 政治上"
+    ],
+    "collocations": [
+      "political system",
+      "political party",
+      "political debate"
+    ],
+    "collocationTranslations": [
+      "政治制度",
+      "政党",
+      "政治辩论"
+    ],
+    "example": "The country has a different political system.",
+    "translation": "这个国家有不同的政治制度。",
+    "note": "political是形容词；politics通常作单数名词表示政治。"
+  },
+  {
+    "word": "popular",
+    "phonetic": "/ˈpɒpjələ(r)/",
+    "pos": "adj.",
+    "meaning": "受欢迎的；流行的；大众的",
+    "forms": "popularity n. 受欢迎；popularize v. 普及；popularly adv. 广泛地",
+    "family": [
+      "popularity n. 受欢迎",
+      "popularize v. 普及",
+      "popularly adv. 广泛地"
+    ],
+    "collocations": [
+      "be popular with",
+      "popular culture",
+      "gain popularity"
+    ],
+    "collocationTranslations": [
+      "受……欢迎",
+      "流行文化",
+      "获得人气"
+    ],
+    "example": "The song is popular with young people.",
+    "translation": "这首歌受到年轻人的欢迎。",
+    "note": "be popular with sb表示受某人欢迎；popular among也可表示在某群体中流行。"
+  },
+  {
+    "word": "population",
+    "phonetic": "/ˌpɒpjuˈleɪʃn/",
+    "pos": "n.",
+    "meaning": "人口；种群",
+    "forms": "populate v. 居住于；populous adj. 人口稠密的；overpopulation n. 人口过剩",
+    "family": [
+      "populate v. 居住于",
+      "populous adj. 人口稠密的",
+      "overpopulation n. 人口过剩"
+    ],
+    "collocations": [
+      "the population of",
+      "a growing population",
+      "population growth"
+    ],
+    "collocationTranslations": [
+      "……的人口",
+      "不断增长的人口",
+      "人口增长"
+    ],
+    "example": "The population of the city is increasing.",
+    "translation": "这座城市的人口正在增长。",
+    "note": "population作整体人口时通常视为单数；表示人口数量用large/small。"
+  },
+  {
+    "word": "positive",
+    "phonetic": "/ˈpɒzətɪv/",
+    "pos": "adj.",
+    "meaning": "积极的；肯定的；正面的；阳性的",
+    "forms": "positively adv. 积极地；positivity n. 积极性；positive-minded adj. 乐观的",
+    "family": [
+      "positively adv. 积极地",
+      "positivity n. 积极性",
+      "positive-minded adj. 乐观的"
+    ],
+    "collocations": [
+      "a positive attitude",
+      "positive effects",
+      "be positive about"
+    ],
+    "collocationTranslations": [
+      "积极的态度",
+      "积极影响",
+      "对……持乐观态度"
+    ],
+    "example": "Try to keep a positive attitude.",
+    "translation": "尽量保持积极的态度。",
+    "note": "positive与negative相对；positive result也可指检测呈阳性。"
+  },
+  {
+    "word": "possess",
+    "phonetic": "/pəˈzes/",
+    "pos": "v.",
+    "meaning": "拥有；具有；支配",
+    "forms": "possession n. 拥有；财产；possessive adj. 占有欲强的；possessor n. 所有人",
+    "family": [
+      "possession n. 拥有",
+      "财产",
+      "possessive adj. 占有欲强的"
+    ],
+    "collocations": [
+      "possess the ability",
+      "be in possession of",
+      "personal possessions"
+    ],
+    "collocationTranslations": [
+      "具有这种能力",
+      "拥有；持有",
+      "个人财物"
+    ],
+    "example": "She possesses excellent communication skills.",
+    "translation": "她具有出色的沟通能力。",
+    "note": "possess较正式，表示拥有特质或财物；possession可指所有物。"
+  },
+  {
+    "word": "potential",
+    "phonetic": "/pəˈtenʃl/",
+    "pos": "adj./n.",
+    "meaning": "潜在的；可能的；潜力",
+    "forms": "potentially adv. 潜在地；potentiality n. 潜能",
+    "family": [
+      "potentially adv. 潜在地",
+      "potentiality n. 潜能"
+    ],
+    "collocations": [
+      "potential danger",
+      "reach one's potential",
+      "potential customer"
+    ],
+    "collocationTranslations": [
+      "潜在危险",
+      "发挥某人的潜力",
+      "潜在客户"
+    ],
+    "example": "Every child has the potential to learn.",
+    "translation": "每个孩子都有学习的潜力。",
+    "note": "potential可作形容词或名词；reach one's potential表示发挥潜能。"
+  },
+  {
+    "word": "practical",
+    "phonetic": "/ˈpræktɪkl/",
+    "pos": "adj.",
+    "meaning": "实际的；实用的；切实可行的",
+    "forms": "practically adv. 实际上；practicality n. 实用性；practicable adj. 可行的",
+    "family": [
+      "practically adv. 实际上",
+      "practicality n. 实用性",
+      "practicable adj. 可行的"
+    ],
+    "collocations": [
+      "practical experience",
+      "practical advice",
+      "a practical solution"
+    ],
+    "collocationTranslations": [
+      "实践经验",
+      "实用建议",
+      "切实可行的解决办法"
+    ],
+    "example": "The course provides practical experience.",
+    "translation": "这门课程提供实践经验。",
+    "note": "practical强调实际应用；practice是名词“练习/实践”或动词“练习”。"
+  },
+  {
+    "word": "predict",
+    "phonetic": "/prɪˈdɪkt/",
+    "pos": "v.",
+    "meaning": "预测；预言",
+    "forms": "prediction n. 预测；predictable adj. 可预见的；predictor n. 预测因素",
+    "family": [
+      "prediction n. 预测",
+      "predictable adj. 可预见的",
+      "predictor n. 预测因素"
+    ],
+    "collocations": [
+      "predict the future",
+      "predict that",
+      "be difficult to predict"
+    ],
+    "collocationTranslations": [
+      "预测未来",
+      "预测……",
+      "难以预测"
+    ],
+    "example": "It is difficult to predict the result.",
+    "translation": "很难预测结果。",
+    "note": "predict后可接名词或that从句；prediction是名词。"
+  },
+  {
+    "word": "prefer",
+    "phonetic": "/prɪˈfɜː(r)/",
+    "pos": "v.",
+    "meaning": "更喜欢；宁愿",
+    "forms": "preference n. 偏爱；preferable adj. 更可取的；preferably adv. 最好",
+    "family": [
+      "preference n. 偏爱",
+      "preferable adj. 更可取的",
+      "preferably adv. 最好"
+    ],
+    "collocations": [
+      "prefer A to B",
+      "prefer to do",
+      "would prefer to do"
+    ],
+    "collocationTranslations": [
+      "比起B更喜欢A",
+      "更喜欢做某事",
+      "宁愿做某事"
+    ],
+    "example": "I prefer tea to coffee.",
+    "translation": "比起咖啡，我更喜欢茶。",
+    "note": "prefer A to B中的to是介词，后接名词或动名词；prefer to do rather than do。"
+  },
+  {
+    "word": "prepare",
+    "phonetic": "/prɪˈpeə(r)/",
+    "pos": "v.",
+    "meaning": "准备；预备；使有准备",
+    "forms": "preparation n. 准备；prepared adj. 有准备的；preparatory adj. 预备的",
+    "family": [
+      "preparation n. 准备",
+      "prepared adj. 有准备的",
+      "preparatory adj. 预备的"
+    ],
+    "collocations": [
+      "prepare for an exam",
+      "prepare a meal",
+      "be prepared to do"
+    ],
+    "collocationTranslations": [
+      "为考试做准备",
+      "准备一顿饭",
+      "准备好做某事"
+    ],
+    "example": "We are preparing for the final exam.",
+    "translation": "我们正在为期末考试做准备。",
+    "note": "prepare for sth表示为某事做准备；prepare sth表示准备某物。"
+  }
+]
 ];
 VOCAB.push(...VOCAB_EXTRA);
