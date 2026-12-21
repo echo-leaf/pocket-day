@@ -18620,6 +18620,350 @@ const VOCAB_EXTRA = [
     "是……的典型",
     "典型特征"
   ]
-}
+},
+
+  {
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "pos": "v.",
+    "meaning": "适应；改编；调整",
+    "forms": "adaptation n. 适应；adaptable adj. 适应性强的",
+    "family": [
+      "adaptation n. 适应；adaptable adj. 适应性强的"
+    ],
+    "collocations": [
+      "adapt to change"
+    ],
+    "example": "We must adapt to a changing environment.",
+    "translation": "我们必须适应不断变化的环境。",
+    "note": "adapt to后接名词或动名词。",
+    "collocationTranslations": [
+      "适应变化"
+    ]
+  },
+  {
+    "word": "adequate",
+    "phonetic": "/ˈædɪkwət/",
+    "pos": "adj.",
+    "meaning": "足够的；适当的",
+    "forms": "adequately adv. 充分地；inadequate adj. 不足的",
+    "family": [
+      "adequately adv. 充分地；inadequate adj. 不足的"
+    ],
+    "collocations": [
+      "adequate preparation"
+    ],
+    "example": "Adequate preparation can reduce stress.",
+    "translation": "充分的准备能够减轻压力。",
+    "note": "adequate表示数量或质量达到要求。",
+    "collocationTranslations": [
+      "充分的准备"
+    ]
+  },
+  {
+    "word": "allocate",
+    "phonetic": "/ˈæləkeɪt/",
+    "pos": "v.",
+    "meaning": "分配；拨给",
+    "forms": "allocation n. 分配；allocated adj. 已分配的",
+    "family": [
+      "allocation n. 分配；allocated adj. 已分配的"
+    ],
+    "collocations": [
+      "allocate resources"
+    ],
+    "example": "The school allocated more time to reading.",
+    "translation": "学校分配了更多时间用于阅读。",
+    "note": "allocate A to B表示把A分配给B。",
+    "collocationTranslations": [
+      "分配资源"
+    ]
+  },
+  {
+    "word": "alternative",
+    "phonetic": "/ɔːlˈtɜːnətɪv/",
+    "pos": "n./adj.",
+    "meaning": "可供选择的事物；替代的",
+    "forms": "alternatively adv. 或者；alternate v. 交替",
+    "family": [
+      "alternatively adv. 或者；alternate v. 交替"
+    ],
+    "collocations": [
+      "an alternative solution"
+    ],
+    "example": "We need an alternative solution to the problem.",
+    "translation": "我们需要一个替代方案来解决这个问题。",
+    "note": "alternative常与to搭配。",
+    "collocationTranslations": [
+      "替代方案"
+    ]
+  },
+  {
+    "word": "approach",
+    "phonetic": "/əˈprəʊtʃ/",
+    "pos": "n./v.",
+    "meaning": "方法；途径；接近；处理",
+    "forms": "approachable adj. 平易近人的",
+    "family": [
+      "approachable adj. 平易近人的"
+    ],
+    "collocations": [
+      "an approach to learning"
+    ],
+    "example": "This approach helps students solve complex problems.",
+    "translation": "这种方法有助于学生解决复杂问题。",
+    "note": "approach作名词常接to；作动词时不接to。",
+    "collocationTranslations": [
+      "学习方法"
+    ]
+  },
+  {
+    "word": "assess",
+    "phonetic": "/əˈses/",
+    "pos": "v.",
+    "meaning": "评估；评价；估算",
+    "forms": "assessment n. 评估；assessor n. 评估者",
+    "family": [
+      "assessment n. 评估；assessor n. 评估者"
+    ],
+    "collocations": [
+      "assess the risk"
+    ],
+    "example": "The test assesses students' understanding.",
+    "translation": "这项测试评估学生的理解程度。",
+    "note": "assess强调依据标准作出判断。",
+    "collocationTranslations": [
+      "评估风险"
+    ]
+  },
+  {
+    "word": "assume",
+    "phonetic": "/əˈsjuːm/",
+    "pos": "v.",
+    "meaning": "假定；认为；承担",
+    "forms": "assumption n. 假设；assumed adj. 假定的",
+    "family": [
+      "assumption n. 假设；assumed adj. 假定的"
+    ],
+    "collocations": [
+      "assume that"
+    ],
+    "example": "Do not assume that every result is reliable.",
+    "translation": "不要假定每个结果都可靠。",
+    "note": "assume常引出未经证实的判断。",
+    "collocationTranslations": [
+      "假定……"
+    ]
+  },
+  {
+    "word": "capacity",
+    "phonetic": "/kəˈpæsəti/",
+    "pos": "n.",
+    "meaning": "能力；容量；职位",
+    "forms": "capable adj. 有能力的；capability n. 能力",
+    "family": [
+      "capable adj. 有能力的；capability n. 能力"
+    ],
+    "collocations": [
+      "the capacity to learn"
+    ],
+    "example": "The brain has a remarkable capacity to learn.",
+    "translation": "大脑具有惊人的学习能力。",
+    "note": "capacity既可表示抽象能力，也可表示容纳量。",
+    "collocationTranslations": [
+      "学习能力"
+    ]
+  },
+  {
+    "word": "clarify",
+    "phonetic": "/ˈklærɪfaɪ/",
+    "pos": "v.",
+    "meaning": "澄清；阐明；使清楚",
+    "forms": "clarification n. 澄清；clear adj. 清楚的",
+    "family": [
+      "clarification n. 澄清；clear adj. 清楚的"
+    ],
+    "collocations": [
+      "clarify a point"
+    ],
+    "example": "Could you clarify what you mean?",
+    "translation": "你能解释一下你的意思吗？",
+    "note": "clarify强调消除误解或使信息更明确。",
+    "collocationTranslations": [
+      "阐明一个要点"
+    ]
+  },
+  {
+    "word": "combine",
+    "phonetic": "/kəmˈbaɪn/",
+    "pos": "v.",
+    "meaning": "结合；联合；混合",
+    "forms": "combination n. 结合；combined adj. 联合的",
+    "family": [
+      "combination n. 结合；combined adj. 联合的"
+    ],
+    "collocations": [
+      "combine A with B"
+    ],
+    "example": "The course combines theory with practice.",
+    "translation": "这门课程把理论与实践结合起来。",
+    "note": "combine A with B表示将两者结合。",
+    "collocationTranslations": [
+      "把A与B结合"
+    ]
+  },
+  {
+    "word": "communicate",
+    "phonetic": "/kəˈmjuːnɪkeɪt/",
+    "pos": "v.",
+    "meaning": "交流；传达；沟通",
+    "forms": "communication n. 交流；communicative adj. 善于交流的",
+    "family": [
+      "communication n. 交流；communicative adj. 善于交流的"
+    ],
+    "collocations": [
+      "communicate with others"
+    ],
+    "example": "Clear writing helps us communicate ideas.",
+    "translation": "清晰的写作有助于我们传达想法。",
+    "note": "communicate with表示与……交流。",
+    "collocationTranslations": [
+      "与他人交流"
+    ]
+  },
+  {
+    "word": "concentrate",
+    "phonetic": "/ˈkɒnsəntreɪt/",
+    "pos": "v.",
+    "meaning": "集中；专心；浓缩",
+    "forms": "concentration n. 专注；concentrated adj. 浓缩的",
+    "family": [
+      "concentration n. 专注；concentrated adj. 浓缩的"
+    ],
+    "collocations": [
+      "concentrate on"
+    ],
+    "example": "It is difficult to concentrate in a noisy room.",
+    "translation": "在嘈杂的房间里很难集中注意力。",
+    "note": "concentrate on后接名词或动名词。",
+    "collocationTranslations": [
+      "专注于"
+    ]
+  },
+  {
+    "word": "consequence",
+    "phonetic": "/ˈkɒnsɪkwəns/",
+    "pos": "n.",
+    "meaning": "结果；后果；重要性",
+    "forms": "consequent adj. 随之发生的；consequently adv. 因此",
+    "family": [
+      "consequent adj. 随之发生的；consequently adv. 因此"
+    ],
+    "collocations": [
+      "as a consequence"
+    ],
+    "example": "Every decision has a consequence.",
+    "translation": "每个决定都会产生后果。",
+    "note": "consequence常与of搭配。",
+    "collocationTranslations": [
+      "因此；结果"
+    ]
+  },
+  {
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "pos": "v.",
+    "meaning": "贡献；捐献；促成",
+    "forms": "contribution n. 贡献；contributor n. 投稿者",
+    "family": [
+      "contribution n. 贡献；contributor n. 投稿者"
+    ],
+    "collocations": [
+      "contribute to"
+    ],
+    "example": "Regular practice contributes to better performance.",
+    "translation": "定期练习有助于提高表现。",
+    "note": "contribute to中的to是介词。",
+    "collocationTranslations": [
+      "有助于；导致；向……捐赠"
+    ]
+  },
+  {
+    "word": "convince",
+    "phonetic": "/kənˈvɪns/",
+    "pos": "v.",
+    "meaning": "使信服；说服",
+    "forms": "convincing adj. 令人信服的；convinced adj. 确信的",
+    "family": [
+      "convincing adj. 令人信服的；convinced adj. 确信的"
+    ],
+    "collocations": [
+      "convince sb of sth"
+    ],
+    "example": "The evidence convinced us of his honesty.",
+    "translation": "证据使我们相信他是诚实的。",
+    "note": "convince sb to do表示说服某人做某事。",
+    "collocationTranslations": [
+      "使某人相信某事"
+    ]
+  },
+  {
+    "word": "decline",
+    "phonetic": "/dɪˈklaɪn/",
+    "pos": "v./n.",
+    "meaning": "下降；衰退；婉拒",
+    "forms": "declining adj. 下降中的",
+    "family": [
+      "declining adj. 下降中的"
+    ],
+    "collocations": [
+      "a decline in"
+    ],
+    "example": "The number of errors began to decline.",
+    "translation": "错误数量开始下降。",
+    "note": "decline也可表示礼貌拒绝邀请。",
+    "collocationTranslations": [
+      "……方面的下降"
+    ]
+  },
+  {
+    "word": "demonstrate",
+    "phonetic": "/ˈdemənstreɪt/",
+    "pos": "v.",
+    "meaning": "证明；展示；示范",
+    "forms": "demonstration n. 演示；demonstrative adj. 指示的",
+    "family": [
+      "demonstration n. 演示；demonstrative adj. 指示的"
+    ],
+    "collocations": [
+      "demonstrate how"
+    ],
+    "example": "The experiment demonstrates how heat affects the reaction.",
+    "translation": "实验展示了热量如何影响反应。",
+    "note": "demonstrate可表示证明，也可表示演示。",
+    "collocationTranslations": [
+      "演示如何……"
+    ]
+  },
+  {
+    "word": "determine",
+    "phonetic": "/dɪˈtɜːmɪn/",
+    "pos": "v.",
+    "meaning": "决定；确定；测定",
+    "forms": "determination n. 决心；determined adj. 坚定的",
+    "family": [
+      "determination n. 决心；determined adj. 坚定的"
+    ],
+    "collocations": [
+      "determine the cause"
+    ],
+    "example": "The study aims to determine the cause of the change.",
+    "translation": "这项研究旨在确定变化的原因。",
+    "note": "determine既可表示查明事实，也可表示决定结果。",
+    "collocationTranslations": [
+      "确定原因"
+    ]
+  }
+
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
