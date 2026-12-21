@@ -12694,6 +12694,631 @@ const VOCAB_EXTRA = [
     "example": "We need to find a solution to this problem.",
     "translation": "我们需要找到这个问题的解决办法。",
     "note": "solution to表示……的解决办法；solve是动词。"
+  },
+  {
+    "word": "typically",
+    "phonetic": "/ˈtɪpɪkli/",
+    "pos": "adv.",
+    "meaning": "通常；典型地；一般地",
+    "forms": "typical adj. 典型的；type n. 类型；typicality n. 典型性",
+    "family": [
+      "typical adj. 典型的",
+      "type n. 类型",
+      "typicality n. 典型性"
+    ],
+    "collocations": [
+      "typically found",
+      "typically used",
+      "as is typically the case"
+    ],
+    "collocationTranslations": [
+      "通常可以发现",
+      "通常使用",
+      "正如通常的情况"
+    ],
+    "example": "This bird is typically found in wetlands.",
+    "translation": "这种鸟通常生活在湿地。",
+    "note": "typically是副词，表示通常或具有典型特征地。"
+  },
+  {
+    "word": "ultimately",
+    "phonetic": "/ˈʌltɪmətli/",
+    "pos": "adv.",
+    "meaning": "最终；根本上；归根结底",
+    "forms": "ultimate adj. 最终的；ultimatum n. 最后通牒；ultimately adv. 最终",
+    "family": [
+      "ultimate adj. 最终的",
+      "ultimatum n. 最后通牒",
+      "ultimately adv. 最终"
+    ],
+    "collocations": [
+      "ultimately lead to",
+      "ultimately responsible",
+      "ultimately successful"
+    ],
+    "collocationTranslations": [
+      "最终导致",
+      "负有最终责任",
+      "最终成功"
+    ],
+    "example": "Hard work will ultimately bring results.",
+    "translation": "努力最终会带来成果。",
+    "note": "ultimately常用于总结最终结果或根本原因。"
+  },
+  {
+    "word": "unable",
+    "phonetic": "/ʌnˈeɪbl/",
+    "pos": "adj.",
+    "meaning": "不能的；不会的；无法做到的",
+    "forms": "able adj. 能够的；ability n. 能力；inability n. 无能力",
+    "family": [
+      "able adj. 能够的",
+      "ability n. 能力",
+      "inability n. 无能力"
+    ],
+    "collocations": [
+      "be unable to do",
+      "unable to attend",
+      "remain unable"
+    ],
+    "collocationTranslations": [
+      "无法做某事",
+      "无法出席",
+      "仍然不能"
+    ],
+    "example": "I was unable to attend the meeting.",
+    "translation": "我无法参加这次会议。",
+    "note": "be unable to do表示不能做某事；unable是able的反义词。"
+  },
+  {
+    "word": "unaware",
+    "phonetic": "/ˌʌnəˈweə(r)/",
+    "pos": "adj.",
+    "meaning": "不知道的；未察觉的",
+    "forms": "aware adj. 意识到的；awareness n. 意识；unawareness n. 未察觉",
+    "family": [
+      "aware adj. 意识到的",
+      "awareness n. 意识",
+      "unawareness n. 未察觉"
+    ],
+    "collocations": [
+      "be unaware of",
+      "remain unaware",
+      "unaware that"
+    ],
+    "collocationTranslations": [
+      "没有意识到……",
+      "仍未察觉",
+      "不知道……"
+    ],
+    "example": "He was unaware of the danger.",
+    "translation": "他没有意识到危险。",
+    "note": "be unaware of表示没有意识到某事；aware的反义词是unaware。"
+  },
+  {
+    "word": "uncertain",
+    "phonetic": "/ʌnˈsɜːtn/",
+    "pos": "adj.",
+    "meaning": "不确定的；没有把握的；易变的",
+    "forms": "uncertainty n. 不确定性；certain adj. 确定的；certainly adv. 当然",
+    "family": [
+      "uncertainty n. 不确定性",
+      "certain adj. 确定的",
+      "certainly adv. 当然"
+    ],
+    "collocations": [
+      "be uncertain about",
+      "uncertain future",
+      "remain uncertain"
+    ],
+    "collocationTranslations": [
+      "对……不确定",
+      "不确定的未来",
+      "仍不确定"
+    ],
+    "example": "The result is still uncertain.",
+    "translation": "结果仍不确定。",
+    "note": "be uncertain about表示对某事没有把握；certain的反义词是uncertain。"
+  },
+  {
+    "word": "uncertainty",
+    "phonetic": "/ʌnˈsɜːtnti/",
+    "pos": "n.",
+    "meaning": "不确定；疑惑；不确定因素",
+    "forms": "uncertain adj. 不确定的；certain adj. 确定的；certainty n. 确定性",
+    "family": [
+      "uncertain adj. 不确定的",
+      "certain adj. 确定的",
+      "certainty n. 确定性"
+    ],
+    "collocations": [
+      "face uncertainty",
+      "a sense of uncertainty",
+      "reduce uncertainty"
+    ],
+    "collocationTranslations": [
+      "面对不确定性",
+      "不确定感",
+      "减少不确定性"
+    ],
+    "example": "People often feel stress in times of uncertainty.",
+    "translation": "在不确定时期，人们常常会感到压力。",
+    "note": "uncertainty是名词，可指状态或具体的不确定因素。"
+  },
+  {
+    "word": "uncover",
+    "phonetic": "/ʌnˈkʌvə(r)/",
+    "pos": "v.",
+    "meaning": "揭露；发现；揭开",
+    "forms": "uncovered adj. 被揭开的；uncovering n. 揭露；cover v./n. 覆盖",
+    "family": [
+      "uncovered adj. 被揭开的",
+      "uncovering n. 揭露",
+      "cover v./n. 覆盖"
+    ],
+    "collocations": [
+      "uncover the truth",
+      "uncover a problem",
+      "uncover evidence"
+    ],
+    "collocationTranslations": [
+      "揭露真相",
+      "发现问题",
+      "发现证据"
+    ],
+    "example": "The investigation uncovered new evidence.",
+    "translation": "调查发现了新的证据。",
+    "note": "uncover强调揭开原本隐藏的事物或事实。"
+  },
+  {
+    "word": "undergo",
+    "phonetic": "/ˌʌndəˈɡəʊ/",
+    "pos": "v.",
+    "meaning": "经历；经受；接受（变化或治疗）",
+    "forms": "underwent 过去式；undergone 过去分词；undergoing 现在分词",
+    "family": [
+      "underwent 过去式",
+      "undergone 过去分词",
+      "undergoing 现在分词"
+    ],
+    "collocations": [
+      "undergo treatment",
+      "undergo changes",
+      "undergo training"
+    ],
+    "collocationTranslations": [
+      "接受治疗",
+      "经历变化",
+      "接受培训"
+    ],
+    "example": "The building will undergo major repairs.",
+    "translation": "这栋建筑将进行大规模维修。",
+    "note": "undergo是不规则动词：undergo—underwent—undergone。"
+  },
+  {
+    "word": "underline",
+    "phonetic": "/ˌʌndəˈlaɪn/",
+    "pos": "v./n.",
+    "meaning": "在……下画线；强调；下划线",
+    "forms": "underlined adj. 加下划线的；underlining n. 下划线；underline v. 强调",
+    "family": [
+      "underlined adj. 加下划线的",
+      "underlining n. 下划线",
+      "underline v. 强调"
+    ],
+    "collocations": [
+      "underline a word",
+      "underline the importance of",
+      "double underline"
+    ],
+    "collocationTranslations": [
+      "给一个单词画下划线",
+      "强调……的重要性",
+      "双下划线"
+    ],
+    "example": "The report underlines the need for action.",
+    "translation": "这份报告强调了采取行动的必要性。",
+    "note": "underline既可指画线，也可比喻强调某事的重要性。"
+  },
+  {
+    "word": "uniform",
+    "phonetic": "/ˈjuːnɪfɔːm/",
+    "pos": "n./adj.",
+    "meaning": "制服；统一的；一致的",
+    "forms": "uniformity n. 一致性；uniformly adv. 一致地；uniformed adj. 穿制服的",
+    "family": [
+      "uniformity n. 一致性",
+      "uniformly adv. 一致地",
+      "uniformed adj. 穿制服的"
+    ],
+    "collocations": [
+      "school uniform",
+      "uniform standards",
+      "wear a uniform"
+    ],
+    "collocationTranslations": [
+      "校服",
+      "统一标准",
+      "穿制服"
+    ],
+    "example": "Students must wear a school uniform.",
+    "translation": "学生必须穿校服。",
+    "note": "uniform作名词表示制服，作形容词表示一致的或统一的。"
+  },
+  {
+    "word": "union",
+    "phonetic": "/ˈjuːniən/",
+    "pos": "n.",
+    "meaning": "联盟；联合；工会；协会",
+    "forms": "unite v. 联合；unity n. 团结；unionist n. 工会会员",
+    "family": [
+      "unite v. 联合",
+      "unity n. 团结",
+      "unionist n. 工会会员"
+    ],
+    "collocations": [
+      "trade union",
+      "European Union",
+      "form a union"
+    ],
+    "collocationTranslations": [
+      "工会",
+      "欧盟",
+      "组成联盟"
+    ],
+    "example": "The workers joined a trade union.",
+    "translation": "工人们加入了工会。",
+    "note": "union可指工会、联盟或联合体；trade union表示工会。"
+  },
+  {
+    "word": "university",
+    "phonetic": "/ˌjuːnɪˈvɜːsəti/",
+    "pos": "n.",
+    "meaning": "大学；综合性大学",
+    "forms": "university-level adj. 大学水平的；university student 大学生；university education 大学教育",
+    "family": [
+      "university-level adj. 大学水平的",
+      "university student 大学生",
+      "university education 大学教育"
+    ],
+    "collocations": [
+      "go to university",
+      "university degree",
+      "university campus"
+    ],
+    "collocationTranslations": [
+      "上大学",
+      "大学学位",
+      "大学校园"
+    ],
+    "example": "She hopes to go to university next year.",
+    "translation": "她希望明年上大学。",
+    "note": "go to university表示上大学；英式英语通常不加冠词。"
+  },
+  {
+    "word": "unknown",
+    "phonetic": "/ˌʌnˈnəʊn/",
+    "pos": "adj./n.",
+    "meaning": "未知的；不知名的；未知事物",
+    "forms": "unknown adj. 未知的；known adj. 已知的；unknown quantity 未知数",
+    "family": [
+      "unknown adj. 未知的",
+      "known adj. 已知的",
+      "unknown quantity 未知数"
+    ],
+    "collocations": [
+      "remain unknown",
+      "for unknown reasons",
+      "an unknown person"
+    ],
+    "collocationTranslations": [
+      "仍然未知",
+      "由于未知原因",
+      "不知名的人"
+    ],
+    "example": "The cause of the fire remains unknown.",
+    "translation": "火灾原因仍然未知。",
+    "note": "unknown可作形容词或名词；for unknown reasons表示由于未知原因。"
+  },
+  {
+    "word": "unlimited",
+    "phonetic": "/ʌnˈlɪmɪtɪd/",
+    "pos": "adj.",
+    "meaning": "无限的；不受限制的",
+    "forms": "limit n./v. 限制；limitation n. 限制；limitless adj. 无限的",
+    "family": [
+      "limit n./v. 限制",
+      "limitation n. 限制",
+      "limitless adj. 无限的"
+    ],
+    "collocations": [
+      "unlimited access",
+      "unlimited opportunities",
+      "unlimited data"
+    ],
+    "collocationTranslations": [
+      "无限制访问",
+      "无限的机会",
+      "不限量流量"
+    ],
+    "example": "The plan offers unlimited data.",
+    "translation": "这个套餐提供不限量流量。",
+    "note": "unlimited表示不受限制；limit是名词或动词“限制”。"
+  },
+  {
+    "word": "unlock",
+    "phonetic": "/ʌnˈlɒk/",
+    "pos": "v.",
+    "meaning": "开锁；解锁；释放潜力",
+    "forms": "locked adj. 上锁的；unlocking n. 解锁；lock v./n. 锁",
+    "family": [
+      "locked adj. 上锁的",
+      "unlocking n. 解锁",
+      "lock v./n. 锁"
+    ],
+    "collocations": [
+      "unlock a door",
+      "unlock a phone",
+      "unlock one's potential"
+    ],
+    "collocationTranslations": [
+      "打开门锁",
+      "解锁手机",
+      "释放某人的潜力"
+    ],
+    "example": "This course can help unlock your potential.",
+    "translation": "这门课程可以帮助你释放潜力。",
+    "note": "unlock既可指打开锁，也可比喻释放潜能或机会。"
+  },
+  {
+    "word": "unnecessary",
+    "phonetic": "/ʌnˈnesəsəri/",
+    "pos": "adj.",
+    "meaning": "不必要的；多余的",
+    "forms": "necessary adj. 必要的；necessity n. 必要性；unnecessarily adv. 不必要地",
+    "family": [
+      "necessary adj. 必要的",
+      "necessity n. 必要性",
+      "unnecessarily adv. 不必要地"
+    ],
+    "collocations": [
+      "unnecessary risk",
+      "avoid unnecessary costs",
+      "unnecessary details"
+    ],
+    "collocationTranslations": [
+      "不必要的风险",
+      "避免不必要的成本",
+      "多余的细节"
+    ],
+    "example": "We should avoid unnecessary waste.",
+    "translation": "我们应该避免不必要的浪费。",
+    "note": "unnecessary是necessary的反义词；unnecessarily是副词。"
+  },
+  {
+    "word": "unpleasant",
+    "phonetic": "/ʌnˈpleznt/",
+    "pos": "adj.",
+    "meaning": "令人不快的；讨厌的；不舒服的",
+    "forms": "pleasant adj. 令人愉快的；unpleasantly adv. 令人不快地；unpleasantness n. 不愉快",
+    "family": [
+      "pleasant adj. 令人愉快的",
+      "unpleasantly adv. 令人不快地",
+      "unpleasantness n. 不愉快"
+    ],
+    "collocations": [
+      "an unpleasant experience",
+      "unpleasant weather",
+      "unpleasant smell"
+    ],
+    "collocationTranslations": [
+      "不愉快的经历",
+      "恶劣天气",
+      "难闻的气味"
+    ],
+    "example": "It was an unpleasant experience.",
+    "translation": "那是一次不愉快的经历。",
+    "note": "unpleasant是pleasant的反义词，可描述经历、天气或气味。"
+  },
+  {
+    "word": "unusual",
+    "phonetic": "/ʌnˈjuːʒuəl/",
+    "pos": "adj.",
+    "meaning": "不寻常的；罕见的；特别的",
+    "forms": "usually adv. 通常；unusually adv. 异常地；unusualness n. 不寻常",
+    "family": [
+      "usually adv. 通常",
+      "unusually adv. 异常地",
+      "unusualness n. 不寻常"
+    ],
+    "collocations": [
+      "unusual behaviour",
+      "unusual situation",
+      "it is unusual for sb. to do"
+    ],
+    "collocationTranslations": [
+      "异常行为",
+      "不寻常的情况",
+      "某人做某事很不寻常"
+    ],
+    "example": "It is unusual for him to be late.",
+    "translation": "他迟到是很不寻常的。",
+    "note": "unusual与usual相反；it is unusual for sb. to do表示某人做某事很不寻常。"
+  },
+  {
+    "word": "utility",
+    "phonetic": "/juːˈtɪləti/",
+    "pos": "n.",
+    "meaning": "效用；实用性；公用事业",
+    "forms": "utilize v. 利用；useful adj. 有用的；utility-based adj. 基于效用的",
+    "family": [
+      "utilize v. 利用",
+      "useful adj. 有用的",
+      "utility-based adj. 基于效用的"
+    ],
+    "collocations": [
+      "public utilities",
+      "utility bill",
+      "utility of a method"
+    ],
+    "collocationTranslations": [
+      "公共事业设施",
+      "水电燃气账单",
+      "一种方法的效用"
+    ],
+    "example": "The utility of the tool is easy to see.",
+    "translation": "这个工具的实用价值显而易见。",
+    "note": "utility可指实用价值，也可指水电等公共事业服务。"
+  },
+  {
+    "word": "utilize",
+    "phonetic": "/ˈjuːtəlaɪz/",
+    "pos": "v.",
+    "meaning": "利用；使用；运用",
+    "forms": "utilization n. 利用；utilizable adj. 可利用的；utility n. 效用",
+    "family": [
+      "utilization n. 利用",
+      "utilizable adj. 可利用的",
+      "utility n. 效用"
+    ],
+    "collocations": [
+      "utilize resources",
+      "utilize technology",
+      "fully utilize"
+    ],
+    "collocationTranslations": [
+      "利用资源",
+      "运用技术",
+      "充分利用"
+    ],
+    "example": "We should utilize our time wisely.",
+    "translation": "我们应该明智地利用时间。",
+    "note": "utilize较正式，常与resources、technology等搭配。"
+  },
+  {
+    "word": "valid",
+    "phonetic": "/ˈvælɪd/",
+    "pos": "adj.",
+    "meaning": "有效的；合理的；有根据的",
+    "forms": "validity n. 有效性；validate v. 证实；invalid adj. 无效的",
+    "family": [
+      "validity n. 有效性",
+      "validate v. 证实",
+      "invalid adj. 无效的"
+    ],
+    "collocations": [
+      "a valid reason",
+      "valid until",
+      "legally valid"
+    ],
+    "collocationTranslations": [
+      "合理的理由",
+      "有效期至",
+      "具有法律效力"
+    ],
+    "example": "You need a valid ticket to enter.",
+    "translation": "你需要有效门票才能进入。",
+    "note": "valid可表示证件有效或观点合理；invalid表示无效的。"
+  },
+  {
+    "word": "validity",
+    "phonetic": "/vəˈlɪdəti/",
+    "pos": "n.",
+    "meaning": "有效性；合理性；合法性",
+    "forms": "valid adj. 有效的；validate v. 验证；invalid adj. 无效的",
+    "family": [
+      "valid adj. 有效的",
+      "validate v. 验证",
+      "invalid adj. 无效的"
+    ],
+    "collocations": [
+      "the validity of",
+      "check the validity",
+      "legal validity"
+    ],
+    "collocationTranslations": [
+      "……的有效性",
+      "检查有效性",
+      "法律效力"
+    ],
+    "example": "The study questioned the validity of the results.",
+    "translation": "这项研究质疑了结果的有效性。",
+    "note": "validity是名词，常与of连用；valid是形容词。"
+  },
+  {
+    "word": "vary",
+    "phonetic": "/ˈveəri/",
+    "pos": "v.",
+    "meaning": "变化；不同；使多样化",
+    "forms": "various adj. 各种各样的；variety n. 多样性；variation n. 变化",
+    "family": [
+      "various adj. 各种各样的",
+      "variety n. 多样性",
+      "variation n. 变化"
+    ],
+    "collocations": [
+      "vary from...to...",
+      "vary greatly",
+      "vary according to"
+    ],
+    "collocationTranslations": [
+      "从……到……不等",
+      "差异很大",
+      "根据……而变化"
+    ],
+    "example": "Prices vary from shop to shop.",
+    "translation": "不同商店的价格各不相同。",
+    "note": "vary from A to B表示从A到B不等；vary according to表示随……而变化。"
+  },
+  {
+    "word": "variation",
+    "phonetic": "/ˌveəriˈeɪʃn/",
+    "pos": "n.",
+    "meaning": "变化；变体；变奏；差异",
+    "forms": "vary v. 变化；various adj. 各种各样的；variable n./adj. 变量的/可变的",
+    "family": [
+      "vary v. 变化",
+      "various adj. 各种各样的",
+      "variable n./adj. 变量的/可变的"
+    ],
+    "collocations": [
+      "a variation of",
+      "seasonal variation",
+      "slight variation"
+    ],
+    "collocationTranslations": [
+      "……的变体",
+      "季节性变化",
+      "细微差异"
+    ],
+    "example": "There is a slight variation in temperature.",
+    "translation": "温度有轻微变化。",
+    "note": "variation可指数量变化、形式变体或差异。"
+  },
+  {
+    "word": "variable",
+    "phonetic": "/ˈveəriəbl/",
+    "pos": "n./adj.",
+    "meaning": "变量；可变的；易变的",
+    "forms": "vary v. 变化；variation n. 变化；variability n. 可变性",
+    "family": [
+      "vary v. 变化",
+      "variation n. 变化",
+      "variability n. 可变性"
+    ],
+    "collocations": [
+      "independent variable",
+      "dependent variable",
+      "variable costs"
+    ],
+    "collocationTranslations": [
+      "自变量",
+      "因变量",
+      "可变成本"
+    ],
+    "example": "Time is the independent variable in this experiment.",
+    "translation": "在这个实验中，时间是自变量。",
+    "note": "variable在数学和科学中常表示变量；independent variable是自变量。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
