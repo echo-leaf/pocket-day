@@ -8223,6 +8223,630 @@ const VOCAB_EXTRA = [
     "example": "We should reduce the use of plastic bags.",
     "translation": "我们应该减少塑料袋的使用。",
     "note": "plastic作名词时常作不可数名词；plastics可指塑料材料或制品。"
+  },
+  {
+    "word": "quality",
+    "phonetic": "/ˈkwɒləti/",
+    "pos": "n.",
+    "meaning": "质量；品质；特征",
+    "forms": "qualitative adj. 定性的；qualify v. 使合格；qualified adj. 合格的",
+    "family": [
+      "qualitative adj. 定性的",
+      "qualify v. 使合格",
+      "qualified adj. 合格的"
+    ],
+    "collocations": [
+      "high quality",
+      "quality of life",
+      "quality control"
+    ],
+    "collocationTranslations": [
+      "高质量",
+      "生活质量",
+      "质量控制"
+    ],
+    "example": "The product is of high quality.",
+    "translation": "这件产品质量很高。",
+    "note": "quality可指产品品质，也可指人的特质；of high quality表示高质量的。"
+  },
+  {
+    "word": "quantity",
+    "phonetic": "/ˈkwɒntəti/",
+    "pos": "n.",
+    "meaning": "数量；大量",
+    "forms": "quantitative adj. 定量的；quantify v. 量化；quantification n. 量化",
+    "family": [
+      "quantitative adj. 定量的",
+      "quantify v. 量化",
+      "quantification n. 量化"
+    ],
+    "collocations": [
+      "a large quantity of",
+      "quantity and quality",
+      "in large quantities"
+    ],
+    "collocationTranslations": [
+      "大量的",
+      "数量与质量",
+      "大量地"
+    ],
+    "example": "A large quantity of water is needed.",
+    "translation": "需要大量的水。",
+    "note": "quantity强调数量；a quantity of后可接可数或不可数名词。"
+  },
+  {
+    "word": "quarter",
+    "phonetic": "/ˈkwɔːtə(r)/",
+    "pos": "n./v.",
+    "meaning": "四分之一；季度；一刻钟；四分之一的部分",
+    "forms": "quarterly adj./adv. 每季度的；quarterback n. 四分卫",
+    "family": [
+      "quarterly adj./adv. 每季度的",
+      "quarterback n. 四分卫"
+    ],
+    "collocations": [
+      "a quarter of",
+      "the first quarter",
+      "quarter past five"
+    ],
+    "collocationTranslations": [
+      "四分之一",
+      "第一季度",
+      "五点一刻"
+    ],
+    "example": "A quarter of the students walk to school.",
+    "translation": "四分之一的学生步行上学。",
+    "note": "a quarter of表示四分之一；quarter past five表示五点十五分。"
+  },
+  {
+    "word": "question",
+    "phonetic": "/ˈkwestʃən/",
+    "pos": "n./v.",
+    "meaning": "问题；疑问；提问；质疑",
+    "forms": "questioning n. 询问；questionnaire n. 问卷；questionable adj. 可疑的",
+    "family": [
+      "questioning n. 询问",
+      "questionnaire n. 问卷",
+      "questionable adj. 可疑的"
+    ],
+    "collocations": [
+      "ask a question",
+      "question whether",
+      "out of the question"
+    ],
+    "collocationTranslations": [
+      "提问",
+      "怀疑是否……",
+      "不可能；不予考虑"
+    ],
+    "example": "May I ask you a question?",
+    "translation": "我可以问你一个问题吗？",
+    "note": "question既可作名词也可作动词；out of the question表示不可能。"
+  },
+  {
+    "word": "quick",
+    "phonetic": "/kwɪk/",
+    "pos": "adj./adv.",
+    "meaning": "快的；迅速的；敏捷的",
+    "forms": "quickly adv. 迅速地；quickness n. 迅速；quicken v. 加快",
+    "family": [
+      "quickly adv. 迅速地",
+      "quickness n. 迅速",
+      "quicken v. 加快"
+    ],
+    "collocations": [
+      "a quick look",
+      "quick response",
+      "as quick as possible"
+    ],
+    "collocationTranslations": [
+      "快速看一眼",
+      "迅速回应",
+      "尽可能快"
+    ],
+    "example": "Thank you for your quick response.",
+    "translation": "感谢你迅速回复。",
+    "note": "quick强调速度快；quickly是副词，修饰动词。"
+  },
+  {
+    "word": "quiet",
+    "phonetic": "/ˈkwaɪət/",
+    "pos": "adj./n./v.",
+    "meaning": "安静的；平静的；安静；使安静",
+    "forms": "quietly adv. 安静地；quietness n. 安静；quieten v. 使安静",
+    "family": [
+      "quietly adv. 安静地",
+      "quietness n. 安静",
+      "quieten v. 使安静"
+    ],
+    "collocations": [
+      "keep quiet",
+      "a quiet place",
+      "quiet down"
+    ],
+    "collocationTranslations": [
+      "保持安静",
+      "安静的地方",
+      "安静下来"
+    ],
+    "example": "Please keep quiet in the library.",
+    "translation": "请在图书馆保持安静。",
+    "note": "quiet是形容词，quite是副词“相当”，注意拼写和发音区别。"
+  },
+  {
+    "word": "quit",
+    "phonetic": "/kwɪt/",
+    "pos": "v.",
+    "meaning": "停止；离开；辞职",
+    "forms": "quits 现在时第三人称；quitting 现在分词；quit过去式/过去分词",
+    "family": [
+      "quits 现在时第三人称",
+      "quitting 现在分词",
+      "quit过去式/过去分词"
+    ],
+    "collocations": [
+      "quit doing sth.",
+      "quit a job",
+      "quit smoking"
+    ],
+    "collocationTranslations": [
+      "停止做某事",
+      "辞去工作",
+      "戒烟"
+    ],
+    "example": "He decided to quit smoking.",
+    "translation": "他决定戒烟。",
+    "note": "quit后接动名词；过去式和过去分词通常仍写quit。"
+  },
+  {
+    "word": "quite",
+    "phonetic": "/kwaɪt/",
+    "pos": "adv.",
+    "meaning": "相当；很；完全",
+    "forms": "quite a few 相当多；quite a lot 相当多；quite right 完全正确",
+    "family": [
+      "quite a few 相当多",
+      "quite a lot 相当多",
+      "quite right 完全正确"
+    ],
+    "collocations": [
+      "quite different",
+      "quite a few",
+      "not quite"
+    ],
+    "collocationTranslations": [
+      "相当不同",
+      "相当多",
+      "不完全；还不够"
+    ],
+    "example": "The two answers are quite different.",
+    "translation": "这两个答案相当不同。",
+    "note": "quite可修饰形容词或副词；not quite表示不完全。"
+  },
+  {
+    "word": "quote",
+    "phonetic": "/kwəʊt/",
+    "pos": "v./n.",
+    "meaning": "引用；报价；引文；报价单",
+    "forms": "quotation n. 引文；quoted adj. 引用的；quotable adj. 值得引用的",
+    "family": [
+      "quotation n. 引文",
+      "quoted adj. 引用的",
+      "quotable adj. 值得引用的"
+    ],
+    "collocations": [
+      "quote a source",
+      "quote a price",
+      "a direct quote"
+    ],
+    "collocationTranslations": [
+      "引用来源",
+      "报出价格",
+      "直接引语"
+    ],
+    "example": "Always quote your sources in an essay.",
+    "translation": "写论文时一定要注明引用来源。",
+    "note": "quote作动词表示引用或报价；quotation是名词“引文”。"
+  },
+  {
+    "word": "race",
+    "phonetic": "/reɪs/",
+    "pos": "n./v.",
+    "meaning": "比赛；种族；赛跑；疾驰",
+    "forms": "racer n. 赛车手；racing n. 赛跑；racial adj. 种族的",
+    "family": [
+      "racer n. 赛车手",
+      "racing n. 赛跑",
+      "racial adj. 种族的"
+    ],
+    "collocations": [
+      "a running race",
+      "race against time",
+      "win a race"
+    ],
+    "collocationTranslations": [
+      "赛跑",
+      "争分夺秒",
+      "赢得比赛"
+    ],
+    "example": "We are racing against time to finish the work.",
+    "translation": "我们正在争分夺秒地完成工作。",
+    "note": "race against time表示争分夺秒；race也可指种族。"
+  },
+  {
+    "word": "raise",
+    "phonetic": "/reɪz/",
+    "pos": "v./n.",
+    "meaning": "举起；提高；筹集；养育；加薪",
+    "forms": "raised adj. 提高的；raising n. 提高；raiseable adj. 可举起的",
+    "family": [
+      "raised adj. 提高的",
+      "raising n. 提高",
+      "raiseable adj. 可举起的"
+    ],
+    "collocations": [
+      "raise money",
+      "raise a question",
+      "raise children"
+    ],
+    "collocationTranslations": [
+      "筹钱",
+      "提出问题",
+      "养育孩子"
+    ],
+    "example": "The students raised money for the village school.",
+    "translation": "学生们为村里的学校筹集了资金。",
+    "note": "raise是及物动词，后面直接接宾语；rise是不及物动词。"
+  },
+  {
+    "word": "range",
+    "phonetic": "/reɪndʒ/",
+    "pos": "n./v.",
+    "meaning": "范围；山脉；一系列；排列；变化",
+    "forms": "ranging adj. 变化的；ranger n. 护林员；range from...to... 从……到……变化",
+    "family": [
+      "ranging adj. 变化的",
+      "ranger n. 护林员",
+      "range from...to... 从……到……变化"
+    ],
+    "collocations": [
+      "a wide range of",
+      "range from A to B",
+      "within range"
+    ],
+    "collocationTranslations": [
+      "各种各样的；广泛的",
+      "范围从A到B",
+      "在范围之内"
+    ],
+    "example": "The shop offers a wide range of products.",
+    "translation": "这家商店提供各种各样的产品。",
+    "note": "a wide range of表示广泛的种类；range from A to B表示范围从A到B。"
+  },
+  {
+    "word": "rapid",
+    "phonetic": "/ˈræpɪd/",
+    "pos": "adj.",
+    "meaning": "迅速的；快速的",
+    "forms": "rapidly adv. 迅速地；rapidity n. 迅速；rapid-fire adj. 连珠炮似的",
+    "family": [
+      "rapidly adv. 迅速地",
+      "rapidity n. 迅速",
+      "rapid-fire adj. 连珠炮似的"
+    ],
+    "collocations": [
+      "rapid growth",
+      "rapid change",
+      "at a rapid pace"
+    ],
+    "collocationTranslations": [
+      "快速增长",
+      "迅速变化",
+      "以很快的速度"
+    ],
+    "example": "The city has experienced rapid growth.",
+    "translation": "这座城市经历了快速发展。",
+    "note": "rapid常用于描述变化、增长或发展速度。"
+  },
+  {
+    "word": "rare",
+    "phonetic": "/reə(r)/",
+    "pos": "adj.",
+    "meaning": "稀少的；罕见的；珍贵的",
+    "forms": "rarely adv. 很少；rarity n. 稀有；rarely-seen adj. 罕见的",
+    "family": [
+      "rarely adv. 很少",
+      "rarity n. 稀有",
+      "rarely-seen adj. 罕见的"
+    ],
+    "collocations": [
+      "a rare species",
+      "rarely seen",
+      "rare opportunity"
+    ],
+    "collocationTranslations": [
+      "稀有物种",
+      "很少见到",
+      "难得的机会"
+    ],
+    "example": "This bird is a rare species.",
+    "translation": "这种鸟是一种稀有物种。",
+    "note": "rarely是频度副词，表示很少，常位于实义动词之前。"
+  },
+  {
+    "word": "rather",
+    "phonetic": "/ˈrɑːðə(r)/",
+    "pos": "adv.",
+    "meaning": "相当；宁愿；而不是",
+    "forms": "rather than 而不是；would rather 宁愿；rather adv. 相当",
+    "family": [
+      "rather than 而不是",
+      "would rather 宁愿",
+      "rather adv. 相当"
+    ],
+    "collocations": [
+      "rather than",
+      "would rather do",
+      "rather difficult"
+    ],
+    "collocationTranslations": [
+      "而不是",
+      "宁愿做某事",
+      "相当困难"
+    ],
+    "example": "I would rather stay at home tonight.",
+    "translation": "今晚我宁愿待在家里。",
+    "note": "would rather do than do表示宁愿做……而不愿做……。"
+  },
+  {
+    "word": "reach",
+    "phonetic": "/riːtʃ/",
+    "pos": "v./n.",
+    "meaning": "到达；达到；联系；范围",
+    "forms": "reached 过去式/过去分词；reachable adj. 可到达的；reachability n. 可达性",
+    "family": [
+      "reached 过去式/过去分词",
+      "reachable adj. 可到达的",
+      "reachability n. 可达性"
+    ],
+    "collocations": [
+      "reach a decision",
+      "reach an agreement",
+      "reach out to"
+    ],
+    "collocationTranslations": [
+      "作出决定",
+      "达成协议",
+      "主动联系；伸出援手"
+    ],
+    "example": "We finally reached an agreement.",
+    "translation": "我们终于达成了协议。",
+    "note": "reach是及物动词，后面直接接地点，不说reach to a place。"
+  },
+  {
+    "word": "react",
+    "phonetic": "/riˈækt/",
+    "pos": "v.",
+    "meaning": "反应；回应；起化学反应",
+    "forms": "reaction n. 反应；reactive adj. 反应性的；reactor n. 反应堆",
+    "family": [
+      "reaction n. 反应",
+      "reactive adj. 反应性的",
+      "reactor n. 反应堆"
+    ],
+    "collocations": [
+      "react to sth.",
+      "react quickly",
+      "reaction to"
+    ],
+    "collocationTranslations": [
+      "对某事作出反应",
+      "迅速反应",
+      "对……的反应"
+    ],
+    "example": "How did she react to the news?",
+    "translation": "她对这个消息有什么反应？",
+    "note": "react to表示对……作出反应；reaction是名词。"
+  },
+  {
+    "word": "realize",
+    "phonetic": "/ˈrɪəlaɪz/",
+    "pos": "v.",
+    "meaning": "意识到；实现；领悟",
+    "forms": "realization n. 意识；实现；realizable adj. 可实现的；realized adj. 已实现的",
+    "family": [
+      "realization n. 意识",
+      "实现",
+      "realizable adj. 可实现的"
+    ],
+    "collocations": [
+      "realize that",
+      "realize a dream",
+      "come to realize"
+    ],
+    "collocationTranslations": [
+      "意识到……",
+      "实现梦想",
+      "逐渐意识到"
+    ],
+    "example": "I didn't realize that the shop was closed.",
+    "translation": "我没意识到商店已经关门了。",
+    "note": "realize that后接从句；realize a dream表示实现梦想。"
+  },
+  {
+    "word": "reason",
+    "phonetic": "/ˈriːzn/",
+    "pos": "n./v.",
+    "meaning": "原因；理由；理性；推理",
+    "forms": "reasonable adj. 合理的；reasonably adv. 合理地；reasoning n. 推理",
+    "family": [
+      "reasonable adj. 合理的",
+      "reasonably adv. 合理地",
+      "reasoning n. 推理"
+    ],
+    "collocations": [
+      "the reason for",
+      "for some reason",
+      "reason with sb."
+    ],
+    "collocationTranslations": [
+      "……的原因",
+      "由于某种原因",
+      "与某人讲道理"
+    ],
+    "example": "There is no reason to worry.",
+    "translation": "没有理由担心。",
+    "note": "the reason for sth表示某事的原因；reason可作动词表示推理或劝说。"
+  },
+  {
+    "word": "receive",
+    "phonetic": "/rɪˈsiːv/",
+    "pos": "v.",
+    "meaning": "收到；接待；接收；受到",
+    "forms": "receiver n. 接收者；receipt n. 收据；reception n. 接待",
+    "family": [
+      "receiver n. 接收者",
+      "receipt n. 收据",
+      "reception n. 接待"
+    ],
+    "collocations": [
+      "receive a letter",
+      "receive an award",
+      "receive treatment"
+    ],
+    "collocationTranslations": [
+      "收到一封信",
+      "获得奖项",
+      "接受治疗"
+    ],
+    "example": "She received a letter from her friend.",
+    "translation": "她收到了朋友的一封信。",
+    "note": "receive强调客观收到；accept强调主观接受。"
+  },
+  {
+    "word": "recent",
+    "phonetic": "/ˈriːsnt/",
+    "pos": "adj.",
+    "meaning": "最近的；近来的",
+    "forms": "recently adv. 最近；recency n. 新近；recentness n. 新近性",
+    "family": [
+      "recently adv. 最近",
+      "recency n. 新近",
+      "recentness n. 新近性"
+    ],
+    "collocations": [
+      "recent years",
+      "recent research",
+      "in recent times"
+    ],
+    "collocationTranslations": [
+      "近年来",
+      "最新研究",
+      "近来；最近"
+    ],
+    "example": "Recent research supports this idea.",
+    "translation": "最新研究支持这一观点。",
+    "note": "recent通常修饰名词；recently常与现在完成时连用。"
+  },
+  {
+    "word": "recognize",
+    "phonetic": "/ˈrekəɡnaɪz/",
+    "pos": "v.",
+    "meaning": "认出；承认；认可；意识到",
+    "forms": "recognition n. 认出；认可；recognizable adj. 可辨认的；recognized adj. 公认的",
+    "family": [
+      "recognition n. 认出",
+      "认可",
+      "recognizable adj. 可辨认的"
+    ],
+    "collocations": [
+      "recognize sb. as",
+      "recognize the importance of",
+      "be widely recognized"
+    ],
+    "collocationTranslations": [
+      "承认某人是……",
+      "认识到……的重要性",
+      "得到广泛认可"
+    ],
+    "example": "She is recognized as an excellent teacher.",
+    "translation": "她被公认为一名优秀教师。",
+    "note": "recognize可表示认出熟人，也可表示承认事实或认可贡献。"
+  },
+  {
+    "word": "recommend",
+    "phonetic": "/ˌrekəˈmend/",
+    "pos": "v.",
+    "meaning": "推荐；建议；劝告",
+    "forms": "recommendation n. 推荐；recommended adj. 推荐的；recommendable adj. 值得推荐的",
+    "family": [
+      "recommendation n. 推荐",
+      "recommended adj. 推荐的",
+      "recommendable adj. 值得推荐的"
+    ],
+    "collocations": [
+      "recommend sth. to sb.",
+      "recommend doing sth.",
+      "highly recommend"
+    ],
+    "collocationTranslations": [
+      "向某人推荐某物",
+      "建议做某事",
+      "强烈推荐"
+    ],
+    "example": "I recommend reading this book.",
+    "translation": "我建议读一读这本书。",
+    "note": "recommend后可接动名词，不说recommend sb. to do sth.；可说recommend that sb. do。"
+  },
+  {
+    "word": "record",
+    "phonetic": "/ˈrekɔːd/",
+    "pos": "n./v.",
+    "meaning": "记录；唱片；纪录；录制",
+    "forms": "recording n. 录音；recorder n. 记录器；recorded adj. 录制的",
+    "family": [
+      "recording n. 录音",
+      "recorder n. 记录器",
+      "recorded adj. 录制的"
+    ],
+    "collocations": [
+      "keep a record of",
+      "break a record",
+      "record the results"
+    ],
+    "collocationTranslations": [
+      "记录……",
+      "打破纪录",
+      "记录结果"
+    ],
+    "example": "The teacher keeps a record of our progress.",
+    "translation": "老师记录我们的学习进度。",
+    "note": "record作名词重音在第一音节，作动词重音在第二音节。"
+  },
+  {
+    "word": "reduce",
+    "phonetic": "/rɪˈdjuːs/",
+    "pos": "v.",
+    "meaning": "减少；降低；使沦为",
+    "forms": "reduction n. 减少；reduced adj. 减少的；reducible adj. 可减少的",
+    "family": [
+      "reduction n. 减少",
+      "reduced adj. 减少的",
+      "reducible adj. 可减少的"
+    ],
+    "collocations": [
+      "reduce costs",
+      "reduce the risk of",
+      "reduce by 20 percent"
+    ],
+    "collocationTranslations": [
+      "降低成本",
+      "降低……的风险",
+      "减少百分之二十"
+    ],
+    "example": "We need to reduce plastic waste.",
+    "translation": "我们需要减少塑料垃圾。",
+    "note": "reduce by表示减少了多少；reduce to表示减少到多少。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
