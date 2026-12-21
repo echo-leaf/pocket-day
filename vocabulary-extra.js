@@ -9198,4 +9198,4 @@ const VOCAB_EXTRA = [
   }
 ]
 ];
-VOCAB.push(...VOCAB_EXTRA);
+VOCAB.push(...VOCAB_EXTRA.flat());
