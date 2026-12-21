@@ -18183,6 +18183,443 @@ const VOCAB_EXTRA = [
     "表明……",
     "向……揭示"
   ]
+},
+{
+  "word": "proceed",
+  "phonetic": "/prəˈsiːd/",
+  "pos": "v.",
+  "meaning": "继续进行；接着做；前进",
+  "forms": "procedure n. 程序；proceeding n. 进程；proceeds n. 收入",
+  "family": [
+    "procedure n. 程序；proceeding n. 进程；proceeds n. 收入"
+  ],
+  "collocations": [
+    "proceed with",
+    "proceed to do",
+    "proceed as planned"
+  ],
+  "example": "After checking the details, we can proceed with the plan.",
+  "translation": "核对细节后，我们可以继续执行计划。",
+  "note": "proceed with sth.表示继续进行某事；proceed to do表示接着做下一件事。",
+  "collocationTranslations": [
+    "继续进行……",
+    "接着做某事",
+    "按计划进行"
+  ]
+},
+{
+  "word": "rank",
+  "phonetic": "/ræŋk/",
+  "pos": "n./v.",
+  "meaning": "等级；排名；把……分等级",
+  "forms": "ranking n. 排名；ranked adj. 排名的；high-ranking adj. 高级别的",
+  "family": [
+    "ranking n. 排名；ranked adj. 排名的；high-ranking adj. 高级别的"
+  ],
+  "collocations": [
+    "rank first",
+    "rank among",
+    "rank A above B"
+  ],
+  "example": "The university ranks among the best in the region.",
+  "translation": "这所大学跻身该地区最优秀的大学之列。",
+  "note": "rank可作名词或动词；rank among表示名列……之中。",
+  "collocationTranslations": [
+    "排名第一",
+    "位列……之中",
+    "把A看得比B重要"
+  ]
+},
+{
+  "word": "rate",
+  "phonetic": "/reɪt/",
+  "pos": "n./v.",
+  "meaning": "比率；速度；评价；估价",
+  "forms": "rating n. 评级；rated adj. 被评定的；rateable adj. 可估价的",
+  "family": [
+    "rating n. 评级；rated adj. 被评定的；rateable adj. 可估价的"
+  ],
+  "collocations": [
+    "at a rate of",
+    "birth rate",
+    "rate highly"
+  ],
+  "example": "The population is growing at a rate of two percent a year.",
+  "translation": "人口正以每年百分之二的速度增长。",
+  "note": "rate常指比率或速度；at a rate of后接具体数值。",
+  "collocationTranslations": [
+    "以……的速度",
+    "出生率",
+    "高度评价"
+  ]
+},
+{
+  "word": "recall",
+  "phonetic": "/rɪˈkɔːl/",
+  "pos": "v./n.",
+  "meaning": "回想；记起；召回；撤回",
+  "forms": "recallable adj. 可召回的；recollection n. 回忆；memory n. 记忆",
+  "family": [
+    "recallable adj. 可召回的；recollection n. 回忆；memory n. 记忆"
+  ],
+  "collocations": [
+    "recall a name",
+    "recall that",
+    "beyond recall"
+  ],
+  "example": "I can still recall my first day at school.",
+  "translation": "我仍然记得上学的第一天。",
+  "note": "recall可接名词或that从句；也可指产品召回。",
+  "collocationTranslations": [
+    "想起一个名字",
+    "记得……",
+    "无法挽回"
+  ]
+},
+{
+  "word": "relax",
+  "phonetic": "/rɪˈlæks/",
+  "pos": "v.",
+  "meaning": "放松；使轻松；放宽",
+  "forms": "relaxed adj. 放松的；relaxing adj. 令人放松的；relaxation n. 放松",
+  "family": [
+    "relaxed adj. 放松的；relaxing adj. 令人放松的；relaxation n. 放松"
+  ],
+  "collocations": [
+    "relax after work",
+    "relax the rules",
+    "feel relaxed"
+  ],
+  "example": "Listening to music helps me relax.",
+  "translation": "听音乐有助于让我放松。",
+  "note": "relaxed描述人的状态；relaxing描述事物令人放松。",
+  "collocationTranslations": [
+    "下班后放松",
+    "放宽规则",
+    "感到放松"
+  ]
+},
+{
+  "word": "remark",
+  "phonetic": "/rɪˈmɑːk/",
+  "pos": "n./v.",
+  "meaning": "评论；谈论；注意到",
+  "forms": "remarkable adj. 非凡的；remarkably adv. 显著地；remarkably enough 令人惊讶的是",
+  "family": [
+    "remarkable adj. 非凡的；remarkably adv. 显著地；remarkably enough 令人惊讶的是"
+  ],
+  "collocations": [
+    "make a remark",
+    "remark on",
+    "remark that"
+  ],
+  "example": "She made a useful remark about the report.",
+  "translation": "她对这份报告提出了一条有用的评论。",
+  "note": "remark on/upon表示评论某事；remarkable表示非凡的。",
+  "collocationTranslations": [
+    "发表评论",
+    "评论……",
+    "指出……"
+  ]
+},
+{
+  "word": "remote",
+  "phonetic": "/rɪˈməʊt/",
+  "pos": "adj.",
+  "meaning": "遥远的；偏僻的；远程的；关系疏远的",
+  "forms": "remotely adv. 远程地；remoteness n. 偏远；remote control 遥控器",
+  "family": [
+    "remotely adv. 远程地；remoteness n. 偏远；remote control 遥控器"
+  ],
+  "collocations": [
+    "remote area",
+    "remote access",
+    "remote possibility"
+  ],
+  "example": "The village is in a remote mountain area.",
+  "translation": "这个村庄位于偏远的山区。",
+  "note": "remote可指地理偏远，也可指远程办公、访问或控制。",
+  "collocationTranslations": [
+    "偏远地区",
+    "远程访问",
+    "可能性很小"
+  ]
+},
+{
+  "word": "repair",
+  "phonetic": "/rɪˈpeə(r)/",
+  "pos": "v./n.",
+  "meaning": "修理；修复；补救",
+  "forms": "repairable adj. 可修理的；repairman n. 修理工；repair work 修理工作",
+  "family": [
+    "repairable adj. 可修理的；repairman n. 修理工；repair work 修理工作"
+  ],
+  "collocations": [
+    "repair a machine",
+    "in need of repair",
+    "repair the damage"
+  ],
+  "example": "They repaired the bridge after the storm.",
+  "translation": "暴风雨过后，他们修复了这座桥。",
+  "note": "repair通常指修复损坏的物品或关系；区别prepare（准备）。",
+  "collocationTranslations": [
+    "修理机器",
+    "需要修理",
+    "弥补损害"
+  ]
+},
+{
+  "word": "respect",
+  "phonetic": "/rɪˈspekt/",
+  "pos": "n./v.",
+  "meaning": "尊重；尊敬；方面；遵守",
+  "forms": "respectful adj. 尊重人的；respectable adj. 体面的；respectively adv. 分别地",
+  "family": [
+    "respectful adj. 尊重人的；respectable adj. 体面的；respectively adv. 分别地"
+  ],
+  "collocations": [
+    "show respect for",
+    "with respect to",
+    "respect the rules"
+  ],
+  "example": "We should respect different opinions.",
+  "translation": "我们应该尊重不同的观点。",
+  "note": "respect作名词时常与for连用；with respect to表示关于。",
+  "collocationTranslations": [
+    "尊重……",
+    "关于……",
+    "遵守规则"
+  ]
+},
+{
+  "word": "retire",
+  "phonetic": "/rɪˈtaɪə(r)/",
+  "pos": "v.",
+  "meaning": "退休；退役；退出；就寝",
+  "forms": "retirement n. 退休；retired adj. 退休的；retiree n. 退休人员",
+  "family": [
+    "retirement n. 退休；retired adj. 退休的；retiree n. 退休人员"
+  ],
+  "collocations": [
+    "retire from",
+    "retire at the age of",
+    "early retirement"
+  ],
+  "example": "My grandfather retired at the age of sixty.",
+  "translation": "我的祖父在六十岁时退休。",
+  "note": "retire from表示从某职业或岗位退休；retirement常作不可数名词。",
+  "collocationTranslations": [
+    "从……退休",
+    "在……岁退休",
+    "提前退休"
+  ]
+},
+{
+  "word": "return",
+  "phonetic": "/rɪˈtɜːn/",
+  "pos": "v./n.",
+  "meaning": "返回；归还；回报；收益",
+  "forms": "returnable adj. 可退还的；returning adj. 返回的；return trip 往返旅程",
+  "family": [
+    "returnable adj. 可退还的；returning adj. 返回的；return trip 往返旅程"
+  ],
+  "collocations": [
+    "return to",
+    "return sth to sb",
+    "in return"
+  ],
+  "example": "Please return the book to the library.",
+  "translation": "请把这本书还给图书馆。",
+  "note": "return to表示返回某地；return sth. to sb.表示把某物归还给某人。",
+  "collocationTranslations": [
+    "返回……",
+    "把某物归还给某人",
+    "作为回报"
+  ]
+},
+{
+  "word": "section",
+  "phonetic": "/ˈsekʃn/",
+  "pos": "n.",
+  "meaning": "部分；部门；章节；剖面",
+  "forms": "sectional adj. 部分的；sectioned adj. 分段的；cross-section n. 横截面",
+  "family": [
+    "sectional adj. 部分的；sectioned adj. 分段的；cross-section n. 横截面"
+  ],
+  "collocations": [
+    "a section of",
+    "the sales section",
+    "section heading"
+  ],
+  "example": "Read this section before answering the questions.",
+  "translation": "回答问题前先阅读这一部分。",
+  "note": "section指整体中的一部分，也可指组织部门或书籍章节。",
+  "collocationTranslations": [
+    "一部分……",
+    "销售部门",
+    "章节标题"
+  ]
+},
+{
+  "word": "source",
+  "phonetic": "/sɔːs/",
+  "pos": "n./v.",
+  "meaning": "来源；源头；提供来源",
+  "forms": "source material 来源材料；resource n. 资源；source-based adj. 基于来源的",
+  "family": [
+    "source material 来源材料；resource n. 资源；source-based adj. 基于来源的"
+  ],
+  "collocations": [
+    "source of information",
+    "reliable source",
+    "from a source"
+  ],
+  "example": "Always check whether the information comes from a reliable source.",
+  "translation": "一定要核实信息是否来自可靠来源。",
+  "note": "source of表示……的来源；学术写作中需区分一手与二手资料。",
+  "collocationTranslations": [
+    "信息来源",
+    "可靠来源",
+    "来自某个来源"
+  ]
+},
+{
+  "word": "specific",
+  "phonetic": "/spəˈsɪfɪk/",
+  "pos": "adj.",
+  "meaning": "具体的；特定的；明确的",
+  "forms": "specifically adv. 具体地；specification n. 规格；specify v. 明确说明",
+  "family": [
+    "specifically adv. 具体地；specification n. 规格；specify v. 明确说明"
+  ],
+  "collocations": [
+    "specific purpose",
+    "be specific about",
+    "specific information"
+  ],
+  "example": "Could you give me a specific example?",
+  "translation": "你能给我一个具体的例子吗？",
+  "note": "specific强调明确、具体；be specific about表示明确说明某方面。",
+  "collocationTranslations": [
+    "特定目的",
+    "具体说明……",
+    "具体信息"
+  ]
+},
+{
+  "word": "standard",
+  "phonetic": "/ˈstændəd/",
+  "pos": "n./adj.",
+  "meaning": "标准；水平；规范的；普通的",
+  "forms": "standardize v. 使标准化；standardized adj. 标准化的；standardization n. 标准化",
+  "family": [
+    "standardize v. 使标准化；standardized adj. 标准化的；standardization n. 标准化"
+  ],
+  "collocations": [
+    "meet the standard",
+    "high standard",
+    "standard procedure"
+  ],
+  "example": "The product must meet safety standards.",
+  "translation": "该产品必须符合安全标准。",
+  "note": "standard可作名词或形容词；meet standards表示达到标准。",
+  "collocationTranslations": [
+    "达到标准",
+    "高标准",
+    "标准程序"
+  ]
+},
+{
+  "word": "strategy",
+  "phonetic": "/ˈstrætədʒi/",
+  "pos": "n.",
+  "meaning": "策略；战略；行动计划",
+  "forms": "strategic adj. 战略性的；strategically adv. 战略上；strategist n. 战略家",
+  "family": [
+    "strategic adj. 战略性的；strategically adv. 战略上；strategist n. 战略家"
+  ],
+  "collocations": [
+    "learning strategy",
+    "long-term strategy",
+    "strategy for doing"
+  ],
+  "example": "A clear learning strategy can save time.",
+  "translation": "清晰的学习策略能够节省时间。",
+  "note": "strategy强调实现目标的整体方案；区别单一步骤或技巧。",
+  "collocationTranslations": [
+    "学习策略",
+    "长期战略",
+    "做某事的策略"
+  ]
+},
+{
+  "word": "structure",
+  "phonetic": "/ˈstrʌktʃə(r)/",
+  "pos": "n./v.",
+  "meaning": "结构；构造；组织；安排",
+  "forms": "structural adj. 结构的；structured adj. 有组织的；restructure v. 重组",
+  "family": [
+    "structural adj. 结构的；structured adj. 有组织的；restructure v. 重组"
+  ],
+  "collocations": [
+    "sentence structure",
+    "social structure",
+    "structure an essay"
+  ],
+  "example": "The essay has a clear structure.",
+  "translation": "这篇文章结构清晰。",
+  "note": "structure既可指事物构造，也可作动词表示组织安排内容。",
+  "collocationTranslations": [
+    "句子结构",
+    "社会结构",
+    "安排文章结构"
+  ]
+},
+{
+  "word": "threat",
+  "phonetic": "/θret/",
+  "pos": "n.",
+  "meaning": "威胁；恐吓；构成威胁的人或事物",
+  "forms": "threaten v. 威胁；threatening adj. 危险的；threatened adj. 受到威胁的",
+  "family": [
+    "threaten v. 威胁；threatening adj. 危险的；threatened adj. 受到威胁的"
+  ],
+  "collocations": [
+    "pose a threat to",
+    "under threat",
+    "threat of war"
+  ],
+  "example": "Climate change poses a serious threat to wildlife.",
+  "translation": "气候变化对野生动物构成严重威胁。",
+  "note": "pose a threat to表示对……构成威胁；threaten可作动词。",
+  "collocationTranslations": [
+    "对……构成威胁",
+    "受到威胁",
+    "战争威胁"
+  ]
+},
+{
+  "word": "typical",
+  "phonetic": "/ˈtɪpɪkl/",
+  "pos": "adj.",
+  "meaning": "典型的；有代表性的；一贯的",
+  "forms": "typically adv. 通常；typicality n. 典型性；atypical adj. 非典型的",
+  "family": [
+    "typically adv. 通常；typicality n. 典型性；atypical adj. 非典型的"
+  ],
+  "collocations": [
+    "typical example",
+    "be typical of",
+    "typical feature"
+  ],
+  "example": "This is a typical example of the problem.",
+  "translation": "这是该问题的一个典型例子。",
+  "note": "be typical of表示是……的典型特征；typically常表示通常情况下。",
+  "collocationTranslations": [
+    "典型例子",
+    "是……的典型",
+    "典型特征"
+  ]
 }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
