@@ -968,7 +968,7 @@ const PHRASES = [
   },
   {
     "phrase": "take advantage of sth.",
-    "meaning": "利用； aprovechar（善用）某事物",
+    "meaning": "利用某事物；善用某种机会",
     "example": "We should take advantage of every chance to practise.",
     "translation": "我们应该利用每一次练习的机会。",
     "note": "通常表示善用机会或条件；具体语气由上下文决定。"
