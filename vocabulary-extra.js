@@ -2865,9 +2865,9 @@ const VOCAB_EXTRA = [
     "translation": "加茶之前先把水加热。",
     "note": "heat up表示加热或升温；heat也可指激烈程度。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "加热；升温",
+      "在……最热烈的时候/在……过程中",
+      "热能"
     ]
   },
   {
@@ -2888,9 +2888,9 @@ const VOCAB_EXTRA = [
     "translation": "我们离开时正下着大雨。",
     "note": "heavily是副词，可修饰rain、depend、rely等动词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "雨下得很大",
+      "严重依赖……",
+      "呼吸急促"
     ]
   },
   {
@@ -2911,9 +2911,9 @@ const VOCAB_EXTRA = [
     "translation": "这棵树大约有十米高。",
     "note": "height是名词；high是形容词或副词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "在……高度",
+      "身高；高度",
+      "达到……高度"
     ]
   },
   {
@@ -2934,9 +2934,9 @@ const VOCAB_EXTRA = [
     "translation": "这些例子对初学者很有帮助。",
     "note": "be helpful to表示对……有帮助。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对……有帮助",
+      "有用的建议",
+      "觉得某事有帮助"
     ]
   },
   {
@@ -2957,9 +2957,9 @@ const VOCAB_EXTRA = [
     "translation": "如果需要帮助，尽管开口问。",
     "note": "hesitate to do表示犹豫是否做某事；without hesitation表示毫不犹豫。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "犹豫做某事",
+      "毫不犹豫",
+      "对……犹豫不决"
     ]
   },
   {
@@ -2980,9 +2980,9 @@ const VOCAB_EXTRA = [
     "translation": "猫躲在沙发下面。",
     "note": "过去式hid，过去分词hidden，注意不规则变化。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "躲避；隐瞒",
+      "把某物藏起来",
+      "隐瞒真相"
     ]
   },
   {
@@ -3003,9 +3003,9 @@ const VOCAB_EXTRA = [
     "translation": "这本书受到老师们的高度推荐。",
     "note": "highly常表示程度或评价；high可表示具体高度。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "非常有效",
+      "很可能",
+      "高度评价"
     ]
   },
   {
@@ -3026,9 +3026,9 @@ const VOCAB_EXTRA = [
     "translation": "这座博物馆保存着许多历史文献。",
     "note": "historical表示与历史有关；historic强调具有重大历史意义。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "历史事件",
+      "历史研究",
+      "历史记录"
     ]
   },
   {
@@ -3049,9 +3049,9 @@ const VOCAB_EXTRA = [
     "translation": "这座城市有一千多年的历史。",
     "note": "history可指过去发生的事情，也可指某事物的发展历程。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "创造历史",
+      "悠久的历史",
+      "……的历史"
     ]
   },
   {
@@ -3072,9 +3072,9 @@ const VOCAB_EXTRA = [
     "translation": "说实话，我不同意这个计划。",
     "note": "honest以元音音素开头，前面用an；honest中的h不发音。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对某人诚实",
+      "说实话",
+      "无心之失"
     ]
   },
   {
@@ -3095,9 +3095,9 @@ const VOCAB_EXTRA = [
     "translation": "这场音乐会是为向志愿者致敬而举办的。",
     "note": "honour是英式拼写，美式常写honor。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "为了纪念……",
+      "有幸做某事",
+      "履行诺言"
     ]
   },
   {
@@ -3118,9 +3118,9 @@ const VOCAB_EXTRA = [
     "translation": "出现了令人看到改善希望的迹象。",
     "note": "hopeful表示抱有希望；hopefully也常用作句子副词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对……抱有希望",
+      "有希望的迹象",
+      "仍然抱有希望"
     ]
   },
   {
@@ -3140,7 +3140,8 @@ const VOCAB_EXTRA = [
     "translation": "我们的主要目标是提高教育质量。",
     "note": "objective作名词表示目标；作形容词表示客观的。",
     "collocationTranslations": [
-      "",
+      "实现目标",
+      "客观证据",
       ""
     ]
   },
@@ -3161,7 +3162,8 @@ const VOCAB_EXTRA = [
     "translation": "科学家观察野生动物的行为。",
     "note": "observe a rule表示遵守规则；observe sb. doing表示观察某人正在做。",
     "collocationTranslations": [
-      "",
+      "仔细观察",
+      "遵守规则",
       ""
     ]
   },
@@ -3182,7 +3184,8 @@ const VOCAB_EXTRA = [
     "translation": "进入实验室前必须获得许可。",
     "note": "obtain较正式，强调经过努力或程序获得。",
     "collocationTranslations": [
-      "",
+      "获得许可",
+      "获取信息",
       ""
     ]
   },
@@ -3203,7 +3206,8 @@ const VOCAB_EXTRA = [
     "translation": "显然，定期练习能够提高表现。",
     "note": "常用It is obvious that...；obvious不等于certain。",
     "collocationTranslations": [
-      "",
+      "显然……",
+      "明显的原因",
       ""
     ]
   },
@@ -3224,7 +3228,8 @@ const VOCAB_EXTRA = [
     "translation": "我们见过好几次。",
     "note": "on occasion表示有时；on this occasion表示在这一次。",
     "collocationTranslations": [
-      "",
+      "在这次场合",
+      "特殊场合",
       ""
     ]
   },
@@ -3245,7 +3250,8 @@ const VOCAB_EXTRA = [
     "translation": "这张桌子占据了小房间太多空间。",
     "note": "be occupied with sth.表示忙于某事；occupation也表示职业。",
     "collocationTranslations": [
-      "",
+      "占据空间",
+      "忙于……",
       ""
     ]
   },
@@ -3266,7 +3272,8 @@ const VOCAB_EXTRA = [
     "translation": "这个想法是在讨论过程中突然出现在我脑海中的。",
     "note": "sth. occur to sb.表示某人突然想到某事。",
     "collocationTranslations": [
-      "",
+      "某人突然想到",
+      "频繁发生",
       ""
     ]
   },
@@ -3287,7 +3294,8 @@ const VOCAB_EXTRA = [
     "translation": "请查看官方网站获取最新信息。",
     "note": "official可作形容词或名词；officially表示官方地。",
     "collocationTranslations": [
-      "",
+      "官方网站",
+      "官方公告",
       ""
     ]
   },
@@ -3308,7 +3316,8 @@ const VOCAB_EXTRA = [
     "translation": "只有受过培训的员工才能操作这台设备。",
     "note": "operate on sb.表示给某人做手术。",
     "collocationTranslations": [
-      "",
+      "操作机器",
+      "给病人做手术",
       ""
     ]
   },
@@ -3329,7 +3338,8 @@ const VOCAB_EXTRA = [
     "translation": "新系统现在已经投入运行。",
     "note": "in operation表示在运行；operation还可表示外科手术。",
     "collocationTranslations": [
-      "",
+      "运转中；实施中",
+      "实施手术；开展行动",
       ""
     ]
   },
@@ -3350,7 +3360,8 @@ const VOCAB_EXTRA = [
     "translation": "这门课程给学生提供了练习口语的机会。",
     "note": "常用an opportunity to do sth.。",
     "collocationTranslations": [
-      "",
+      "做某事的机会",
+      "抓住机会",
       ""
     ]
   },
@@ -3371,7 +3382,8 @@ const VOCAB_EXTRA = [
     "translation": "许多居民反对砍伐树木的计划。",
     "note": "oppose是及物动词；be opposed to中的to是介词，后接名词或doing。",
     "collocationTranslations": [
-      "",
+      "反对一项计划",
+      "反对……",
       ""
     ]
   },
@@ -3393,8 +3405,9 @@ const VOCAB_EXTRA = [
     "translation": "银行在火车站对面。",
     "note": "opposite可作介词，后面直接接地点名词。",
     "collocationTranslations": [
-      "",
-      "",
+      "相反的方向",
+      "……的反面",
+      "在车站对面",
       ""
     ]
   },
@@ -3415,7 +3428,8 @@ const VOCAB_EXTRA = [
     "translation": "平凡的一天也能因小小的善举而变得特别。",
     "note": "ordinary强调普通；normal强调符合常态或标准。",
     "collocationTranslations": [
-      "",
+      "普通人",
+      "平凡的生活",
       ""
     ]
   },
@@ -3436,7 +3450,8 @@ const VOCAB_EXTRA = [
     "translation": "写报告前我们需要整理信息。",
     "note": "organize为美式拼写；英式常写organise。",
     "collocationTranslations": [
-      "",
+      "组织一场活动",
+      "整理信息",
       ""
     ]
   },
@@ -3457,7 +3472,8 @@ const VOCAB_EXTRA = [
     "translation": "这个机构为儿童提供免费课程。",
     "note": "organization可指机构，也可指组织安排过程。",
     "collocationTranslations": [
-      "",
+      "国际组织",
+      "非营利组织",
       ""
     ]
   },
@@ -3478,7 +3494,8 @@ const VOCAB_EXTRA = [
     "translation": "研究人员正在研究这种疾病的起源。",
     "note": "origin强调来源或起点；original强调最初的或原创的。",
     "collocationTranslations": [
-      "",
+      "……的起源",
+      "原产国；来源国",
       ""
     ]
   },
@@ -3499,7 +3516,8 @@ const VOCAB_EXTRA = [
     "translation": "博物馆展出了那幅原作。",
     "note": "original可指原作、原创作品或最初版本。",
     "collocationTranslations": [
-      "",
+      "原创想法",
+      "原始版本",
       ""
     ]
   },
@@ -3520,7 +3538,8 @@ const VOCAB_EXTRA = [
     "translation": "穿上外套，否则你可能会觉得冷。",
     "note": "otherwise常表示否则，连接前后因果关系。",
     "collocationTranslations": [
-      "",
+      "或其他情况",
+      "除非另有说明",
       ""
     ]
   },
@@ -3541,7 +3560,8 @@ const VOCAB_EXTRA = [
     "translation": "结果取决于我们准备得有多认真。",
     "note": "outcome强调最终结果；output通常指产出或输出量。",
     "collocationTranslations": [
-      "",
+      "可能的结果",
+      "学习成果",
       ""
     ]
   },
@@ -3562,7 +3582,8 @@ const VOCAB_EXTRA = [
     "translation": "写作前先列出主要观点的提纲。",
     "note": "outline作动词表示概述或列出轮廓。",
     "collocationTranslations": [
-      "",
+      "概述一项计划",
+      "文章提纲",
       ""
     ]
   },
@@ -3583,7 +3604,8 @@ const VOCAB_EXTRA = [
     "translation": "她努力克服了在公众面前讲话的恐惧。",
     "note": "不规则变化：overcome—overcame—overcome。",
     "collocationTranslations": [
-      "",
+      "克服困难",
+      "战胜恐惧",
       ""
     ]
   },
@@ -3604,7 +3626,8 @@ const VOCAB_EXTRA = [
     "translation": "这间酒店客房可以俯瞰大海。",
     "note": "overlook既可表示忽视，也可表示从高处俯瞰。",
     "collocationTranslations": [
-      "",
+      "忽视一个错误",
+      "俯瞰大海",
       ""
     ]
   },
@@ -3626,9 +3649,9 @@ const VOCAB_EXTRA = [
     "translation": "我的成功归功于家人的支持。",
     "note": "owe A to B表示把A归功于B；owing to表示由于。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "欠某人钱",
+      "把……归功于",
+      "由于；因为"
     ]
   },
   {
@@ -3649,9 +3672,9 @@ const VOCAB_EXTRA = [
     "translation": "她经营着自己的小企业。",
     "note": "on one's own表示独自；of one's own表示属于自己的。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "独自；靠自己",
+      "属于某人自己的",
+      "拥有一栋房子"
     ]
   },
   {
@@ -3671,7 +3694,7 @@ const VOCAB_EXTRA = [
     "translation": "你可以按照自己的节奏学习。",
     "note": "keep pace with表示跟上；pace oneself表示合理安排速度。",
     "collocationTranslations": [
-      "",
+      "按照自己的节奏",
       ""
     ]
   },
