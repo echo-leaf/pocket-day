@@ -15860,6 +15860,581 @@ const VOCAB_EXTRA = [
     "产生想法",
     "创造收入"
   ]
+},
+{
+  "word": "enrich",
+  "phonetic": "/ɪnˈrɪtʃ/",
+  "pos": "v.",
+  "meaning": "使丰富；充实；使富有",
+  "forms": "enrichment n. 丰富；enriched adj. 丰富的",
+  "family": [
+    "enrichment n. 丰富；enriched adj. 丰富的"
+  ],
+  "collocations": [
+    "enrich the experience",
+    "enrich the soil",
+    "be enriched by"
+  ],
+  "example": "Reading can enrich your knowledge and imagination.",
+  "translation": "阅读能够丰富你的知识和想象力。",
+  "note": "enrich强调使内容、经验或资源更加丰富。",
+  "collocationTranslations": [
+    "丰富这段经历",
+    "改良土壤",
+    "因……而丰富"
+  ]
+},
+{
+  "word": "enterprise",
+  "phonetic": "/ˈentəpraɪz/",
+  "pos": "n.",
+  "meaning": "企业；事业；进取心",
+  "forms": "enterprising adj. 有事业心的；entrepreneur n. 企业家",
+  "family": [
+    "enterprising adj. 有事业心的；entrepreneur n. 企业家"
+  ],
+  "collocations": [
+    "business enterprise",
+    "private enterprise",
+    "show enterprise"
+  ],
+  "example": "The new enterprise created many jobs.",
+  "translation": "这家新企业创造了许多就业岗位。",
+  "note": "enterprise可指企业，也可指富有创造力和主动性的事业。",
+  "collocationTranslations": [
+    "商业企业",
+    "私营企业",
+    "表现出进取心"
+  ]
+},
+{
+  "word": "enthusiasm",
+  "phonetic": "/ɪnˈθjuːziæzəm/",
+  "pos": "n.",
+  "meaning": "热情；热忱",
+  "forms": "enthusiastic adj. 热情的；enthusiastically adv. 热情地",
+  "family": [
+    "enthusiastic adj. 热情的；enthusiastically adv. 热情地"
+  ],
+  "collocations": [
+    "with enthusiasm",
+    "enthusiasm for",
+    "show enthusiasm"
+  ],
+  "example": "Her enthusiasm for science inspired her classmates.",
+  "translation": "她对科学的热情激励了同学们。",
+  "note": "enthusiasm for sth.表示对某事的热情。",
+  "collocationTranslations": [
+    "满怀热情",
+    "对……的热情",
+    "表现出热情"
+  ]
+},
+{
+  "word": "equivalent",
+  "phonetic": "/ɪˈkwɪvələnt/",
+  "pos": "adj./n.",
+  "meaning": "相等的；等价物；对应物",
+  "forms": "equivalence n. 等价；equivalently adv. 等价地",
+  "family": [
+    "equivalence n. 等价；equivalently adv. 等价地"
+  ],
+  "collocations": [
+    "be equivalent to",
+    "the equivalent of",
+    "equivalent value"
+  ],
+  "example": "One kilometre is equivalent to one thousand metres.",
+  "translation": "一公里等于一千米。",
+  "note": "be equivalent to中的to是介词，后接名词或动名词。",
+  "collocationTranslations": [
+    "相当于……",
+    "……的等价物",
+    "等价值"
+  ]
+},
+{
+  "word": "era",
+  "phonetic": "/ˈɪərə/",
+  "pos": "n.",
+  "meaning": "时代；年代；纪元",
+  "forms": "historical era 历史时代；new era 新时代",
+  "family": [
+    "historical era 历史时代；new era 新时代"
+  ],
+  "collocations": [
+    "the digital era",
+    "a new era",
+    "in the modern era"
+  ],
+  "example": "We live in the digital era.",
+  "translation": "我们生活在数字时代。",
+  "note": "era强调具有共同特征的一段历史时期。",
+  "collocationTranslations": [
+    "数字时代",
+    "一个新时代",
+    "在现代"
+  ]
+},
+{
+  "word": "essential",
+  "phonetic": "/ɪˈsenʃl/",
+  "pos": "adj./n.",
+  "meaning": "必要的；本质的；必需品",
+  "forms": "essentially adv. 本质上；essence n. 本质",
+  "family": [
+    "essentially adv. 本质上；essence n. 本质"
+  ],
+  "collocations": [
+    "be essential to",
+    "essential skills",
+    "the essentials"
+  ],
+  "example": "Sleep is essential to good health.",
+  "translation": "睡眠对身体健康至关重要。",
+  "note": "be essential to表示对……必不可少；essential可作名词表示必需品。",
+  "collocationTranslations": [
+    "对……至关重要",
+    "基本技能",
+    "必需品"
+  ]
+},
+{
+  "word": "ethical",
+  "phonetic": "/ˈeθɪkl/",
+  "pos": "adj.",
+  "meaning": "伦理的；道德的",
+  "forms": "ethics n. 伦理学；ethically adv. 合乎道德地",
+  "family": [
+    "ethics n. 伦理学；ethically adv. 合乎道德地"
+  ],
+  "collocations": [
+    "ethical issue",
+    "ethical standards",
+    "ethical decision"
+  ],
+  "example": "Scientists must consider ethical issues.",
+  "translation": "科学家必须考虑伦理问题。",
+  "note": "ethical常用于科技、医学、商业等领域的伦理讨论。",
+  "collocationTranslations": [
+    "伦理问题",
+    "道德标准",
+    "合乎伦理的决定"
+  ]
+},
+{
+  "word": "eventually",
+  "phonetic": "/ɪˈventʃuəli/",
+  "pos": "adv.",
+  "meaning": "最终；终于",
+  "forms": "eventual adj. 最终的；eventuality n. 可能发生的情况",
+  "family": [
+    "eventual adj. 最终的；eventuality n. 可能发生的情况"
+  ],
+  "collocations": [
+    "eventually succeed",
+    "eventually become",
+    "eventually reach"
+  ],
+  "example": "After several attempts, she eventually succeeded.",
+  "translation": "经过几次尝试，她最终成功了。",
+  "note": "eventually强调经过一段过程后最终发生，不等于possibly。",
+  "collocationTranslations": [
+    "最终成功",
+    "最终成为",
+    "最终到达"
+  ]
+},
+{
+  "word": "exceed",
+  "phonetic": "/ɪkˈsiːd/",
+  "pos": "v.",
+  "meaning": "超过；超出",
+  "forms": "exceeded · exceeding；excess n. 过量；excessive adj. 过度的",
+  "family": [
+    "exceeded · exceeding；excess n. 过量；excessive adj. 过度的"
+  ],
+  "collocations": [
+    "exceed the limit",
+    "exceed expectations",
+    "not exceed"
+  ],
+  "example": "The cost must not exceed the budget.",
+  "translation": "费用不得超过预算。",
+  "note": "exceed是及物动词，后直接接被超过的数量或标准。",
+  "collocationTranslations": [
+    "超过限度",
+    "超出预期",
+    "不得超过"
+  ]
+},
+{
+  "word": "exception",
+  "phonetic": "/ɪkˈsepʃn/",
+  "pos": "n.",
+  "meaning": "例外；除外",
+  "forms": "exceptional adj. 杰出的；exceptionally adv. 特别地",
+  "family": [
+    "exceptional adj. 杰出的；exceptionally adv. 特别地"
+  ],
+  "collocations": [
+    "with the exception of",
+    "make an exception",
+    "without exception"
+  ],
+  "example": "Everyone passed the test, with one exception.",
+  "translation": "除一人外，所有人都通过了测试。",
+  "note": "make an exception表示破例；exception to表示……的例外。",
+  "collocationTranslations": [
+    "除……之外",
+    "破例",
+    "无一例外"
+  ]
+},
+{
+  "word": "exclusive",
+  "phonetic": "/ɪkˈskluːsɪv/",
+  "pos": "adj.",
+  "meaning": "独有的；排他的；专用的",
+  "forms": "exclusively adv. 专门地；exclusivity n. 独占性",
+  "family": [
+    "exclusively adv. 专门地；exclusivity n. 独占性"
+  ],
+  "collocations": [
+    "exclusive right",
+    "exclusive interview",
+    "exclusive access"
+  ],
+  "example": "The magazine published an exclusive interview.",
+  "translation": "这本杂志刊登了一篇独家专访。",
+  "note": "exclusive常指仅供某人或某机构使用，不对外开放。",
+  "collocationTranslations": [
+    "专有权",
+    "独家采访",
+    "专用访问权限"
+  ]
+},
+{
+  "word": "expense",
+  "phonetic": "/ɪkˈspens/",
+  "pos": "n.",
+  "meaning": "费用；开支；代价",
+  "forms": "expensive adj. 昂贵的；inexpensive adj. 不贵的",
+  "family": [
+    "expensive adj. 昂贵的；inexpensive adj. 不贵的"
+  ],
+  "collocations": [
+    "at the expense of",
+    "cover the expenses",
+    "travel expenses"
+  ],
+  "example": "We should reduce unnecessary expenses.",
+  "translation": "我们应该减少不必要的开支。",
+  "note": "at the expense of表示以牺牲……为代价。",
+  "collocationTranslations": [
+    "以牺牲……为代价",
+    "支付费用",
+    "差旅费"
+  ]
+},
+{
+  "word": "expose",
+  "phonetic": "/ɪkˈspəʊz/",
+  "pos": "v.",
+  "meaning": "暴露；揭露；使接触",
+  "forms": "exposure n. 暴露；exposed adj. 暴露的",
+  "family": [
+    "exposure n. 暴露；exposed adj. 暴露的"
+  ],
+  "collocations": [
+    "expose sb. to",
+    "expose the truth",
+    "be exposed to"
+  ],
+  "example": "Children should not be exposed to harmful content.",
+  "translation": "儿童不应接触有害内容。",
+  "note": "expose sb. to sth.表示使某人接触某物；被动形式be exposed to常见。",
+  "collocationTranslations": [
+    "使某人接触……",
+    "揭露真相",
+    "接触到……"
+  ]
+},
+{
+  "word": "exposure",
+  "phonetic": "/ɪkˈspəʊʒə(r)/",
+  "pos": "n.",
+  "meaning": "暴露；接触；曝光",
+  "forms": "expose v. 暴露；exposed adj. 暴露的",
+  "family": [
+    "expose v. 暴露；exposed adj. 暴露的"
+  ],
+  "collocations": [
+    "exposure to sunlight",
+    "media exposure",
+    "long-term exposure"
+  ],
+  "example": "Long-term exposure to noise can affect sleep.",
+  "translation": "长期暴露在噪声中会影响睡眠。",
+  "note": "exposure to后接接触对象；可指物理暴露或媒体曝光。",
+  "collocationTranslations": [
+    "日晒",
+    "媒体曝光",
+    "长期接触"
+  ]
+},
+{
+  "word": "extend",
+  "phonetic": "/ɪkˈstend/",
+  "pos": "v.",
+  "meaning": "延伸；延长；扩大；提供",
+  "forms": "extension n. 延伸；延期；extensive adj. 广泛的",
+  "family": [
+    "extension n. 延伸；延期；extensive adj. 广泛的"
+  ],
+  "collocations": [
+    "extend a deadline",
+    "extend an invitation",
+    "extend to"
+  ],
+  "example": "The school decided to extend the deadline.",
+  "translation": "学校决定延长截止日期。",
+  "note": "extend可表示时间延长、范围扩大，也可表示正式提供。",
+  "collocationTranslations": [
+    "延长截止日期",
+    "发出邀请",
+    "延伸到……"
+  ]
+},
+{
+  "word": "extension",
+  "phonetic": "/ɪkˈstenʃn/",
+  "pos": "n.",
+  "meaning": "延长；扩展；延期；分机",
+  "forms": "extend v. 延长；extensive adj. 广泛的",
+  "family": [
+    "extend v. 延长；extensive adj. 广泛的"
+  ],
+  "collocations": [
+    "deadline extension",
+    "phone extension",
+    "file extension"
+  ],
+  "example": "We asked for a two-day extension.",
+  "translation": "我们申请延期两天。",
+  "note": "extension也可指电话分机、文件扩展名，需结合语境。",
+  "collocationTranslations": [
+    "截止日期延期",
+    "电话分机",
+    "文件扩展名"
+  ]
+},
+{
+  "word": "extraordinary",
+  "phonetic": "/ɪkˈstrɔːdnri/",
+  "pos": "adj.",
+  "meaning": "非凡的；特别的；意想不到的",
+  "forms": "extraordinarily adv. 非常地；extraordinary event 非凡事件",
+  "family": [
+    "extraordinarily adv. 非常地；extraordinary event 非凡事件"
+  ],
+  "collocations": [
+    "extraordinary ability",
+    "extraordinary effort",
+    "extraordinary circumstances"
+  ],
+  "example": "She showed extraordinary courage.",
+  "translation": "她表现出了非凡的勇气。",
+  "note": "extraordinary强调超出寻常，常用于能力、表现或事件。",
+  "collocationTranslations": [
+    "非凡的能力",
+    "格外努力",
+    "特殊情况"
+  ]
+},
+{
+  "word": "extreme",
+  "phonetic": "/ɪkˈstriːm/",
+  "pos": "adj./n.",
+  "meaning": "极端的；极度的；极端",
+  "forms": "extremely adv. 极其；extremity n. 极端",
+  "family": [
+    "extremely adv. 极其；extremity n. 极端"
+  ],
+  "collocations": [
+    "extreme weather",
+    "to an extreme",
+    "extreme measures"
+  ],
+  "example": "The region is facing extreme weather.",
+  "translation": "这个地区正面临极端天气。",
+  "note": "extreme既可作形容词也可作名词；extremely用于程度强调。",
+  "collocationTranslations": [
+    "极端天气",
+    "达到极端程度",
+    "极端措施"
+  ]
+},
+{
+  "word": "facility",
+  "phonetic": "/fəˈsɪləti/",
+  "pos": "n.",
+  "meaning": "设施；设备；便利条件；才能",
+  "forms": "facilities n. 设施；facilitate v. 促进；facilitation n. 便利",
+  "family": [
+    "facilities n. 设施；facilitate v. 促进；facilitation n. 便利"
+  ],
+  "collocations": [
+    "sports facilities",
+    "public facilities",
+    "research facility"
+  ],
+  "example": "The school has excellent sports facilities.",
+  "translation": "这所学校拥有完善的体育设施。",
+  "note": "facility作设施时常用复数facilities；也可指某种能力或便利。",
+  "collocationTranslations": [
+    "体育设施",
+    "公共设施",
+    "研究设施"
+  ]
+},
+{
+  "word": "failure",
+  "phonetic": "/ˈfeɪljə(r)/",
+  "pos": "n.",
+  "meaning": "失败；故障；失败的人或事",
+  "forms": "fail v. 失败；failed adj. 失败的；failing n. 缺点",
+  "family": [
+    "fail v. 失败；failed adj. 失败的；failing n. 缺点"
+  ],
+  "collocations": [
+    "failure to do",
+    "learn from failure",
+    "power failure"
+  ],
+  "example": "Failure can teach us valuable lessons.",
+  "translation": "失败能教会我们宝贵的经验。",
+  "note": "failure to do表示未能做某事；power failure表示停电。",
+  "collocationTranslations": [
+    "未能做某事",
+    "从失败中学习",
+    "停电"
+  ]
+},
+{
+  "word": "financial",
+  "phonetic": "/faɪˈnænʃl/",
+  "pos": "adj.",
+  "meaning": "财政的；金融的；财务的",
+  "forms": "finance n./v. 金融；financially adv. 财务上；financier n. 金融家",
+  "family": [
+    "finance n./v. 金融；financially adv. 财务上；financier n. 金融家"
+  ],
+  "collocations": [
+    "financial support",
+    "financial problem",
+    "financial market"
+  ],
+  "example": "The project needs financial support.",
+  "translation": "这个项目需要资金支持。",
+  "note": "financial描述资金、财务或金融相关事项。",
+  "collocationTranslations": [
+    "资金支持",
+    "财务问题",
+    "金融市场"
+  ]
+},
+{
+  "word": "generous",
+  "phonetic": "/ˈdʒenərəs/",
+  "pos": "adj.",
+  "meaning": "慷慨的；大方的；丰富的",
+  "forms": "generosity n. 慷慨；generously adv. 慷慨地",
+  "family": [
+    "generosity n. 慷慨；generously adv. 慷慨地"
+  ],
+  "collocations": [
+    "be generous to",
+    "a generous offer",
+    "generous with time"
+  ],
+  "example": "She is generous with her time.",
+  "translation": "她很愿意花时间帮助别人。",
+  "note": "be generous to sb.表示对某人慷慨；generous with sth.表示在某方面大方。",
+  "collocationTranslations": [
+    "对某人慷慨",
+    "慷慨的提议",
+    "在时间上不吝啬"
+  ]
+},
+{
+  "word": "gradually",
+  "phonetic": "/ˈɡrædʒuəli/",
+  "pos": "adv.",
+  "meaning": "逐渐地；逐步地",
+  "forms": "gradual adj. 逐渐的；gradualness n. 渐进性",
+  "family": [
+    "gradual adj. 逐渐的；gradualness n. 渐进性"
+  ],
+  "collocations": [
+    "gradually increase",
+    "change gradually",
+    "gradually become"
+  ],
+  "example": "The weather gradually became warmer.",
+  "translation": "天气逐渐变暖。",
+  "note": "gradually强调变化分阶段发生，常修饰increase、change、become。",
+  "collocationTranslations": [
+    "逐渐增加",
+    "逐渐改变",
+    "逐渐变成"
+  ]
+},
+{
+  "word": "guarantee",
+  "phonetic": "/ˌɡærənˈtiː/",
+  "pos": "v./n.",
+  "meaning": "保证；担保；保修；保证书",
+  "forms": "guaranteed adj. 有保证的；guarantor n. 担保人",
+  "family": [
+    "guaranteed adj. 有保证的；guarantor n. 担保人"
+  ],
+  "collocations": [
+    "guarantee that",
+    "guarantee sb. sth.",
+    "money-back guarantee"
+  ],
+  "example": "Hard work does not guarantee success.",
+  "translation": "努力并不保证一定成功。",
+  "note": "guarantee可接that从句，也可表示商品保修或承诺。",
+  "collocationTranslations": [
+    "保证……",
+    "向某人保证某事",
+    "退款保证"
+  ]
+},
+{
+  "word": "guideline",
+  "phonetic": "/ˈɡaɪdlaɪn/",
+  "pos": "n.",
+  "meaning": "指导方针；准则；参考标准",
+  "forms": "guidance n. 指导；guide v./n. 指导；指南",
+  "family": [
+    "guidance n. 指导；guide v./n. 指导；指南"
+  ],
+  "collocations": [
+    "follow guidelines",
+    "safety guidelines",
+    "general guideline"
+  ],
+  "example": "Please follow the safety guidelines.",
+  "translation": "请遵守安全指南。",
+  "note": "guideline通常提供建议或标准，不一定是法律强制规定。",
+  "collocationTranslations": [
+    "遵循指导方针",
+    "安全指南",
+    "一般准则"
+  ]
 }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
