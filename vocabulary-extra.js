@@ -17792,6 +17792,397 @@ const VOCAB_EXTRA = [
     "气体混合物",
     "搅拌混合物"
   ]
+},
+{
+  "word": "narrow",
+  "phonetic": "/ˈnærəʊ/",
+  "pos": "adj./v.",
+  "meaning": "狭窄的；有限的；缩小",
+  "forms": "narrowly adv. 勉强地；narrowness n. 狭窄；narrow-minded adj. 心胸狭窄的",
+  "family": [
+    "narrowly adv. 勉强地；narrowness n. 狭窄；narrow-minded adj. 心胸狭窄的"
+  ],
+  "collocations": [
+    "narrow road",
+    "narrow the gap",
+    "a narrow escape"
+  ],
+  "example": "The two sides tried to narrow their differences.",
+  "translation": "双方试图缩小分歧。",
+  "note": "narrow既可描述宽度，也可表示范围有限或差距缩小。",
+  "collocationTranslations": [
+    "狭窄的道路",
+    "缩小差距",
+    "死里逃生"
+  ]
+},
+{
+  "word": "neglect",
+  "phonetic": "/nɪˈɡlekt/",
+  "pos": "v./n.",
+  "meaning": "忽视；疏于照顾；疏忽",
+  "forms": "neglectful adj. 疏忽的；neglected adj. 被忽视的；neglectfully adv. 疏忽地",
+  "family": [
+    "neglectful adj. 疏忽的；neglected adj. 被忽视的；neglectfully adv. 疏忽地"
+  ],
+  "collocations": [
+    "neglect one's duty",
+    "neglect to do",
+    "child neglect"
+  ],
+  "example": "Do not neglect your health.",
+  "translation": "不要忽视自己的健康。",
+  "note": "neglect可接名词或to do，表示疏于做某事；名词可指疏忽或忽视。",
+  "collocationTranslations": [
+    "玩忽职守",
+    "疏于做某事",
+    "儿童疏忽照料"
+  ]
+},
+{
+  "word": "negotiate",
+  "phonetic": "/nɪˈɡəʊʃieɪt/",
+  "pos": "v.",
+  "meaning": "谈判；协商；顺利通过",
+  "forms": "negotiation n. 谈判；negotiator n. 谈判者；negotiable adj. 可协商的",
+  "family": [
+    "negotiation n. 谈判；negotiator n. 谈判者；negotiable adj. 可协商的"
+  ],
+  "collocations": [
+    "negotiate with",
+    "negotiate a deal",
+    "negotiate terms"
+  ],
+  "example": "The two companies negotiated a new agreement.",
+  "translation": "两家公司协商达成了一项新协议。",
+  "note": "negotiate with sb.表示与某人谈判；negotiate sth.表示协商某事。",
+  "collocationTranslations": [
+    "与……谈判",
+    "协商一项协议",
+    "协商条件"
+  ]
+},
+{
+  "word": "nevertheless",
+  "phonetic": "/ˌnevəðəˈles/",
+  "pos": "adv.",
+  "meaning": "然而；尽管如此",
+  "forms": "never the less（词源拆分记忆）；nonetheless同义",
+  "family": [
+    "never the less（词源拆分记忆）；nonetheless同义"
+  ],
+  "collocations": [
+    "nevertheless important",
+    "but nevertheless",
+    "nevertheless remain"
+  ],
+  "example": "The task was difficult; nevertheless, we completed it.",
+  "translation": "任务很困难，尽管如此，我们还是完成了。",
+  "note": "nevertheless常作连接副词，表示让步转折，语气较正式。",
+  "collocationTranslations": [
+    "仍然重要",
+    "但是尽管如此",
+    "仍然保持"
+  ]
+},
+{
+  "word": "numerous",
+  "phonetic": "/ˈnjuːmərəs/",
+  "pos": "adj.",
+  "meaning": "众多的；许多的",
+  "forms": "numerously adv. 数量众多地；numerousness n. 数量多",
+  "family": [
+    "numerously adv. 数量众多地；numerousness n. 数量多"
+  ],
+  "collocations": [
+    "numerous examples",
+    "numerous reasons",
+    "numerous occasions"
+  ],
+  "example": "The report gives numerous examples.",
+  "translation": "这份报告列举了许多例子。",
+  "note": "numerous修饰可数名词复数，语气较正式。",
+  "collocationTranslations": [
+    "许多例子",
+    "众多原因",
+    "许多场合"
+  ]
+},
+{
+  "word": "perceive",
+  "phonetic": "/pəˈsiːv/",
+  "pos": "v.",
+  "meaning": "察觉；感知；认为；理解",
+  "forms": "perception n. 感知；perceptive adj. 感知敏锐的；perceptibly adv. 可察觉地",
+  "family": [
+    "perception n. 感知；perceptive adj. 感知敏锐的；perceptibly adv. 可察觉地"
+  ],
+  "collocations": [
+    "perceive a change",
+    "be perceived as",
+    "perceive that"
+  ],
+  "example": "People may perceive the same event differently.",
+  "translation": "人们对同一事件的感知可能不同。",
+  "note": "perceive可表示感官察觉，也可表示形成某种看法。",
+  "collocationTranslations": [
+    "察觉变化",
+    "被认为是……",
+    "意识到……"
+  ]
+},
+{
+  "word": "perspective",
+  "phonetic": "/pəˈspektɪv/",
+  "pos": "n.",
+  "meaning": "观点；视角；透视法",
+  "forms": "perspectival adj. 视角的；perspectively adv. 从视角上",
+  "family": [
+    "perspectival adj. 视角的；perspectively adv. 从视角上"
+  ],
+  "collocations": [
+    "from a perspective",
+    "different perspectives",
+    "gain perspective"
+  ],
+  "example": "Try to see the issue from another perspective.",
+  "translation": "试着从另一个角度看待这个问题。",
+  "note": "from one's perspective表示从某人的角度来看。",
+  "collocationTranslations": [
+    "从某个角度",
+    "不同的观点",
+    "获得更全面的认识"
+  ]
+},
+{
+  "word": "priority",
+  "phonetic": "/praɪˈɒrəti/",
+  "pos": "n.",
+  "meaning": "优先事项；优先权；重点",
+  "forms": "prior adj. 先前的；prioritize v. 优先处理；prioritization n. 优先排序",
+  "family": [
+    "prior adj. 先前的；prioritize v. 优先处理；prioritization n. 优先排序"
+  ],
+  "collocations": [
+    "top priority",
+    "give priority to",
+    "set priorities"
+  ],
+  "example": "Safety should be our top priority.",
+  "translation": "安全应当是我们的首要任务。",
+  "note": "priority常与top、high连用；give priority to后接名词或动名词。",
+  "collocationTranslations": [
+    "首要任务",
+    "优先考虑……",
+    "确定优先事项"
+  ]
+},
+{
+  "word": "refer",
+  "phonetic": "/rɪˈfɜː(r)/",
+  "pos": "v.",
+  "meaning": "提及；参考；指的是；提交",
+  "forms": "reference n. 参考；referable adj. 可归因的；referral n. 转介",
+  "family": [
+    "reference n. 参考；referable adj. 可归因的；referral n. 转介"
+  ],
+  "collocations": [
+    "refer to",
+    "refer to a dictionary",
+    "refer sb. to"
+  ],
+  "example": "Please refer to the instructions before starting.",
+  "translation": "开始前请参考说明。",
+  "note": "refer to可表示提及、参考或指代；refer to A as B表示称A为B。",
+  "collocationTranslations": [
+    "提及/参考……",
+    "查阅词典",
+    "把某人转交给……"
+  ]
+},
+{
+  "word": "region",
+  "phonetic": "/ˈriːdʒən/",
+  "pos": "n.",
+  "meaning": "地区；区域；领域",
+  "forms": "regional adj. 地区的；regionally adv. 在地区范围内",
+  "family": [
+    "regional adj. 地区的；regionally adv. 在地区范围内"
+  ],
+  "collocations": [
+    "rural region",
+    "region of the brain",
+    "in this region"
+  ],
+  "example": "The region is famous for its forests.",
+  "translation": "这个地区以森林闻名。",
+  "note": "region可指地理区域，也可指身体或知识领域中的区域。",
+  "collocationTranslations": [
+    "农村地区",
+    "大脑区域",
+    "在这个地区"
+  ]
+},
+{
+  "word": "regulate",
+  "phonetic": "/ˈreɡjuleɪt/",
+  "pos": "v.",
+  "meaning": "调节；管理；控制；制定规则",
+  "forms": "regulation n. 规则；regulatory adj. 监管的；regulator n. 调节器",
+  "family": [
+    "regulation n. 规则；regulatory adj. 监管的；regulator n. 调节器"
+  ],
+  "collocations": [
+    "regulate temperature",
+    "regulate the market",
+    "strictly regulated"
+  ],
+  "example": "The body regulates its temperature automatically.",
+  "translation": "人体会自动调节体温。",
+  "note": "regulate强调通过规则或机制进行调节；regulation可指法规。",
+  "collocationTranslations": [
+    "调节温度",
+    "监管市场",
+    "受到严格监管"
+  ]
+},
+{
+  "word": "reject",
+  "phonetic": "/rɪˈdʒekt/",
+  "pos": "v.",
+  "meaning": "拒绝；驳回；排斥",
+  "forms": "rejection n. 拒绝；rejected adj. 被拒绝的；rejectable adj. 可拒绝的",
+  "family": [
+    "rejection n. 拒绝；rejected adj. 被拒绝的；rejectable adj. 可拒绝的"
+  ],
+  "collocations": [
+    "reject an offer",
+    "reject a proposal",
+    "reject the idea"
+  ],
+  "example": "The committee rejected the proposal.",
+  "translation": "委员会否决了这项提议。",
+  "note": "reject强调明确拒绝或否决；名词rejection。",
+  "collocationTranslations": [
+    "拒绝提议",
+    "否决方案",
+    "不接受这个想法"
+  ]
+},
+{
+  "word": "relevant",
+  "phonetic": "/ˈreləvənt/",
+  "pos": "adj.",
+  "meaning": "相关的；切题的；有意义的",
+  "forms": "relevance n. 相关性；irrelevant adj. 不相关的；relevantly adv. 相关地",
+  "family": [
+    "relevance n. 相关性；irrelevant adj. 不相关的；relevantly adv. 相关地"
+  ],
+  "collocations": [
+    "relevant information",
+    "be relevant to",
+    "highly relevant"
+  ],
+  "example": "Please include only relevant information.",
+  "translation": "请只提供相关信息。",
+  "note": "be relevant to表示与……有关；其反义词为irrelevant。",
+  "collocationTranslations": [
+    "相关信息",
+    "与……有关",
+    "高度相关"
+  ]
+},
+{
+  "word": "rely",
+  "phonetic": "/rɪˈlaɪ/",
+  "pos": "v.",
+  "meaning": "依靠；依赖；信赖",
+  "forms": "reliable adj. 可靠的；reliability n. 可靠性；reliance n. 依赖",
+  "family": [
+    "reliable adj. 可靠的；reliability n. 可靠性；reliance n. 依赖"
+  ],
+  "collocations": [
+    "rely on",
+    "rely on evidence",
+    "rely heavily on"
+  ],
+  "example": "You can rely on her advice.",
+  "translation": "你可以相信她的建议。",
+  "note": "rely on/upon表示依靠或信赖；形容词reliable表示可靠的。",
+  "collocationTranslations": [
+    "依靠……",
+    "依据证据",
+    "高度依赖"
+  ]
+},
+{
+  "word": "reserve",
+  "phonetic": "/rɪˈzɜːv/",
+  "pos": "v./n.",
+  "meaning": "预订；保留；储备；自然保护区",
+  "forms": "reservation n. 预订；reserved adj. 预留的；reservoir n. 水库",
+  "family": [
+    "reservation n. 预订；reserved adj. 预留的；reservoir n. 水库"
+  ],
+  "collocations": [
+    "reserve a seat",
+    "reserve the right",
+    "nature reserve"
+  ],
+  "example": "We reserved a table for six.",
+  "translation": "我们预订了一张六人桌。",
+  "note": "reserve可指预订或保留；reservation也可表示保留意见。",
+  "collocationTranslations": [
+    "预订座位",
+    "保留权利",
+    "自然保护区"
+  ]
+},
+{
+  "word": "resolve",
+  "phonetic": "/rɪˈzɒlv/",
+  "pos": "v./n.",
+  "meaning": "解决；决心；分辨；解析",
+  "forms": "resolution n. 解决；决心；分辨率；resolute adj. 坚决的",
+  "family": [
+    "resolution n. 解决；决心；分辨率；resolute adj. 坚决的"
+  ],
+  "collocations": [
+    "resolve a problem",
+    "resolve to do",
+    "conflict resolution"
+  ],
+  "example": "They worked together to resolve the problem.",
+  "translation": "他们共同努力解决了这个问题。",
+  "note": "resolve to do表示下定决心做某事；resolution也可指屏幕分辨率。",
+  "collocationTranslations": [
+    "解决问题",
+    "决心做某事",
+    "冲突解决"
+  ]
+},
+{
+  "word": "reveal",
+  "phonetic": "/rɪˈviːl/",
+  "pos": "v.",
+  "meaning": "揭示；透露；显示",
+  "forms": "revelation n. 揭示；revealing adj. 揭示真相的；revealed adj. 被揭示的",
+  "family": [
+    "revelation n. 揭示；revealing adj. 揭示真相的；revealed adj. 被揭示的"
+  ],
+  "collocations": [
+    "reveal the truth",
+    "reveal that",
+    "be revealed to"
+  ],
+  "example": "The study revealed an unexpected result.",
+  "translation": "这项研究揭示了一个意想不到的结果。",
+  "note": "reveal可接名词或that从句，强调使原本未知的信息显现。",
+  "collocationTranslations": [
+    "揭示真相",
+    "表明……",
+    "向……揭示"
+  ]
 }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
