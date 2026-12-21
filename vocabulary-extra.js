@@ -16435,6 +16435,466 @@ const VOCAB_EXTRA = [
     "安全指南",
     "一般准则"
   ]
+},
+{
+  "word": "genuine",
+  "phonetic": "/ˈdʒenjuɪn/",
+  "pos": "adj.",
+  "meaning": "真实的；真诚的；真正的",
+  "forms": "genuinely adv. 真诚地；genuineness n. 真实性",
+  "family": [
+    "genuinely adv. 真诚地；genuineness n. 真实性"
+  ],
+  "collocations": [
+    "genuine interest",
+    "genuine leather",
+    "a genuine smile"
+  ],
+  "example": "She showed a genuine interest in the project.",
+  "translation": "她对这个项目表现出了真诚的兴趣。",
+  "note": "genuine强调真实而非伪装，也可表示真正的某种材料。",
+  "collocationTranslations": [
+    "真正的兴趣",
+    "真皮",
+    "真诚的微笑"
+  ]
+},
+{
+  "word": "gesture",
+  "phonetic": "/ˈdʒestʃə(r)/",
+  "pos": "n./v.",
+  "meaning": "手势；姿态；示意",
+  "forms": "gestural adj. 手势的；gesture language 手势语言",
+  "family": [
+    "gestural adj. 手势的；gesture language 手势语言"
+  ],
+  "collocations": [
+    "make a gesture",
+    "a friendly gesture",
+    "gesture towards"
+  ],
+  "example": "He made a gesture to show where to go.",
+  "translation": "他做了个手势指示该往哪里走。",
+  "note": "gesture既可指身体动作，也可指象征性的善意举动。",
+  "collocationTranslations": [
+    "做手势",
+    "友好的表示",
+    "朝……示意"
+  ]
+},
+{
+  "word": "global",
+  "phonetic": "/ˈɡləʊbl/",
+  "pos": "adj.",
+  "meaning": "全球的；整体的；全局的",
+  "forms": "globally adv. 全球地；globalization n. 全球化",
+  "family": [
+    "globally adv. 全球地；globalization n. 全球化"
+  ],
+  "collocations": [
+    "global issue",
+    "global economy",
+    "global warming"
+  ],
+  "example": "Climate change is a global issue.",
+  "translation": "气候变化是一个全球性问题。",
+  "note": "global常用于环境、经济和社会议题。",
+  "collocationTranslations": [
+    "全球性问题",
+    "全球经济",
+    "全球变暖"
+  ]
+},
+{
+  "word": "hardly",
+  "phonetic": "/ˈhɑːdli/",
+  "pos": "adv.",
+  "meaning": "几乎不；几乎没有；刚刚",
+  "forms": "hard adj./adv. 努力的；hardness n. 硬度",
+  "family": [
+    "hard adj./adv. 努力的；hardness n. 硬度"
+  ],
+  "collocations": [
+    "hardly ever",
+    "hardly any",
+    "can hardly wait"
+  ],
+  "example": "There was hardly any food left.",
+  "translation": "几乎没有剩下食物。",
+  "note": "hardly是否定意义副词，不能与not重复使用；hardly...when表示一……就……。",
+  "collocationTranslations": [
+    "几乎从不",
+    "几乎没有",
+    "迫不及待"
+  ]
+},
+{
+  "word": "highlight",
+  "phonetic": "/ˈhaɪlaɪt/",
+  "pos": "v./n.",
+  "meaning": "突出；强调；亮点；最精彩部分",
+  "forms": "highlighted adj. 突出的；highlighting n. 强调",
+  "family": [
+    "highlighted adj. 突出的；highlighting n. 强调"
+  ],
+  "collocations": [
+    "highlight the difference",
+    "key highlight",
+    "highlight a problem"
+  ],
+  "example": "The report highlights the need for better training.",
+  "translation": "报告强调了改进培训的必要性。",
+  "note": "highlight可作动词强调重点，也可作名词表示亮点。",
+  "collocationTranslations": [
+    "突出差异",
+    "关键亮点",
+    "强调一个问题"
+  ]
+},
+{
+  "word": "honor",
+  "phonetic": "/ˈɒnə(r)/",
+  "pos": "n./v.",
+  "meaning": "荣誉；尊敬；给予荣誉",
+  "forms": "honorable adj. 可敬的；honorary adj. 名誉的；honored adj. 荣幸的",
+  "family": [
+    "honorable adj. 可敬的；honorary adj. 名誉的；honored adj. 荣幸的"
+  ],
+  "collocations": [
+    "in honor of",
+    "have the honor to",
+    "honor a promise"
+  ],
+  "example": "The event was held in honor of the volunteers.",
+  "translation": "这场活动是为了向志愿者致敬而举办的。",
+  "note": "honor既可指荣誉，也可作动词表示履行承诺或尊重。",
+  "collocationTranslations": [
+    "为了纪念/向……致敬",
+    "有幸做某事",
+    "履行承诺"
+  ]
+},
+{
+  "word": "household",
+  "phonetic": "/ˈhaʊshəʊld/",
+  "pos": "n./adj.",
+  "meaning": "家庭；一家人；家庭的",
+  "forms": "household name 家喻户晓的人/事物；householder n. 户主",
+  "family": [
+    "household name 家喻户晓的人/事物；householder n. 户主"
+  ],
+  "collocations": [
+    "household chores",
+    "household income",
+    "household goods"
+  ],
+  "example": "Everyone should share household chores.",
+  "translation": "每个人都应该分担家务。",
+  "note": "household强调共同生活的家庭成员或家庭相关事务。",
+  "collocationTranslations": [
+    "家务",
+    "家庭收入",
+    "家庭用品"
+  ]
+},
+{
+  "word": "humanity",
+  "phonetic": "/hjuːˈmænəti/",
+  "pos": "n.",
+  "meaning": "人类；人性；人道",
+  "forms": "human adj./n. 人的；humanitarian adj./n. 人道主义的/者",
+  "family": [
+    "human adj./n. 人的；humanitarian adj./n. 人道主义的/者"
+  ],
+  "collocations": [
+    "the future of humanity",
+    "show humanity",
+    "humanity and nature"
+  ],
+  "example": "Science should serve humanity.",
+  "translation": "科学应当服务于人类。",
+  "note": "humanity可表示全人类，也可表示仁爱、人性。",
+  "collocationTranslations": [
+    "人类的未来",
+    "表现出人道精神",
+    "人类与自然"
+  ]
+},
+{
+  "word": "hypothesis",
+  "phonetic": "/haɪˈpɒθəsɪs/",
+  "pos": "n.",
+  "meaning": "假设；假说",
+  "forms": "hypotheses n. 复数；hypothetical adj. 假设的",
+  "family": [
+    "hypotheses n. 复数；hypothetical adj. 假设的"
+  ],
+  "collocations": [
+    "form a hypothesis",
+    "test a hypothesis",
+    "working hypothesis"
+  ],
+  "example": "The experiment was designed to test the hypothesis.",
+  "translation": "这项实验旨在检验这一假设。",
+  "note": "hypothesis复数为hypotheses；科学假说需要通过证据检验。",
+  "collocationTranslations": [
+    "提出假设",
+    "检验假说",
+    "工作假说"
+  ]
+},
+{
+  "word": "identify",
+  "phonetic": "/aɪˈdentɪfaɪ/",
+  "pos": "v.",
+  "meaning": "识别；确认；确定；认出",
+  "forms": "identification n. 识别；identity n. 身份；identifiable adj. 可识别的",
+  "family": [
+    "identification n. 识别；identity n. 身份；identifiable adj. 可识别的"
+  ],
+  "collocations": [
+    "identify the cause",
+    "identify with",
+    "identify a person"
+  ],
+  "example": "The police identified the source of the problem.",
+  "translation": "警方查明了问题的根源。",
+  "note": "identify A as B表示确认A是B；identify with表示认同。",
+  "collocationTranslations": [
+    "找出原因",
+    "认同……",
+    "确认某人的身份"
+  ]
+},
+{
+  "word": "identity",
+  "phonetic": "/aɪˈdentəti/",
+  "pos": "n.",
+  "meaning": "身份；特征；同一性",
+  "forms": "identify v. 识别；identical adj. 完全相同的；identification n. 身份确认",
+  "family": [
+    "identify v. 识别；identical adj. 完全相同的；identification n. 身份确认"
+  ],
+  "collocations": [
+    "identity card",
+    "cultural identity",
+    "confirm one's identity"
+  ],
+  "example": "You need an identity card to enter the building.",
+  "translation": "你需要身份证才能进入这栋大楼。",
+  "note": "identity可指个人身份、文化认同或数学中的恒等关系。",
+  "collocationTranslations": [
+    "身份证",
+    "文化认同",
+    "确认身份"
+  ]
+},
+{
+  "word": "ignore",
+  "phonetic": "/ɪɡˈnɔː(r)/",
+  "pos": "v.",
+  "meaning": "忽视；不理会；不予理睬",
+  "forms": "ignorance n. 无知；ignorant adj. 无知的；ignored adj. 被忽视的",
+  "family": [
+    "ignorance n. 无知；ignorant adj. 无知的；ignored adj. 被忽视的"
+  ],
+  "collocations": [
+    "ignore the warning",
+    "ignore a fact",
+    "be ignored"
+  ],
+  "example": "We should not ignore the evidence.",
+  "translation": "我们不应该忽视证据。",
+  "note": "ignore强调有意不理会；ignorant表示不了解，不等同于ignore。",
+  "collocationTranslations": [
+    "忽视警告",
+    "忽略事实",
+    "被忽视"
+  ]
+},
+{
+  "word": "illustrate",
+  "phonetic": "/ˈɪləstreɪt/",
+  "pos": "v.",
+  "meaning": "说明；阐明；举例说明；加插图",
+  "forms": "illustration n. 说明；插图；illustrative adj. 说明性的",
+  "family": [
+    "illustration n. 说明；插图；illustrative adj. 说明性的"
+  ],
+  "collocations": [
+    "illustrate a point",
+    "illustrate with examples",
+    "be illustrated by"
+  ],
+  "example": "The teacher used a diagram to illustrate the process.",
+  "translation": "老师用示意图说明了这一过程。",
+  "note": "illustrate可通过例子、图表或插图使观点更清楚。",
+  "collocationTranslations": [
+    "说明一个观点",
+    "用例子说明",
+    "由……说明"
+  ]
+},
+{
+  "word": "imagination",
+  "phonetic": "/ɪˌmædʒɪˈneɪʃn/",
+  "pos": "n.",
+  "meaning": "想象力；想象",
+  "forms": "imagine v. 想象；imaginative adj. 富有想象力的；imaginary adj. 想象中的",
+  "family": [
+    "imagine v. 想象；imaginative adj. 富有想象力的；imaginary adj. 想象中的"
+  ],
+  "collocations": [
+    "use one's imagination",
+    "beyond imagination",
+    "have a vivid imagination"
+  ],
+  "example": "Stories can develop children's imagination.",
+  "translation": "故事能够培养孩子的想象力。",
+  "note": "imagination是想象能力；imaginary表示并非真实存在的。",
+  "collocationTranslations": [
+    "发挥想象力",
+    "难以想象",
+    "有丰富的想象力"
+  ]
+},
+{
+  "word": "immediate",
+  "phonetic": "/ɪˈmiːdiət/",
+  "pos": "adj.",
+  "meaning": "立即的；当前的；直接的",
+  "forms": "immediately adv. 立即；immediacy n. 即时性",
+  "family": [
+    "immediately adv. 立即；immediacy n. 即时性"
+  ],
+  "collocations": [
+    "immediate action",
+    "immediate effect",
+    "immediate family"
+  ],
+  "example": "The problem requires immediate attention.",
+  "translation": "这个问题需要立即处理。",
+  "note": "immediate可表示时间上的立即，也可表示关系上的直接。",
+  "collocationTranslations": [
+    "立即采取行动",
+    "立竿见影的效果",
+    "直系亲属"
+  ]
+},
+{
+  "word": "impact",
+  "phonetic": "/ˈɪmpækt/",
+  "pos": "n./v.",
+  "meaning": "影响；冲击；产生影响",
+  "forms": "impactful adj. 有影响力的；impacted adj. 受影响的",
+  "family": [
+    "impactful adj. 有影响力的；impacted adj. 受影响的"
+  ],
+  "collocations": [
+    "have an impact on",
+    "major impact",
+    "impact on the environment"
+  ],
+  "example": "Technology has a major impact on education.",
+  "translation": "技术对教育产生了重大影响。",
+  "note": "名词常用have an impact on；动词impact on也可表示影响。",
+  "collocationTranslations": [
+    "对……有影响",
+    "重大影响",
+    "对环境产生影响"
+  ]
+},
+{
+  "word": "implement",
+  "phonetic": "/ˈɪmplɪment/",
+  "pos": "v./n.",
+  "meaning": "实施；执行；工具；器具",
+  "forms": "implementation n. 实施；implementer n. 执行者；implemented adj. 已实施的",
+  "family": [
+    "implementation n. 实施；implementer n. 执行者；implemented adj. 已实施的"
+  ],
+  "collocations": [
+    "implement a plan",
+    "implement a policy",
+    "effective implementation"
+  ],
+  "example": "The school will implement a new learning plan.",
+  "translation": "学校将实施一项新的学习计划。",
+  "note": "implement作动词表示实施；作名词时表示工具或器具。",
+  "collocationTranslations": [
+    "实施计划",
+    "执行政策",
+    "有效实施"
+  ]
+},
+{
+  "word": "imply",
+  "phonetic": "/ɪmˈplaɪ/",
+  "pos": "v.",
+  "meaning": "暗示；意味着；含有……的意思",
+  "forms": "implication n. 含义；暗示；implied adj. 暗含的；implicit adj. 含蓄的",
+  "family": [
+    "implication n. 含义；暗示；implied adj. 暗含的；implicit adj. 含蓄的"
+  ],
+  "collocations": [
+    "imply that",
+    "strongly imply",
+    "what does it imply"
+  ],
+  "example": "His silence seemed to imply agreement.",
+  "translation": "他的沉默似乎意味着同意。",
+  "note": "imply表示暗示，infer表示听者或读者推断，二者方向不同。",
+  "collocationTranslations": [
+    "暗示……",
+    "强烈暗示",
+    "这意味着什么"
+  ]
+},
+{
+  "word": "income",
+  "phonetic": "/ˈɪnkʌm/",
+  "pos": "n.",
+  "meaning": "收入；所得",
+  "forms": "income tax 所得税；income-producing adj. 产生收入的",
+  "family": [
+    "income tax 所得税；income-producing adj. 产生收入的"
+  ],
+  "collocations": [
+    "annual income",
+    "household income",
+    "income from work"
+  ],
+  "example": "Her annual income is enough to support the family.",
+  "translation": "她的年收入足以养家。",
+  "note": "income通常作不可数名词；区分income（收入）与outcome（结果）。",
+  "collocationTranslations": [
+    "年收入",
+    "家庭收入",
+    "工作所得"
+  ]
+},
+{
+  "word": "indeed",
+  "phonetic": "/ɪnˈdiːd/",
+  "pos": "adv.",
+  "meaning": "确实；实际上；甚至",
+  "forms": "indeed强调副词；indeed so 确实如此",
+  "family": [
+    "indeed强调副词；indeed so 确实如此"
+  ],
+  "collocations": [
+    "very indeed",
+    "indeed a challenge",
+    "yes, indeed"
+  ],
+  "example": "The task is difficult, indeed almost impossible.",
+  "translation": "这项任务很困难，甚至几乎不可能完成。",
+  "note": "indeed可加强语气，也可用于补充或确认前述内容。",
+  "collocationTranslations": [
+    "确实非常……",
+    "确实是一项挑战",
+    "是的，确实如此"
+  ]
 }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
