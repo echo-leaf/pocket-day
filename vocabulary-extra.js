@@ -582,9 +582,9 @@ const VOCAB_EXTRA = [
     "translation": "信任在团队合作中起着核心作用。",
     "note": "central to表示对……至关重要；英式centre与美式center拼写不同。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "核心作用",
+      "中心思想",
+      "在伦敦市中心"
     ]
   },
   {
@@ -606,9 +606,9 @@ const VOCAB_EXTRA = [
     "translation": "本世纪科技发展迅速。",
     "note": "the 21st century指2001—2100年；世纪序数与年份计算要注意边界。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "在21世纪",
+      "世纪之交",
+      "几个世纪以前"
     ]
   },
   {
@@ -631,9 +631,9 @@ const VOCAB_EXTRA = [
     "translation": "我确信他会来。",
     "note": "be certain of/about sth；be certain that接从句；a certain表示某个或一定数量的。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "确信……",
+      "确保；弄清楚",
+      "一定数量的……"
     ]
   },
   {
@@ -655,9 +655,9 @@ const VOCAB_EXTRA = [
     "translation": "学习一门新语言可能很有挑战性。",
     "note": "challenge作动词可表示质疑观点；challenging常表示困难但有价值。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "面临挑战",
+      "迎接挑战",
+      "向某人挑战做某事"
     ]
   },
   {
@@ -679,9 +679,9 @@ const VOCAB_EXTRA = [
     "translation": "成功的可能性很大。",
     "note": "chance of doing或chance to do；by chance表示偶然。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "有机会做某事",
+      "偶然；碰巧",
+      "冒险；碰运气"
     ]
   },
   {
@@ -704,9 +704,9 @@ const VOCAB_EXTRA = [
     "translation": "一个小习惯也能改变你的生活。",
     "note": "change into表示变成；change A for B表示用B替换A。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "改变主意",
+      "作出改变",
+      "变成；换成"
     ]
   },
   {
@@ -729,9 +729,9 @@ const VOCAB_EXTRA = [
     "translation": "主人公从自己的错误中吸取教训。",
     "note": "character可指文学人物、人的性格或文字字符；characteristic强调具体特征。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "主要人物",
+      "对……造成损害",
+      "处理；应对"
     ]
   },
   {
@@ -753,9 +753,9 @@ const VOCAB_EXTRA = [
     "translation": "暴风雨给这个村庄造成了严重损失。",
     "note": "damage通常指损害程度，不一定完全毁坏；damage to sth.表示对某物的损害。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对……造成损害",
+      "严重损坏",
+      "财产损失"
     ]
   },
   {
@@ -777,9 +777,9 @@ const VOCAB_EXTRA = [
     "translation": "我们必须学会如何应对压力。",
     "note": "deal with表示处理或应对；a great deal of修饰不可数名词。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "处理；应对",
+      "与……打交道",
+      "达成交易"
     ]
   },
   {
@@ -803,8 +803,8 @@ const VOCAB_EXTRA = [
     "note": "make a decision to do sth.表示决定做某事；decide to do sth.是常见动词结构。",
     "collocationTranslations": [
       "作出决定",
-      "",
-      ""
+      "下定决心",
+      "重要决定"
     ]
   },
   {
@@ -827,9 +827,9 @@ const VOCAB_EXTRA = [
     "translation": "阅读能让我们对世界有更深入的理解。",
     "note": "deep可指具体深度或抽象程度；deeply多用于情感、影响等抽象意义。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "深水",
+      "深入思考",
+      "深深地影响"
     ]
   },
   {
@@ -851,9 +851,9 @@ const VOCAB_EXTRA = [
     "translation": "这两个想法在某种程度上相似。",
     "note": "degree可表示温度或角度单位，也可表示程度和学位；to some degree意为在某种程度上。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "在某种程度上",
+      "获得学位",
+      "摄氏度"
     ]
   },
   {
@@ -875,9 +875,9 @@ const VOCAB_EXTRA = [
     "translation": "这份工作需要耐心和周密的计划。",
     "note": "demand作动词可接名词、to do或that从句；demand that从句常用(should) do。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "要求……",
+      "需求量",
+      "对……有很大需求"
     ]
   },
   {
@@ -900,9 +900,9 @@ const VOCAB_EXTRA = [
     "translation": "成功往往取决于你有多努力。",
     "note": "depend on后接名词、代词或疑问词引导的从句；It depends.表示视情况而定。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "依靠；取决于",
+      "依赖某人",
+      "视情况而定"
     ]
   },
   {
@@ -924,9 +924,9 @@ const VOCAB_EXTRA = [
     "translation": "你能描述一下发生了什么吗？",
     "note": "describe不能直接接双宾语；describe A as B表示把A描述为B。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "把……描述为……",
+      "描述经历",
+      "详细描述"
     ]
   },
   {
@@ -948,9 +948,9 @@ const VOCAB_EXTRA = [
     "translation": "这门课程旨在帮助学生提高写作能力。",
     "note": "be designed to do表示目的是做某事；design作名词可指设计方案或图案。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "设计一个系统",
+      "专为……设计",
+      "设计方案"
     ]
   },
   {
@@ -973,9 +973,9 @@ const VOCAB_EXTRA = [
     "translation": "她很小的时候就对科学产生了兴趣。",
     "note": "develop既可表示逐步发展，也可表示培养能力、习惯或兴趣。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "养成习惯",
+      "发展技能",
+      "开发新产品"
     ]
   },
   {
@@ -998,9 +998,9 @@ const VOCAB_EXTRA = [
     "translation": "小小的行动也能产生很大的影响。",
     "note": "difference between A and B表示A与B之间的差异；be different from表示与……不同。",
     "collocationTranslations": [
-      "",
-      "",
-      "与……不同"
+      "产生影响；有作用",
+      "区分A和B",
+      "显著差异"
     ]
   },
   {
@@ -1022,9 +1022,9 @@ const VOCAB_EXTRA = [
     "translation": "我理解这个句子有困难。",
     "note": "have difficulty (in) doing sth.表示做某事有困难；difficulty作不可数名词时常用单数。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "做某事有困难",
+      "难以理解",
+      "处境困难"
     ]
   },
   {
@@ -1047,9 +1047,9 @@ const VOCAB_EXTRA = [
     "translation": "这个标志指向车站的方向。",
     "note": "directions常用复数表示路线说明或操作指示；direction也可表示发展方向。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "朝……方向",
+      "给出指导",
+      "使用说明"
     ]
   },
   {
@@ -1071,9 +1071,9 @@ const VOCAB_EXTRA = [
     "translation": "科学家发现了一种储存能量的新方法。",
     "note": "discover强调发现原本存在但尚未被认识的事物；invent强调发明创造。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "发现一个新物种",
+      "发现真相",
+      "发现问题"
     ]
   },
   {
@@ -1095,9 +1095,9 @@ const VOCAB_EXTRA = [
     "translation": "我们需要在作出决定前讨论这个计划。",
     "note": "discuss是及物动词，后面直接接讨论的内容，不说discuss about sth.。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "讨论一个问题",
+      "与某人讨论",
+      "讨论这个话题"
     ]
   },
   {
@@ -1119,9 +1119,9 @@ const VOCAB_EXTRA = [
     "translation": "经常锻炼可以降低患心脏病的风险。",
     "note": "disease通常指具体疾病或病理状态；注意与表示不适的illness在语境上的区别。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "心脏病",
+      "传染病",
+      "疾病预防"
     ]
   },
   {
@@ -1143,9 +1143,9 @@ const VOCAB_EXTRA = [
     "translation": "我们能看见远处的群山。",
     "note": "in the distance表示在远处；at a distance表示隔开一段距离。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "隔一段距离",
+      "与……保持距离",
+      "远距离教育"
     ]
   },
   {
@@ -1167,9 +1167,9 @@ const VOCAB_EXTRA = [
     "translation": "老师把全班分成了四个小组。",
     "note": "divide A into B表示把A分成B；数学中divide A by B表示A除以B。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "把……分成……",
+      "平均分配",
+      "除以"
     ]
   },
   {
@@ -1191,9 +1191,9 @@ const VOCAB_EXTRA = [
     "translation": "去年游客数量翻了一倍。",
     "note": "double作动词表示变成两倍；double the number表示使数量加倍。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "使数量翻倍",
+      "双倍价格",
+      "双重标准"
     ]
   },
   {
@@ -1215,9 +1215,9 @@ const VOCAB_EXTRA = [
     "translation": "毫无疑问，练习能够提升表现。",
     "note": "There is no doubt that...表示毫无疑问；在否定句中常用doubt that，在肯定句中常用doubt whether/if。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "毫无疑问",
+      "怀疑某事",
+      "对……表示怀疑"
     ]
   },
   {
@@ -1240,9 +1240,9 @@ const VOCAB_EXTRA = [
     "translation": "学校应该教育学生独立思考。",
     "note": "educate强调教育和培养；education为不可数名词，表示教育这一过程或领域。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "向某人普及……知识",
+      "接受教育",
+      "教育下一代"
     ]
   },
   {
@@ -1265,9 +1265,9 @@ const VOCAB_EXTRA = [
     "translation": "睡眠不足会对记忆产生负面影响。",
     "note": "effect通常作名词；affect通常作动词，表示影响。have an effect on表示对……有影响。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "对……产生影响",
+      "产生效果",
+      "副作用"
     ]
   },
   {
@@ -1289,9 +1289,9 @@ const VOCAB_EXTRA = [
     "translation": "学习一门语言需要时间和努力。",
     "note": "make an effort to do sth.表示努力做某事；effort既可指努力行为，也可指努力成果。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "作出努力",
+      "尽最大努力",
+      "共同努力"
     ]
   },
   {
@@ -1313,9 +1313,9 @@ const VOCAB_EXTRA = [
     "translation": "我的姐姐在医院工作。",
     "note": "elder常用于家庭成员关系，通常不与than连用；表示年龄比较常用older than。",
     "collocationTranslations": [
-      "",
-      "",
-      ""
+      "哥哥/姐姐",
+      "年长的家庭成员",
+      "尊敬长者"
     ]
   },
   {
