@@ -3141,8 +3141,7 @@ const VOCAB_EXTRA = [
     "note": "objective作名词表示目标；作形容词表示客观的。",
     "collocationTranslations": [
       "实现目标",
-      "客观证据",
-      ""
+      "客观证据"
     ]
   },
   {
@@ -3163,8 +3162,7 @@ const VOCAB_EXTRA = [
     "note": "observe a rule表示遵守规则；observe sb. doing表示观察某人正在做。",
     "collocationTranslations": [
       "仔细观察",
-      "遵守规则",
-      ""
+      "遵守规则"
     ]
   },
   {
@@ -3185,8 +3183,7 @@ const VOCAB_EXTRA = [
     "note": "obtain较正式，强调经过努力或程序获得。",
     "collocationTranslations": [
       "获得许可",
-      "获取信息",
-      ""
+      "获取信息"
     ]
   },
   {
@@ -3207,8 +3204,7 @@ const VOCAB_EXTRA = [
     "note": "常用It is obvious that...；obvious不等于certain。",
     "collocationTranslations": [
       "显然……",
-      "明显的原因",
-      ""
+      "明显的原因"
     ]
   },
   {
@@ -3229,8 +3225,7 @@ const VOCAB_EXTRA = [
     "note": "on occasion表示有时；on this occasion表示在这一次。",
     "collocationTranslations": [
       "在这次场合",
-      "特殊场合",
-      ""
+      "特殊场合"
     ]
   },
   {
@@ -3251,8 +3246,7 @@ const VOCAB_EXTRA = [
     "note": "be occupied with sth.表示忙于某事；occupation也表示职业。",
     "collocationTranslations": [
       "占据空间",
-      "忙于……",
-      ""
+      "忙于……"
     ]
   },
   {
@@ -3273,8 +3267,7 @@ const VOCAB_EXTRA = [
     "note": "sth. occur to sb.表示某人突然想到某事。",
     "collocationTranslations": [
       "某人突然想到",
-      "频繁发生",
-      ""
+      "频繁发生"
     ]
   },
   {
@@ -3295,8 +3288,7 @@ const VOCAB_EXTRA = [
     "note": "official可作形容词或名词；officially表示官方地。",
     "collocationTranslations": [
       "官方网站",
-      "官方公告",
-      ""
+      "官方公告"
     ]
   },
   {
@@ -3317,8 +3309,7 @@ const VOCAB_EXTRA = [
     "note": "operate on sb.表示给某人做手术。",
     "collocationTranslations": [
       "操作机器",
-      "给病人做手术",
-      ""
+      "给病人做手术"
     ]
   },
   {
@@ -3339,8 +3330,7 @@ const VOCAB_EXTRA = [
     "note": "in operation表示在运行；operation还可表示外科手术。",
     "collocationTranslations": [
       "运转中；实施中",
-      "实施手术；开展行动",
-      ""
+      "实施手术；开展行动"
     ]
   },
   {
@@ -3361,8 +3351,7 @@ const VOCAB_EXTRA = [
     "note": "常用an opportunity to do sth.。",
     "collocationTranslations": [
       "做某事的机会",
-      "抓住机会",
-      ""
+      "抓住机会"
     ]
   },
   {
@@ -3383,8 +3372,7 @@ const VOCAB_EXTRA = [
     "note": "oppose是及物动词；be opposed to中的to是介词，后接名词或doing。",
     "collocationTranslations": [
       "反对一项计划",
-      "反对……",
-      ""
+      "反对……"
     ]
   },
   {
@@ -3407,8 +3395,7 @@ const VOCAB_EXTRA = [
     "collocationTranslations": [
       "相反的方向",
       "……的反面",
-      "在车站对面",
-      ""
+      "在车站对面"
     ]
   },
   {
@@ -3429,8 +3416,7 @@ const VOCAB_EXTRA = [
     "note": "ordinary强调普通；normal强调符合常态或标准。",
     "collocationTranslations": [
       "普通人",
-      "平凡的生活",
-      ""
+      "平凡的生活"
     ]
   },
   {
@@ -3451,8 +3437,7 @@ const VOCAB_EXTRA = [
     "note": "organize为美式拼写；英式常写organise。",
     "collocationTranslations": [
       "组织一场活动",
-      "整理信息",
-      ""
+      "整理信息"
     ]
   },
   {
@@ -3473,8 +3458,7 @@ const VOCAB_EXTRA = [
     "note": "organization可指机构，也可指组织安排过程。",
     "collocationTranslations": [
       "国际组织",
-      "非营利组织",
-      ""
+      "非营利组织"
     ]
   },
   {
@@ -3495,8 +3479,7 @@ const VOCAB_EXTRA = [
     "note": "origin强调来源或起点；original强调最初的或原创的。",
     "collocationTranslations": [
       "……的起源",
-      "原产国；来源国",
-      ""
+      "原产国；来源国"
     ]
   },
   {
@@ -3517,8 +3500,7 @@ const VOCAB_EXTRA = [
     "note": "original可指原作、原创作品或最初版本。",
     "collocationTranslations": [
       "原创想法",
-      "原始版本",
-      ""
+      "原始版本"
     ]
   },
   {
@@ -3539,8 +3521,7 @@ const VOCAB_EXTRA = [
     "note": "otherwise常表示否则，连接前后因果关系。",
     "collocationTranslations": [
       "或其他情况",
-      "除非另有说明",
-      ""
+      "除非另有说明"
     ]
   },
   {
@@ -3561,8 +3542,7 @@ const VOCAB_EXTRA = [
     "note": "outcome强调最终结果；output通常指产出或输出量。",
     "collocationTranslations": [
       "可能的结果",
-      "学习成果",
-      ""
+      "学习成果"
     ]
   },
   {
@@ -3583,8 +3563,7 @@ const VOCAB_EXTRA = [
     "note": "outline作动词表示概述或列出轮廓。",
     "collocationTranslations": [
       "概述一项计划",
-      "文章提纲",
-      ""
+      "文章提纲"
     ]
   },
   {
@@ -3605,8 +3584,7 @@ const VOCAB_EXTRA = [
     "note": "不规则变化：overcome—overcame—overcome。",
     "collocationTranslations": [
       "克服困难",
-      "战胜恐惧",
-      ""
+      "战胜恐惧"
     ]
   },
   {
@@ -3627,8 +3605,7 @@ const VOCAB_EXTRA = [
     "note": "overlook既可表示忽视，也可表示从高处俯瞰。",
     "collocationTranslations": [
       "忽视一个错误",
-      "俯瞰大海",
-      ""
+      "俯瞰大海"
     ]
   },
   {
