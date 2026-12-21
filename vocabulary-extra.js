@@ -9470,6 +9470,630 @@ const VOCAB_EXTRA = [
     "example": "My answer is similar to yours.",
     "translation": "我的答案和你的相似。",
     "note": "similar to表示与……相似；similarity表示相似之处。"
+  },
+  {
+    "word": "task",
+    "phonetic": "/tɑːsk/",
+    "pos": "n./v.",
+    "meaning": "任务；工作；交给任务",
+    "forms": "task-based adj. 任务型的；tasking n. 任务分配",
+    "family": [
+      "task-based adj. 任务型的",
+      "tasking n. 任务分配"
+    ],
+    "collocations": [
+      "complete a task",
+      "a difficult task",
+      "task sb. with"
+    ],
+    "collocationTranslations": [
+      "完成任务",
+      "艰巨的任务",
+      "委派某人做……"
+    ],
+    "example": "We must complete the task before Friday.",
+    "translation": "我们必须在星期五前完成任务。",
+    "note": "task作名词表示任务；task sb. with sth.表示给某人分配某项任务。"
+  },
+  {
+    "word": "taste",
+    "phonetic": "/teɪst/",
+    "pos": "n./v.",
+    "meaning": "味道；品尝；品味；尝起来",
+    "forms": "tasty adj. 美味的；tasteful adj. 有品位的；tasteless adj. 无味的/不得体的",
+    "family": [
+      "tasty adj. 美味的",
+      "tasteful adj. 有品位的",
+      "tasteless adj. 无味的/不得体的"
+    ],
+    "collocations": [
+      "taste good",
+      "have a taste for",
+      "a taste of"
+    ],
+    "collocationTranslations": [
+      "尝起来很好",
+      "喜欢；对……有兴趣",
+      "尝一尝；体验一下"
+    ],
+    "example": "The soup tastes delicious.",
+    "translation": "这汤尝起来很美味。",
+    "note": "taste作系动词时后接形容词；taste good表示尝起来味道好。"
+  },
+  {
+    "word": "teach",
+    "phonetic": "/tiːtʃ/",
+    "pos": "v.",
+    "meaning": "教；讲授；教导",
+    "forms": "teacher n. 教师；teaching n. 教学；taught 过去式/过去分词",
+    "family": [
+      "teacher n. 教师",
+      "teaching n. 教学",
+      "taught 过去式/过去分词"
+    ],
+    "collocations": [
+      "teach sb. to do",
+      "teach English",
+      "teach a lesson"
+    ],
+    "collocationTranslations": [
+      "教某人做某事",
+      "教英语",
+      "给某人一个教训；上课"
+    ],
+    "example": "My father taught me to ride a bike.",
+    "translation": "我父亲教我骑自行车。",
+    "note": "teach sb. to do表示教某人做某事；过去式和过去分词均为taught。"
+  },
+  {
+    "word": "technology",
+    "phonetic": "/tekˈnɒlədʒi/",
+    "pos": "n.",
+    "meaning": "技术；科技；工艺",
+    "forms": "technological adj. 技术的；technologically adv. 技术上；technologist n. 技术专家",
+    "family": [
+      "technological adj. 技术的",
+      "technologically adv. 技术上",
+      "technologist n. 技术专家"
+    ],
+    "collocations": [
+      "modern technology",
+      "information technology",
+      "technological progress"
+    ],
+    "collocationTranslations": [
+      "现代科技",
+      "信息技术",
+      "技术进步"
+    ],
+    "example": "Technology has changed the way we communicate.",
+    "translation": "科技改变了我们的交流方式。",
+    "note": "technology通常不可数；information technology常缩写为IT。"
+  },
+  {
+    "word": "temporary",
+    "phonetic": "/ˈtemprəri/",
+    "pos": "adj.",
+    "meaning": "暂时的；临时的",
+    "forms": "temporarily adv. 暂时地；temporary worker n. 临时工；temporariness n. 暂时性",
+    "family": [
+      "temporarily adv. 暂时地",
+      "temporary worker n. 临时工",
+      "temporariness n. 暂时性"
+    ],
+    "collocations": [
+      "temporary job",
+      "temporary solution",
+      "temporarily closed"
+    ],
+    "collocationTranslations": [
+      "临时工作",
+      "临时解决办法",
+      "暂时关闭"
+    ],
+    "example": "This is only a temporary solution.",
+    "translation": "这只是一个临时解决办法。",
+    "note": "temporary与permanent相对，表示暂时的而非永久的。"
+  },
+  {
+    "word": "tend",
+    "phonetic": "/tend/",
+    "pos": "v.",
+    "meaning": "往往会；倾向于；照料",
+    "forms": "tendency n. 趋势；tendentious adj. 有倾向性的；tending n. 照料",
+    "family": [
+      "tendency n. 趋势",
+      "tendentious adj. 有倾向性的",
+      "tending n. 照料"
+    ],
+    "collocations": [
+      "tend to do",
+      "have a tendency to",
+      "tend a garden"
+    ],
+    "collocationTranslations": [
+      "往往会做某事",
+      "有……的倾向",
+      "照料花园"
+    ],
+    "example": "People tend to learn from mistakes.",
+    "translation": "人们往往会从错误中学习。",
+    "note": "tend to do表示往往会或倾向于做某事；tendency是名词。"
+  },
+  {
+    "word": "term",
+    "phonetic": "/tɜːm/",
+    "pos": "n./v.",
+    "meaning": "术语；学期；期限；把……称为",
+    "forms": "terminal adj./n. 末端的；终点；terminology n. 术语；termly adv. 每学期",
+    "family": [
+      "terminal adj./n. 末端的",
+      "终点",
+      "terminology n. 术语"
+    ],
+    "collocations": [
+      "in terms of",
+      "school term",
+      "long-term plan"
+    ],
+    "collocationTranslations": [
+      "就……而言；从……角度",
+      "学期",
+      "长期计划"
+    ],
+    "example": "The school term begins in September.",
+    "translation": "学校学期在九月开始。",
+    "note": "in terms of表示就……而言；term也可指专业术语或合同期限。"
+  },
+  {
+    "word": "theory",
+    "phonetic": "/ˈθɪəri/",
+    "pos": "n.",
+    "meaning": "理论；学说；推测",
+    "forms": "theoretical adj. 理论的；theoretically adv. 理论上；theorist n. 理论家",
+    "family": [
+      "theoretical adj. 理论的",
+      "theoretically adv. 理论上",
+      "theorist n. 理论家"
+    ],
+    "collocations": [
+      "in theory",
+      "theory and practice",
+      "scientific theory"
+    ],
+    "collocationTranslations": [
+      "理论上",
+      "理论与实践",
+      "科学理论"
+    ],
+    "example": "In theory, the plan should work.",
+    "translation": "理论上，这个计划应该可行。",
+    "note": "theory与practice相对；in theory表示理论上。"
+  },
+  {
+    "word": "therefore",
+    "phonetic": "/ˈðeəfɔː(r)/",
+    "pos": "adv.",
+    "meaning": "因此；所以",
+    "forms": "therefore adv. 因此；thereby adv. 从而；therein adv. 在其中",
+    "family": [
+      "therefore adv. 因此",
+      "thereby adv. 从而",
+      "therein adv. 在其中"
+    ],
+    "collocations": [
+      "and therefore",
+      "therefore, ...",
+      "therefore necessary"
+    ],
+    "collocationTranslations": [
+      "并且因此",
+      "因此……",
+      "因此有必要"
+    ],
+    "example": "It was raining; therefore, we stayed inside.",
+    "translation": "当时正在下雨，因此我们待在室内。",
+    "note": "therefore是连接副词，连接两个独立分句时注意标点。"
+  },
+  {
+    "word": "though",
+    "phonetic": "/ðəʊ/",
+    "pos": "conj./adv.",
+    "meaning": "虽然；尽管；不过",
+    "forms": "although conj. 虽然；even though 即使；though adv. 不过",
+    "family": [
+      "although conj. 虽然",
+      "even though 即使",
+      "though adv. 不过"
+    ],
+    "collocations": [
+      "even though",
+      "as though",
+      "though it is difficult"
+    ],
+    "collocationTranslations": [
+      "即使；尽管",
+      "仿佛；好像",
+      "虽然这很困难"
+    ],
+    "example": "Though it was late, they continued working.",
+    "translation": "虽然很晚了，他们仍继续工作。",
+    "note": "though可作连词或副词；even though语气比though更强。"
+  },
+  {
+    "word": "threaten",
+    "phonetic": "/ˈθretn/",
+    "pos": "v.",
+    "meaning": "威胁；恐吓；可能发生",
+    "forms": "threat n. 威胁；threatening adj. 威胁性的；threatened adj. 受到威胁的",
+    "family": [
+      "threat n. 威胁",
+      "threatening adj. 威胁性的",
+      "threatened adj. 受到威胁的"
+    ],
+    "collocations": [
+      "threaten to do",
+      "threaten sb. with",
+      "be threatened by"
+    ],
+    "collocationTranslations": [
+      "威胁要做某事",
+      "用……威胁某人",
+      "受到……的威胁"
+    ],
+    "example": "The storm threatens to damage the crops.",
+    "translation": "暴风雨可能会毁坏庄稼。",
+    "note": "threaten to do表示威胁要做或有可能发生；threat是名词。"
+  },
+  {
+    "word": "throughout",
+    "phonetic": "/θruːˈaʊt/",
+    "pos": "prep./adv.",
+    "meaning": "遍及；贯穿；自始至终",
+    "forms": "through prep./adv. 穿过；out adv. 向外；throughout prep. 遍及",
+    "family": [
+      "through prep./adv. 穿过",
+      "out adv. 向外",
+      "throughout prep. 遍及"
+    ],
+    "collocations": [
+      "throughout the year",
+      "throughout the world",
+      "throughout history"
+    ],
+    "collocationTranslations": [
+      "全年",
+      "全世界",
+      "纵观历史"
+    ],
+    "example": "The custom is popular throughout the country.",
+    "translation": "这种习俗在全国各地都很流行。",
+    "note": "throughout强调范围覆盖全部地区或整个时间段。"
+  },
+  {
+    "word": "thus",
+    "phonetic": "/ðʌs/",
+    "pos": "adv.",
+    "meaning": "因此；从而；如此",
+    "forms": "thus far 到目前为止；thus adv. 因此；thereby adv. 从而",
+    "family": [
+      "thus far 到目前为止",
+      "thus adv. 因此",
+      "thereby adv. 从而"
+    ],
+    "collocations": [
+      "and thus",
+      "thus far",
+      "thus leading to"
+    ],
+    "collocationTranslations": [
+      "因此；从而",
+      "到目前为止",
+      "从而导致"
+    ],
+    "example": "The road was closed, thus causing delays.",
+    "translation": "道路关闭，因此造成了延误。",
+    "note": "thus较正式，常用于说明结果或推论。"
+  },
+  {
+    "word": "title",
+    "phonetic": "/ˈtaɪtl/",
+    "pos": "n./v.",
+    "meaning": "标题；名称；头衔；冠军",
+    "forms": "titled adj. 有头衔的；titleholder n. 冠军；titular adj. 名义上的",
+    "family": [
+      "titled adj. 有头衔的",
+      "titleholder n. 冠军",
+      "titular adj. 名义上的"
+    ],
+    "collocations": [
+      "the title of",
+      "give a title to",
+      "win the title"
+    ],
+    "collocationTranslations": [
+      "……的标题/名称",
+      "给……起标题",
+      "赢得冠军"
+    ],
+    "example": "What is the title of the book?",
+    "translation": "这本书的书名是什么？",
+    "note": "title可指作品标题、职位头衔或比赛冠军。"
+  },
+  {
+    "word": "topic",
+    "phonetic": "/ˈtɒpɪk/",
+    "pos": "n.",
+    "meaning": "话题；主题；论题",
+    "forms": "topical adj. 时下关注的；topically adv. 按主题地；topic-based adj. 主题式的",
+    "family": [
+      "topical adj. 时下关注的",
+      "topically adv. 按主题地",
+      "topic-based adj. 主题式的"
+    ],
+    "collocations": [
+      "discuss a topic",
+      "topic of conversation",
+      "a controversial topic"
+    ],
+    "collocationTranslations": [
+      "讨论一个话题",
+      "谈话主题",
+      "有争议的话题"
+    ],
+    "example": "Climate change is an important topic.",
+    "translation": "气候变化是一个重要话题。",
+    "note": "topic指讨论或写作的主题；subject还可表示学科。"
+  },
+  {
+    "word": "total",
+    "phonetic": "/ˈtəʊtl/",
+    "pos": "adj./n./v.",
+    "meaning": "总的；全部的；总数；合计",
+    "forms": "totally adv. 完全地；totality n. 总体；total up phr. 合计",
+    "family": [
+      "totally adv. 完全地",
+      "totality n. 总体",
+      "total up phr. 合计"
+    ],
+    "collocations": [
+      "in total",
+      "a total of",
+      "total cost"
+    ],
+    "collocationTranslations": [
+      "总共",
+      "总计……",
+      "总成本"
+    ],
+    "example": "There were fifty people in total.",
+    "translation": "总共有五十个人。",
+    "note": "in total表示总共；a total of后接数量。"
+  },
+  {
+    "word": "touch",
+    "phonetic": "/tʌtʃ/",
+    "pos": "v./n.",
+    "meaning": "触摸；接触；感动；联系",
+    "forms": "touching adj. 感人的；touched adj. 感动的；touchy adj. 易怒的",
+    "family": [
+      "touching adj. 感人的",
+      "touched adj. 感动的",
+      "touchy adj. 易怒的"
+    ],
+    "collocations": [
+      "keep in touch with",
+      "touch on",
+      "be touched by"
+    ],
+    "collocationTranslations": [
+      "与……保持联系",
+      "简要提及",
+      "被……感动"
+    ],
+    "example": "Please keep in touch with your classmates.",
+    "translation": "请与你的同学保持联系。",
+    "note": "keep in touch with表示与……保持联系；touch on表示简要谈及。"
+  },
+  {
+    "word": "tradition",
+    "phonetic": "/trəˈdɪʃn/",
+    "pos": "n.",
+    "meaning": "传统；惯例",
+    "forms": "traditional adj. 传统的；traditionally adv. 传统上；traditionalist n. 传统主义者",
+    "family": [
+      "traditional adj. 传统的",
+      "traditionally adv. 传统上",
+      "traditionalist n. 传统主义者"
+    ],
+    "collocations": [
+      "by tradition",
+      "local tradition",
+      "tradition of doing"
+    ],
+    "collocationTranslations": [
+      "按照传统",
+      "当地传统",
+      "做某事的传统"
+    ],
+    "example": "It is a local tradition to celebrate the festival.",
+    "translation": "庆祝这个节日是当地的传统。",
+    "note": "tradition是名词；traditional是形容词。"
+  },
+  {
+    "word": "traditional",
+    "phonetic": "/trəˈdɪʃənl/",
+    "pos": "adj.",
+    "meaning": "传统的；惯例的",
+    "forms": "traditionally adv. 传统上；tradition n. 传统；traditionalist n. 传统主义者",
+    "family": [
+      "traditionally adv. 传统上",
+      "tradition n. 传统",
+      "traditionalist n. 传统主义者"
+    ],
+    "collocations": [
+      "traditional culture",
+      "traditional method",
+      "traditional music"
+    ],
+    "collocationTranslations": [
+      "传统文化",
+      "传统方法",
+      "传统音乐"
+    ],
+    "example": "Traditional music is still popular here.",
+    "translation": "传统音乐在这里仍然很受欢迎。",
+    "note": "traditional修饰名词；traditionally常用于句首或动词前。"
+  },
+  {
+    "word": "transfer",
+    "phonetic": "/trænsˈfɜː(r)/",
+    "pos": "v./n.",
+    "meaning": "转移；转让；调动；换乘",
+    "forms": "transferable adj. 可转让的；transference n. 转移；transferred adj. 已转移的",
+    "family": [
+      "transferable adj. 可转让的",
+      "transference n. 转移",
+      "transferred adj. 已转移的"
+    ],
+    "collocations": [
+      "transfer money",
+      "transfer to another school",
+      "data transfer"
+    ],
+    "collocationTranslations": [
+      "转账",
+      "转学到另一所学校",
+      "数据传输"
+    ],
+    "example": "She transferred to a new school last year.",
+    "translation": "她去年转到了一所新学校。",
+    "note": "transfer可指资金、数据或人员的转移；作动词重音在第二音节。"
+  },
+  {
+    "word": "transform",
+    "phonetic": "/trænsˈfɔːm/",
+    "pos": "v.",
+    "meaning": "改变；使改观；转换",
+    "forms": "transformation n. 转变；transformative adj. 变革性的；transformed adj. 改变了的",
+    "family": [
+      "transformation n. 转变",
+      "transformative adj. 变革性的",
+      "transformed adj. 改变了的"
+    ],
+    "collocations": [
+      "transform A into B",
+      "transform one's life",
+      "digital transformation"
+    ],
+    "collocationTranslations": [
+      "把A转变为B",
+      "改变某人的生活",
+      "数字化转型"
+    ],
+    "example": "The internet has transformed the way we work.",
+    "translation": "互联网改变了我们的工作方式。",
+    "note": "transform A into B表示把A转变成B；transformation是名词。"
+  },
+  {
+    "word": "translate",
+    "phonetic": "/trænzˈleɪt/",
+    "pos": "v.",
+    "meaning": "翻译；转化；解释",
+    "forms": "translation n. 翻译；translator n. 译者；translatable adj. 可翻译的",
+    "family": [
+      "translation n. 翻译",
+      "translator n. 译者",
+      "translatable adj. 可翻译的"
+    ],
+    "collocations": [
+      "translate into Chinese",
+      "translate a text",
+      "be translated from"
+    ],
+    "collocationTranslations": [
+      "翻译成中文",
+      "翻译一篇文章",
+      "由……翻译而来"
+    ],
+    "example": "Can you translate this sentence into English?",
+    "translation": "你能把这个句子翻译成英语吗？",
+    "note": "translate A into B表示把A翻译成B；translation是名词。"
+  },
+  {
+    "word": "treat",
+    "phonetic": "/triːt/",
+    "pos": "v./n.",
+    "meaning": "对待；治疗；款待；处理",
+    "forms": "treatment n. 治疗；待遇；treated adj. 处理过的；treatable adj. 可治疗的",
+    "family": [
+      "treatment n. 治疗",
+      "待遇",
+      "treated adj. 处理过的"
+    ],
+    "collocations": [
+      "treat sb. with respect",
+      "treat a disease",
+      "treat sb. to dinner"
+    ],
+    "collocationTranslations": [
+      "尊重地对待某人",
+      "治疗疾病",
+      "请某人吃晚饭"
+    ],
+    "example": "Everyone should be treated with respect.",
+    "translation": "每个人都应该受到尊重。",
+    "note": "treat sb. with respect表示尊重地对待某人；treat sb. to sth.表示请某人吃/享用某物。"
+  },
+  {
+    "word": "treatment",
+    "phonetic": "/ˈtriːtmənt/",
+    "pos": "n.",
+    "meaning": "治疗；处理；对待；待遇",
+    "forms": "treat v. 对待；treatable adj. 可治疗的；untreated adj. 未处理的",
+    "family": [
+      "treat v. 对待",
+      "treatable adj. 可治疗的",
+      "untreated adj. 未处理的"
+    ],
+    "collocations": [
+      "medical treatment",
+      "receive treatment",
+      "treatment of animals"
+    ],
+    "collocationTranslations": [
+      "医疗治疗",
+      "接受治疗",
+      "对动物的对待"
+    ],
+    "example": "The patient is receiving medical treatment.",
+    "translation": "这名病人正在接受治疗。",
+    "note": "treatment既可指医疗，也可指对人的待遇或对材料的处理。"
+  },
+  {
+    "word": "trend",
+    "phonetic": "/trend/",
+    "pos": "n./v.",
+    "meaning": "趋势；潮流；倾向",
+    "forms": "trendy adj. 时髦的；trending adj. 流行的；trendsetter n. 潮流引领者",
+    "family": [
+      "trendy adj. 时髦的",
+      "trending adj. 流行的",
+      "trendsetter n. 潮流引领者"
+    ],
+    "collocations": [
+      "a growing trend",
+      "follow a trend",
+      "current trend"
+    ],
+    "collocationTranslations": [
+      "日益增长的趋势",
+      "追随潮流",
+      "当前趋势"
+    ],
+    "example": "Online learning has become a growing trend.",
+    "translation": "在线学习已经成为一种日益增长的趋势。",
+    "note": "trend常与current/growing/follow连用，表示发展方向或潮流。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
