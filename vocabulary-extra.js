@@ -9198,4 +9198,4 @@ const VOCAB_EXTRA = [
   }
 ]
 ];
-VOCAB.push(...VOCAB_EXTRA.flat());
+for (const item of VOCAB_EXTRA.flat()) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
