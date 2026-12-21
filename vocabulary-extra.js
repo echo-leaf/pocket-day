@@ -11344,6 +11344,631 @@ const VOCAB_EXTRA = [
     "example": "The policy aims to improve social welfare.",
     "translation": "这项政策旨在改善社会福利。",
     "note": "welfare指个人幸福或社会福利保障；well-being也表示身心健康和幸福。"
+  },
+  {
+    "word": "qualify",
+    "phonetic": "/ˈkwɒlɪfaɪ/",
+    "pos": "v.",
+    "meaning": "使合格；取得资格；符合条件",
+    "forms": "qualification n. 资格；qualified adj. 合格的；qualifier n. 资格赛/限定词",
+    "family": [
+      "qualification n. 资格",
+      "qualified adj. 合格的",
+      "qualifier n. 资格赛/限定词"
+    ],
+    "collocations": [
+      "qualify for",
+      "be qualified to do",
+      "qualify as"
+    ],
+    "collocationTranslations": [
+      "取得……资格",
+      "有资格做某事",
+      "取得……身份/资格"
+    ],
+    "example": "She qualified for the final competition.",
+    "translation": "她获得了参加决赛的资格。",
+    "note": "qualify for表示取得参加某事的资格；be qualified to do表示有资格做某事。"
+  },
+  {
+    "word": "qualification",
+    "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+    "pos": "n.",
+    "meaning": "资格；学历；条件",
+    "forms": "qualify v. 使合格；qualified adj. 合格的；qualifying adj. 资格性的",
+    "family": [
+      "qualify v. 使合格",
+      "qualified adj. 合格的",
+      "qualifying adj. 资格性的"
+    ],
+    "collocations": [
+      "academic qualifications",
+      "professional qualification",
+      "meet the qualifications"
+    ],
+    "collocationTranslations": [
+      "学历；学术资历",
+      "职业资格",
+      "符合资格条件"
+    ],
+    "example": "The job requires professional qualifications.",
+    "translation": "这份工作需要职业资格。",
+    "note": "qualification常指学历、证书或任职资格。"
+  },
+  {
+    "word": "queue",
+    "phonetic": "/kjuː/",
+    "pos": "n./v.",
+    "meaning": "队伍；排队；排队等候",
+    "forms": "queueing n. 排队；queued adj. 排队的；queue up 排队",
+    "family": [
+      "queueing n. 排队",
+      "queued adj. 排队的",
+      "queue up 排队"
+    ],
+    "collocations": [
+      "queue for tickets",
+      "join the queue",
+      "queue up"
+    ],
+    "collocationTranslations": [
+      "排队买票",
+      "加入队伍",
+      "排队"
+    ],
+    "example": "People queued for hours to enter the museum.",
+    "translation": "人们排了好几个小时的队才进入博物馆。",
+    "note": "queue作名词指队伍；queue up表示排队。"
+  },
+  {
+    "word": "quotation",
+    "phonetic": "/kwəʊˈteɪʃn/",
+    "pos": "n.",
+    "meaning": "引文；报价；引用",
+    "forms": "quote v./n. 引用；quotation marks 引号；quoted adj. 引用的",
+    "family": [
+      "quote v./n. 引用",
+      "quotation marks 引号",
+      "quoted adj. 引用的"
+    ],
+    "collocations": [
+      "quotation marks",
+      "a direct quotation",
+      "price quotation"
+    ],
+    "collocationTranslations": [
+      "引号",
+      "直接引语",
+      "报价"
+    ],
+    "example": "Put quotation marks around the exact words.",
+    "translation": "在原话两边加上引号。",
+    "note": "quotation可指引文或报价；quotation marks表示引号。"
+  },
+  {
+    "word": "reaction",
+    "phonetic": "/riˈækʃn/",
+    "pos": "n.",
+    "meaning": "反应；回应；化学反应",
+    "forms": "react v. 反应；reactive adj. 反应性的；reactionary adj./n. 反动的/保守派",
+    "family": [
+      "react v. 反应",
+      "reactive adj. 反应性的",
+      "reactionary adj./n. 反动的/保守派"
+    ],
+    "collocations": [
+      "reaction to",
+      "chemical reaction",
+      "have a reaction"
+    ],
+    "collocationTranslations": [
+      "对……的反应",
+      "化学反应",
+      "产生反应"
+    ],
+    "example": "What was his reaction to the news?",
+    "translation": "他对这个消息有什么反应？",
+    "note": "reaction to表示对……的反应；chemical reaction表示化学反应。"
+  },
+  {
+    "word": "reality",
+    "phonetic": "/riˈæləti/",
+    "pos": "n.",
+    "meaning": "现实；事实；真实情况",
+    "forms": "real adj. 真实的；realize v. 意识到；realistic adj. 现实的",
+    "family": [
+      "real adj. 真实的",
+      "realize v. 意识到",
+      "realistic adj. 现实的"
+    ],
+    "collocations": [
+      "in reality",
+      "face reality",
+      "virtual reality"
+    ],
+    "collocationTranslations": [
+      "事实上；实际上",
+      "面对现实",
+      "虚拟现实"
+    ],
+    "example": "In reality, the task was much harder.",
+    "translation": "实际上，这项任务难得多。",
+    "note": "in reality常用于指出真实情况与想象不同。"
+  },
+  {
+    "word": "reasonable",
+    "phonetic": "/ˈriːznəbl/",
+    "pos": "adj.",
+    "meaning": "合理的；有道理的；适度的",
+    "forms": "reason n./v. 原因；推理；reasonably adv. 合理地；unreasonable adj. 不合理的",
+    "family": [
+      "reason n./v. 原因",
+      "推理",
+      "reasonably adv. 合理地"
+    ],
+    "collocations": [
+      "a reasonable price",
+      "reasonable doubt",
+      "be reasonable"
+    ],
+    "collocationTranslations": [
+      "合理的价格",
+      "合理怀疑",
+      "讲道理；合理"
+    ],
+    "example": "The hotel offers rooms at a reasonable price.",
+    "translation": "这家酒店以合理的价格提供客房。",
+    "note": "reasonable可指价格适中，也可指观点或要求合理。"
+  },
+  {
+    "word": "recover",
+    "phonetic": "/rɪˈkʌvə(r)/",
+    "pos": "v.",
+    "meaning": "恢复；康复；重新获得；找回",
+    "forms": "recovery n. 恢复；recoverable adj. 可恢复的；recovered adj. 康复的",
+    "family": [
+      "recovery n. 恢复",
+      "recoverable adj. 可恢复的",
+      "recovered adj. 康复的"
+    ],
+    "collocations": [
+      "recover from illness",
+      "recover one's strength",
+      "recover lost data"
+    ],
+    "collocationTranslations": [
+      "从疾病中康复",
+      "恢复体力",
+      "恢复丢失的数据"
+    ],
+    "example": "It took him weeks to recover from the illness.",
+    "translation": "他花了几周才从疾病中康复。",
+    "note": "recover from表示从疾病或困难中恢复；recover sth表示重新获得某物。"
+  },
+  {
+    "word": "recovery",
+    "phonetic": "/rɪˈkʌvəri/",
+    "pos": "n.",
+    "meaning": "恢复；康复；复苏",
+    "forms": "recover v. 恢复；recovered adj. 康复的；recovery room n. 恢复室",
+    "family": [
+      "recover v. 恢复",
+      "recovered adj. 康复的",
+      "recovery room n. 恢复室"
+    ],
+    "collocations": [
+      "economic recovery",
+      "make a full recovery",
+      "recovery from"
+    ],
+    "collocationTranslations": [
+      "经济复苏",
+      "完全康复",
+      "从……中恢复"
+    ],
+    "example": "The patient is making a good recovery.",
+    "translation": "病人正在顺利康复。",
+    "note": "recovery可指健康恢复，也可指经济复苏。"
+  },
+  {
+    "word": "reflect",
+    "phonetic": "/rɪˈflekt/",
+    "pos": "v.",
+    "meaning": "反映；反射；认真思考",
+    "forms": "reflection n. 反映；反思；reflective adj. 反思的；reflected adj. 反射的",
+    "family": [
+      "reflection n. 反映",
+      "反思",
+      "reflective adj. 反思的"
+    ],
+    "collocations": [
+      "reflect on",
+      "reflect light",
+      "reflect the situation"
+    ],
+    "collocationTranslations": [
+      "认真思考；反省",
+      "反射光线",
+      "反映情况"
+    ],
+    "example": "Take time to reflect on your mistakes.",
+    "translation": "花点时间反思自己的错误。",
+    "note": "reflect on表示认真思考；reflect light表示反射光线。"
+  },
+  {
+    "word": "reflection",
+    "phonetic": "/rɪˈflekʃn/",
+    "pos": "n.",
+    "meaning": "反映；倒影；反思；思考",
+    "forms": "reflect v. 反映；reflective adj. 反思的；self-reflection n. 自我反思",
+    "family": [
+      "reflect v. 反映",
+      "reflective adj. 反思的",
+      "self-reflection n. 自我反思"
+    ],
+    "collocations": [
+      "on reflection",
+      "a reflection of",
+      "self-reflection"
+    ],
+    "collocationTranslations": [
+      "经过考虑后",
+      "……的反映/体现",
+      "自我反思"
+    ],
+    "example": "On reflection, I decided to accept the offer.",
+    "translation": "经过考虑后，我决定接受这个提议。",
+    "note": "on reflection表示经过考虑后；reflection也可指镜中的倒影。"
+  },
+  {
+    "word": "refuse",
+    "phonetic": "/rɪˈfjuːz/",
+    "pos": "v.",
+    "meaning": "拒绝；回绝；废弃物",
+    "forms": "refusal n. 拒绝；refusing adj. 拒绝的；refuse n. 垃圾（另一读音）",
+    "family": [
+      "refusal n. 拒绝",
+      "refusing adj. 拒绝的",
+      "refuse n. 垃圾（另一读音）"
+    ],
+    "collocations": [
+      "refuse to do",
+      "refuse an offer",
+      "refuse permission"
+    ],
+    "collocationTranslations": [
+      "拒绝做某事",
+      "拒绝提议",
+      "拒绝许可"
+    ],
+    "example": "He refused to answer the question.",
+    "translation": "他拒绝回答这个问题。",
+    "note": "refuse to do表示拒绝做某事；refusal是名词。"
+  },
+  {
+    "word": "regard",
+    "phonetic": "/rɪˈɡɑːd/",
+    "pos": "v./n.",
+    "meaning": "认为；看待；尊重；问候",
+    "forms": "regarding prep. 关于；regardless adv. 不管；regardful adj. 留意的",
+    "family": [
+      "regarding prep. 关于",
+      "regardless adv. 不管",
+      "regardful adj. 留意的"
+    ],
+    "collocations": [
+      "regard A as B",
+      "with regard to",
+      "in this regard"
+    ],
+    "collocationTranslations": [
+      "把A看作B",
+      "关于；至于",
+      "在这方面"
+    ],
+    "example": "Many people regard her as a leader.",
+    "translation": "许多人把她看作一位领导者。",
+    "note": "regard A as B表示把A看作B；with regard to表示关于。"
+  },
+  {
+    "word": "regular",
+    "phonetic": "/ˈreɡjələ(r)/",
+    "pos": "adj./n.",
+    "meaning": "有规律的；定期的；常规的；常客",
+    "forms": "regularly adv. 定期地；regularity n. 规律性；irregular adj. 不规则的",
+    "family": [
+      "regularly adv. 定期地",
+      "regularity n. 规律性",
+      "irregular adj. 不规则的"
+    ],
+    "collocations": [
+      "regular exercise",
+      "on a regular basis",
+      "regular customer"
+    ],
+    "collocationTranslations": [
+      "定期锻炼",
+      "定期地",
+      "常客"
+    ],
+    "example": "Regular exercise is good for your health.",
+    "translation": "定期锻炼有益健康。",
+    "note": "regular可表示定期或有规律；on a regular basis表示定期地。"
+  },
+  {
+    "word": "relate",
+    "phonetic": "/rɪˈleɪt/",
+    "pos": "v.",
+    "meaning": "联系；讲述；理解；有关联",
+    "forms": "relation n. 关系；related adj. 有关的；relationship n. 关系；relatively adv. 相对地",
+    "family": [
+      "relation n. 关系",
+      "related adj. 有关的",
+      "relationship n. 关系"
+    ],
+    "collocations": [
+      "relate to",
+      "relate A to B",
+      "be related to"
+    ],
+    "collocationTranslations": [
+      "与……有关；理解",
+      "把A与B联系起来",
+      "与……有关"
+    ],
+    "example": "The story relates to real events.",
+    "translation": "这个故事与真实事件有关。",
+    "note": "relate to可表示与……有关或理解某人；be related to表示与……有关。"
+  },
+  {
+    "word": "relationship",
+    "phonetic": "/rɪˈleɪʃnʃɪp/",
+    "pos": "n.",
+    "meaning": "关系；联系；人际关系",
+    "forms": "relation n. 关系；relate v. 联系；related adj. 有关的",
+    "family": [
+      "relation n. 关系",
+      "relate v. 联系",
+      "related adj. 有关的"
+    ],
+    "collocations": [
+      "build a relationship",
+      "a close relationship",
+      "relationship between A and B"
+    ],
+    "collocationTranslations": [
+      "建立关系",
+      "亲密关系",
+      "A与B之间的关系"
+    ],
+    "example": "Trust is important in a close relationship.",
+    "translation": "信任在亲密关系中很重要。",
+    "note": "relationship常指人与人之间的关系，也可指事物之间的联系。"
+  },
+  {
+    "word": "release",
+    "phonetic": "/rɪˈliːs/",
+    "pos": "v./n.",
+    "meaning": "释放；放出；发布；发行",
+    "forms": "released adj. 已发布的；releasee n. 被释放者；release date 发行日期",
+    "family": [
+      "released adj. 已发布的",
+      "releasee n. 被释放者",
+      "release date 发行日期"
+    ],
+    "collocations": [
+      "release a statement",
+      "release from prison",
+      "release a new product"
+    ],
+    "collocationTranslations": [
+      "发布声明",
+      "从监狱释放",
+      "推出新产品"
+    ],
+    "example": "The company will release a new phone soon.",
+    "translation": "这家公司很快将推出一款新手机。",
+    "note": "release可指释放人员、发布消息或发行产品。"
+  },
+  {
+    "word": "remain",
+    "phonetic": "/rɪˈmeɪn/",
+    "pos": "v.",
+    "meaning": "仍然；保持；剩余；留下",
+    "forms": "remaining adj. 剩余的；remainder n. 剩余部分；remains n. 遗迹/遗体",
+    "family": [
+      "remaining adj. 剩余的",
+      "remainder n. 剩余部分",
+      "remains n. 遗迹/遗体"
+    ],
+    "collocations": [
+      "remain calm",
+      "remain unchanged",
+      "the remaining time"
+    ],
+    "collocationTranslations": [
+      "保持冷静",
+      "仍然不变",
+      "剩余时间"
+    ],
+    "example": "Please remain calm during the emergency.",
+    "translation": "紧急情况下请保持冷静。",
+    "note": "remain可作系动词，后接形容词；remaining表示剩余的。"
+  },
+  {
+    "word": "remind",
+    "phonetic": "/rɪˈmaɪnd/",
+    "pos": "v.",
+    "meaning": "提醒；使想起",
+    "forms": "reminder n. 提醒物；reminded adj. 被提醒的；reminding adj. 提醒的",
+    "family": [
+      "reminder n. 提醒物",
+      "reminded adj. 被提醒的",
+      "reminding adj. 提醒的"
+    ],
+    "collocations": [
+      "remind sb. to do",
+      "remind sb. of",
+      "remind sb. that"
+    ],
+    "collocationTranslations": [
+      "提醒某人做某事",
+      "使某人想起……",
+      "提醒某人……"
+    ],
+    "example": "Please remind me to call my mother.",
+    "translation": "请提醒我给妈妈打电话。",
+    "note": "remind sb. to do表示提醒某人做某事；remind sb. of sth表示使某人想起某事。"
+  },
+  {
+    "word": "remove",
+    "phonetic": "/rɪˈmuːv/",
+    "pos": "v.",
+    "meaning": "移除；去掉；搬走；开除",
+    "forms": "removal n. 移除；removable adj. 可移动的；removed adj. 隔开的",
+    "family": [
+      "removal n. 移除",
+      "removable adj. 可移动的",
+      "removed adj. 隔开的"
+    ],
+    "collocations": [
+      "remove a file",
+      "remove from",
+      "remove the cover"
+    ],
+    "collocationTranslations": [
+      "删除文件",
+      "从……移除",
+      "取下盖子"
+    ],
+    "example": "Please remove your shoes before entering.",
+    "translation": "进入前请脱鞋。",
+    "note": "remove表示把某物从某处移走；remove A from B表示把A从B中移除。"
+  },
+  {
+    "word": "replace",
+    "phonetic": "/rɪˈpleɪs/",
+    "pos": "v.",
+    "meaning": "代替；替换；放回",
+    "forms": "replacement n. 替换物；replaceable adj. 可替换的；replaced adj. 被替换的",
+    "family": [
+      "replacement n. 替换物",
+      "replaceable adj. 可替换的",
+      "replaced adj. 被替换的"
+    ],
+    "collocations": [
+      "replace A with B",
+      "replace a battery",
+      "replace the old system"
+    ],
+    "collocationTranslations": [
+      "用B替换A",
+      "更换电池",
+      "替换旧系统"
+    ],
+    "example": "We need to replace the broken screen.",
+    "translation": "我们需要更换坏掉的屏幕。",
+    "note": "replace A with B表示用B替换A；不说replace A by B。"
+  },
+  {
+    "word": "represent",
+    "phonetic": "/ˌreprɪˈzent/",
+    "pos": "v.",
+    "meaning": "代表；象征；表现；描绘",
+    "forms": "representative n./adj. 代表；representation n. 代表；representational adj. 具象的",
+    "family": [
+      "representative n./adj. 代表",
+      "representation n. 代表",
+      "representational adj. 具象的"
+    ],
+    "collocations": [
+      "represent a country",
+      "represent an idea",
+      "be represented by"
+    ],
+    "collocationTranslations": [
+      "代表一个国家",
+      "体现一种观点",
+      "由……代表"
+    ],
+    "example": "She will represent our school in the competition.",
+    "translation": "她将代表我们学校参加比赛。",
+    "note": "represent可指代表某人或机构，也可表示象征或体现。"
+  },
+  {
+    "word": "request",
+    "phonetic": "/rɪˈkwest/",
+    "pos": "n./v.",
+    "meaning": "请求；要求；请求得到",
+    "forms": "requester n. 请求者；requested adj. 被要求的；request for 请求",
+    "family": [
+      "requester n. 请求者",
+      "requested adj. 被要求的",
+      "request for 请求"
+    ],
+    "collocations": [
+      "make a request",
+      "request sb. to do",
+      "at sb.'s request"
+    ],
+    "collocationTranslations": [
+      "提出请求",
+      "请求某人做某事",
+      "应某人的要求"
+    ],
+    "example": "The teacher made a request for silence.",
+    "translation": "老师要求保持安静。",
+    "note": "request可作名词或动词；at sb.'s request表示应某人的要求。"
+  },
+  {
+    "word": "require",
+    "phonetic": "/rɪˈkwaɪə(r)/",
+    "pos": "v.",
+    "meaning": "需要；要求；规定",
+    "forms": "requirement n. 要求；required adj. 必需的；requirement-based adj. 基于要求的",
+    "family": [
+      "requirement n. 要求",
+      "required adj. 必需的",
+      "requirement-based adj. 基于要求的"
+    ],
+    "collocations": [
+      "require sb. to do",
+      "require attention",
+      "be required to do"
+    ],
+    "collocationTranslations": [
+      "要求某人做某事",
+      "需要注意",
+      "被要求做某事"
+    ],
+    "example": "The job requires you to speak English.",
+    "translation": "这份工作要求你会说英语。",
+    "note": "require后可接名词、动名词或宾语加to do；requirement是名词。"
+  },
+  {
+    "word": "research",
+    "phonetic": "/rɪˈsɜːtʃ/",
+    "pos": "n./v.",
+    "meaning": "研究；调查；探究",
+    "forms": "researcher n. 研究人员；research-based adj. 基于研究的；researching n. 研究",
+    "family": [
+      "researcher n. 研究人员",
+      "research-based adj. 基于研究的",
+      "researching n. 研究"
+    ],
+    "collocations": [
+      "conduct research",
+      "research into",
+      "research findings"
+    ],
+    "collocationTranslations": [
+      "开展研究",
+      "研究……",
+      "研究成果"
+    ],
+    "example": "The team conducted research into climate change.",
+    "translation": "团队开展了关于气候变化的研究。",
+    "note": "research作名词通常不可数；conduct research表示开展研究。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
