@@ -11969,6 +11969,731 @@ const VOCAB_EXTRA = [
     "example": "The team conducted research into climate change.",
     "translation": "团队开展了关于气候变化的研究。",
     "note": "research作名词通常不可数；conduct research表示开展研究。"
+  },
+  {
+    "word": "resource",
+    "phonetic": "/rɪˈsɔːs/",
+    "pos": "n.",
+    "meaning": "资源；资料；办法",
+    "forms": "resourceful adj. 足智多谋的；resourcefully adv. 机智地；resourcing n. 资源配置",
+    "family": [
+      "resourceful adj. 足智多谋的",
+      "resourcefully adv. 机智地",
+      "resourcing n. 资源配置"
+    ],
+    "collocations": [
+      "natural resources",
+      "learning resources",
+      "resource management"
+    ],
+    "collocationTranslations": [
+      "自然资源",
+      "学习资源",
+      "资源管理"
+    ],
+    "example": "Water is one of our most important natural resources.",
+    "translation": "水是我们最重要的自然资源之一。",
+    "note": "resource可指自然资源、学习资料或解决问题的手段。"
+  },
+  {
+    "word": "respond",
+    "phonetic": "/rɪˈspɒnd/",
+    "pos": "v.",
+    "meaning": "回应；回答；作出反应",
+    "forms": "response n. 回应；respondent n. 回答者；responsive adj. 反应积极的",
+    "family": [
+      "response n. 回应",
+      "respondent n. 回答者",
+      "responsive adj. 反应积极的"
+    ],
+    "collocations": [
+      "respond to a question",
+      "respond quickly",
+      "respond with"
+    ],
+    "collocationTranslations": [
+      "回答问题",
+      "迅速回应",
+      "以……回应"
+    ],
+    "example": "She responded to the email immediately.",
+    "translation": "她立即回复了邮件。",
+    "note": "respond是不及物动词，后接to；response是名词。"
+  },
+  {
+    "word": "response",
+    "phonetic": "/rɪˈspɒns/",
+    "pos": "n.",
+    "meaning": "回应；答复；反应",
+    "forms": "respond v. 回应；responsive adj. 反应积极的；respondent n. 回答者",
+    "family": [
+      "respond v. 回应",
+      "responsive adj. 反应积极的",
+      "respondent n. 回答者"
+    ],
+    "collocations": [
+      "in response to",
+      "a positive response",
+      "response to treatment"
+    ],
+    "collocationTranslations": [
+      "作为对……的回应",
+      "积极回应",
+      "对治疗的反应"
+    ],
+    "example": "The school acted in response to students' concerns.",
+    "translation": "学校针对学生的担忧采取了行动。",
+    "note": "response to表示对……的回应；in response to表示作为对……的回应。"
+  },
+  {
+    "word": "responsibility",
+    "phonetic": "/rɪˌspɒnsəˈbɪləti/",
+    "pos": "n.",
+    "meaning": "责任；职责；责任心",
+    "forms": "responsible adj. 负责的；responsibly adv. 负责地；irresponsible adj. 不负责任的",
+    "family": [
+      "responsible adj. 负责的",
+      "responsibly adv. 负责地",
+      "irresponsible adj. 不负责任的"
+    ],
+    "collocations": [
+      "take responsibility for",
+      "a sense of responsibility",
+      "be a responsibility"
+    ],
+    "collocationTranslations": [
+      "对……承担责任",
+      "责任感",
+      "是一项职责"
+    ],
+    "example": "Everyone should take responsibility for their actions.",
+    "translation": "每个人都应该为自己的行为负责。",
+    "note": "take responsibility for表示对……负责；responsibility通常不可数或作可数职责。"
+  },
+  {
+    "word": "responsible",
+    "phonetic": "/rɪˈspɒnsəbl/",
+    "pos": "adj.",
+    "meaning": "负责的；有责任的；可靠的",
+    "forms": "responsibility n. 责任；responsibly adv. 负责地；irresponsible adj. 不负责任的",
+    "family": [
+      "responsibility n. 责任",
+      "responsibly adv. 负责地",
+      "irresponsible adj. 不负责任的"
+    ],
+    "collocations": [
+      "be responsible for",
+      "a responsible person",
+      "socially responsible"
+    ],
+    "collocationTranslations": [
+      "对……负责",
+      "有责任心的人",
+      "承担社会责任的"
+    ],
+    "example": "Parents are responsible for their children.",
+    "translation": "父母对自己的孩子负有责任。",
+    "note": "be responsible for表示对……负责或是……的原因。"
+  },
+  {
+    "word": "result",
+    "phonetic": "/rɪˈzʌlt/",
+    "pos": "n./v.",
+    "meaning": "结果；成绩；导致；产生",
+    "forms": "resulting adj. 因此产生的；resultant adj. 作为结果的；resultant n. 合力",
+    "family": [
+      "resulting adj. 因此产生的",
+      "resultant adj. 作为结果的",
+      "resultant n. 合力"
+    ],
+    "collocations": [
+      "as a result",
+      "result in",
+      "result from"
+    ],
+    "collocationTranslations": [
+      "因此；结果",
+      "导致；造成",
+      "由……引起"
+    ],
+    "example": "The heavy rain resulted in flooding.",
+    "translation": "大雨导致了洪水。",
+    "note": "result in表示导致；result from表示由……引起；as a result表示因此。"
+  },
+  {
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "pos": "n./v.",
+    "meaning": "复习；回顾；评论；审查",
+    "forms": "reviewer n. 评论者；reviewing n. 复习；reviewable adj. 可复审的",
+    "family": [
+      "reviewer n. 评论者",
+      "reviewing n. 复习",
+      "reviewable adj. 可复审的"
+    ],
+    "collocations": [
+      "review for an exam",
+      "a book review",
+      "under review"
+    ],
+    "collocationTranslations": [
+      "为考试复习",
+      "书评",
+      "在审查中"
+    ],
+    "example": "I need to review the lesson before the test.",
+    "translation": "考试前我需要复习这一课。",
+    "note": "review可表示复习、回顾或评论；a review of表示对……的评论/回顾。"
+  },
+  {
+    "word": "revise",
+    "phonetic": "/rɪˈvaɪz/",
+    "pos": "v.",
+    "meaning": "修改；修订；复习",
+    "forms": "revision n. 修改；复习；revised adj. 修订后的；revisable adj. 可修订的",
+    "family": [
+      "revision n. 修改",
+      "复习",
+      "revised adj. 修订后的"
+    ],
+    "collocations": [
+      "revise a plan",
+      "revise for an exam",
+      "revise a draft"
+    ],
+    "collocationTranslations": [
+      "修改计划",
+      "为考试复习",
+      "修改草稿"
+    ],
+    "example": "You should revise your notes regularly.",
+    "translation": "你应该定期复习笔记。",
+    "note": "英式英语中revise常表示复习；美式英语常用review。"
+  },
+  {
+    "word": "reward",
+    "phonetic": "/rɪˈwɔːd/",
+    "pos": "n./v.",
+    "meaning": "奖励；回报；报酬",
+    "forms": "rewarding adj. 有意义的；rewarded adj. 得到奖励的；rewardingly adv. 有回报地",
+    "family": [
+      "rewarding adj. 有意义的",
+      "rewarded adj. 得到奖励的",
+      "rewardingly adv. 有回报地"
+    ],
+    "collocations": [
+      "a reward for",
+      "reward sb. with",
+      "rewarding experience"
+    ],
+    "collocationTranslations": [
+      "对……的奖励",
+      "用……奖励某人",
+      "有意义的经历"
+    ],
+    "example": "Hard work brings its own rewards.",
+    "translation": "努力本身就会带来回报。",
+    "note": "reward sb. with sth表示用某物奖励某人；rewarding形容事情有收获。"
+  },
+  {
+    "word": "risk",
+    "phonetic": "/rɪsk/",
+    "pos": "n./v.",
+    "meaning": "风险；危险；冒险",
+    "forms": "risky adj. 有风险的；riskily adv. 冒险地；risk-taker n. 冒险者",
+    "family": [
+      "risky adj. 有风险的",
+      "riskily adv. 冒险地",
+      "risk-taker n. 冒险者"
+    ],
+    "collocations": [
+      "at risk",
+      "take a risk",
+      "risk doing sth."
+    ],
+    "collocationTranslations": [
+      "处于危险中",
+      "冒险",
+      "冒险做某事"
+    ],
+    "example": "You should not risk losing all your savings.",
+    "translation": "你不应该冒着失去全部积蓄的风险。",
+    "note": "risk doing sth后接动名词；at risk表示处于危险中。"
+  },
+  {
+    "word": "role",
+    "phonetic": "/rəʊl/",
+    "pos": "n.",
+    "meaning": "角色；作用；职责",
+    "forms": "role-play n./v. 角色扮演；role model n. 榜样；role-playing adj. 角色扮演的",
+    "family": [
+      "role-play n./v. 角色扮演",
+      "role model n. 榜样",
+      "role-playing adj. 角色扮演的"
+    ],
+    "collocations": [
+      "play a role in",
+      "the role of",
+      "a leading role"
+    ],
+    "collocationTranslations": [
+      "在……中发挥作用",
+      "……的角色",
+      "主导角色"
+    ],
+    "example": "Education plays an important role in society.",
+    "translation": "教育在社会中发挥重要作用。",
+    "note": "play a role in表示在……中发挥作用；role model表示榜样。"
+  },
+  {
+    "word": "routine",
+    "phonetic": "/ruːˈtiːn/",
+    "pos": "n./adj.",
+    "meaning": "常规；惯例；日常的",
+    "forms": "routinely adv. 例行地；routine-based adj. 按常规的；daily routine 日常安排",
+    "family": [
+      "routinely adv. 例行地",
+      "routine-based adj. 按常规的",
+      "daily routine 日常安排"
+    ],
+    "collocations": [
+      "daily routine",
+      "follow a routine",
+      "routine check"
+    ],
+    "collocationTranslations": [
+      "日常安排",
+      "遵循惯例",
+      "例行检查"
+    ],
+    "example": "Exercise is part of my daily routine.",
+    "translation": "锻炼是我日常生活的一部分。",
+    "note": "routine可作名词或形容词；daily routine表示日常安排。"
+  },
+  {
+    "word": "rule",
+    "phonetic": "/ruːl/",
+    "pos": "n./v.",
+    "meaning": "规则；规定；统治；裁定",
+    "forms": "ruler n. 统治者；尺子；ruling n. 裁决；ruling adj. 统治的",
+    "family": [
+      "ruler n. 统治者",
+      "尺子",
+      "ruling n. 裁决"
+    ],
+    "collocations": [
+      "follow the rules",
+      "break a rule",
+      "rule out"
+    ],
+    "collocationTranslations": [
+      "遵守规则",
+      "违反规则",
+      "排除；不予考虑"
+    ],
+    "example": "All students must follow the school rules.",
+    "translation": "所有学生都必须遵守校规。",
+    "note": "rule可指规则或统治；rule out表示排除某种可能。"
+  },
+  {
+    "word": "rural",
+    "phonetic": "/ˈrʊərəl/",
+    "pos": "adj.",
+    "meaning": "农村的；乡村的",
+    "forms": "rurally adv. 在农村；rurality n. 乡村特征；rural area 农村地区",
+    "family": [
+      "rurally adv. 在农村",
+      "rurality n. 乡村特征",
+      "rural area 农村地区"
+    ],
+    "collocations": [
+      "rural areas",
+      "rural development",
+      "rural life"
+    ],
+    "collocationTranslations": [
+      "农村地区",
+      "农村发展",
+      "乡村生活"
+    ],
+    "example": "Many people are moving from rural areas to cities.",
+    "translation": "许多人正从农村地区迁往城市。",
+    "note": "rural与urban（城市的）相对。"
+  },
+  {
+    "word": "rush",
+    "phonetic": "/rʌʃ/",
+    "pos": "v./n.",
+    "meaning": "冲；奔；匆忙；繁忙时段",
+    "forms": "rushed adj. 匆忙的；rushing n. 冲刺；rush hour 高峰时段",
+    "family": [
+      "rushed adj. 匆忙的",
+      "rushing n. 冲刺",
+      "rush hour 高峰时段"
+    ],
+    "collocations": [
+      "rush to do",
+      "in a rush",
+      "rush hour"
+    ],
+    "collocationTranslations": [
+      "赶紧做某事",
+      "匆忙；急急忙忙",
+      "交通高峰时段"
+    ],
+    "example": "Don't rush to make a decision.",
+    "translation": "不要急着作决定。",
+    "note": "rush to do表示急于做某事；in a rush表示匆忙。"
+  },
+  {
+    "word": "sample",
+    "phonetic": "/ˈsɑːmpl/",
+    "pos": "n./v.",
+    "meaning": "样本；样品；抽样；品尝",
+    "forms": "sampling n. 抽样；sampled adj. 抽样的；sampler n. 取样器",
+    "family": [
+      "sampling n. 抽样",
+      "sampled adj. 抽样的",
+      "sampler n. 取样器"
+    ],
+    "collocations": [
+      "a sample of",
+      "take a sample",
+      "sample survey"
+    ],
+    "collocationTranslations": [
+      "……的样本",
+      "取样",
+      "抽样调查"
+    ],
+    "example": "The scientist tested a sample of the water.",
+    "translation": "科学家检测了一份水样。",
+    "note": "sample可作名词或动词；a sample of表示……的样本。"
+  },
+  {
+    "word": "sensitive",
+    "phonetic": "/ˈsensətɪv/",
+    "pos": "adj.",
+    "meaning": "敏感的；灵敏的；易受影响的",
+    "forms": "sensitivity n. 敏感性；sensitively adv. 敏感地；insensitive adj. 不敏感的",
+    "family": [
+      "sensitivity n. 敏感性",
+      "sensitively adv. 敏感地",
+      "insensitive adj. 不敏感的"
+    ],
+    "collocations": [
+      "be sensitive to",
+      "sensitive information",
+      "highly sensitive"
+    ],
+    "collocationTranslations": [
+      "对……敏感",
+      "敏感信息",
+      "高度敏感的"
+    ],
+    "example": "Some people are sensitive to cold weather.",
+    "translation": "有些人对寒冷天气很敏感。",
+    "note": "be sensitive to表示对……敏感；sensitive information表示敏感信息。"
+  },
+  {
+    "word": "separate",
+    "phonetic": "/ˈsepərət/",
+    "pos": "adj./v.",
+    "meaning": "分开的；独立的；分离；分开",
+    "forms": "separately adv. 分别地；separation n. 分离；separable adj. 可分开的",
+    "family": [
+      "separately adv. 分别地",
+      "separation n. 分离",
+      "separable adj. 可分开的"
+    ],
+    "collocations": [
+      "separate A from B",
+      "separate rooms",
+      "keep separate"
+    ],
+    "collocationTranslations": [
+      "把A与B分开",
+      "独立房间",
+      "分开存放"
+    ],
+    "example": "Please separate the white clothes from the dark ones.",
+    "translation": "请把白色衣服和深色衣服分开。",
+    "note": "separate A from B表示把A与B分开；separate可作形容词或动词。"
+  },
+  {
+    "word": "series",
+    "phonetic": "/ˈsɪəriːz/",
+    "pos": "n.",
+    "meaning": "系列；连续；丛书；剧集",
+    "forms": "serial adj. 连续的；serially adv. 连续地；series of 一系列",
+    "family": [
+      "serial adj. 连续的",
+      "serially adv. 连续地",
+      "series of 一系列"
+    ],
+    "collocations": [
+      "a series of events",
+      "TV series",
+      "in a series"
+    ],
+    "collocationTranslations": [
+      "一系列事件",
+      "电视剧集",
+      "连续地；按顺序"
+    ],
+    "example": "The school organized a series of activities.",
+    "translation": "学校组织了一系列活动。",
+    "note": "series单复数同形；a series of后接复数名词。"
+  },
+  {
+    "word": "settlement",
+    "phonetic": "/ˈsetlmənt/",
+    "pos": "n.",
+    "meaning": "解决；定居点；协议；殖民地",
+    "forms": "settle v. 解决；settler n. 定居者；settled adj. 稳定的",
+    "family": [
+      "settle v. 解决",
+      "settler n. 定居者",
+      "settled adj. 稳定的"
+    ],
+    "collocations": [
+      "reach a settlement",
+      "a small settlement",
+      "settlement agreement"
+    ],
+    "collocationTranslations": [
+      "达成和解",
+      "一个小型定居点",
+      "和解协议"
+    ],
+    "example": "The two sides reached a settlement.",
+    "translation": "双方达成了和解。",
+    "note": "settlement可指争端解决、协议或定居点。"
+  },
+  {
+    "word": "shelter",
+    "phonetic": "/ˈʃeltə(r)/",
+    "pos": "n./v.",
+    "meaning": "庇护所；避难；保护；躲避",
+    "forms": "sheltered adj. 受保护的；sheltering adj. 遮蔽的；shelterless adj. 无家可归的",
+    "family": [
+      "sheltered adj. 受保护的",
+      "sheltering adj. 遮蔽的",
+      "shelterless adj. 无家可归的"
+    ],
+    "collocations": [
+      "seek shelter",
+      "take shelter from",
+      "homeless shelter"
+    ],
+    "collocationTranslations": [
+      "寻求庇护",
+      "躲避……",
+      "无家可归者收容所"
+    ],
+    "example": "They took shelter from the rain.",
+    "translation": "他们躲雨去了。",
+    "note": "take shelter from表示躲避风雨或危险；shelter也可作动词。"
+  },
+  {
+    "word": "sign",
+    "phonetic": "/saɪn/",
+    "pos": "n./v.",
+    "meaning": "标志；迹象；签名；签署",
+    "forms": "signal n./v. 信号；signature n. 签名；signing n. 签署",
+    "family": [
+      "signal n./v. 信号",
+      "signature n. 签名",
+      "signing n. 签署"
+    ],
+    "collocations": [
+      "sign a contract",
+      "a sign of",
+      "sign up for"
+    ],
+    "collocationTranslations": [
+      "签合同",
+      "……的迹象",
+      "报名参加"
+    ],
+    "example": "She signed up for an English course.",
+    "translation": "她报名参加了一门英语课程。",
+    "note": "sign up for表示报名参加；sign a contract表示签署合同。"
+  },
+  {
+    "word": "signal",
+    "phonetic": "/ˈsɪɡnəl/",
+    "pos": "n./v./adj.",
+    "meaning": "信号；暗号；示意；显著的",
+    "forms": "signaling n. 信号传递；signalled 过去式（英式）；signaler n. 信号员",
+    "family": [
+      "signaling n. 信号传递",
+      "signalled 过去式（英式）",
+      "signaler n. 信号员"
+    ],
+    "collocations": [
+      "send a signal",
+      "traffic signal",
+      "signal to sb."
+    ],
+    "collocationTranslations": [
+      "发送信号",
+      "交通信号灯",
+      "向某人示意"
+    ],
+    "example": "The driver ignored the traffic signal.",
+    "translation": "司机没有理会交通信号灯。",
+    "note": "signal可作名词、动词或形容词；traffic signal表示交通信号灯。"
+  },
+  {
+    "word": "similarity",
+    "phonetic": "/ˌsɪməˈlærəti/",
+    "pos": "n.",
+    "meaning": "相似；相似之处；类似性",
+    "forms": "similar adj. 相似的；similarly adv. 同样地；dissimilarity n. 不同点",
+    "family": [
+      "similar adj. 相似的",
+      "similarly adv. 同样地",
+      "dissimilarity n. 不同点"
+    ],
+    "collocations": [
+      "similarity between A and B",
+      "share similarities",
+      "a striking similarity"
+    ],
+    "collocationTranslations": [
+      "A与B之间的相似之处",
+      "有相似之处",
+      "惊人的相似"
+    ],
+    "example": "There are many similarities between the two stories.",
+    "translation": "这两个故事有许多相似之处。",
+    "note": "similarity between表示两者之间的相似之处；similar是形容词。"
+  },
+  {
+    "word": "simply",
+    "phonetic": "/ˈsɪmpli/",
+    "pos": "adv.",
+    "meaning": "简单地；仅仅；简直",
+    "forms": "simple adj. 简单的；simplicity n. 简单；simplify v. 简化",
+    "family": [
+      "simple adj. 简单的",
+      "simplicity n. 简单",
+      "simplify v. 简化"
+    ],
+    "collocations": [
+      "put simply",
+      "simply because",
+      "simply put"
+    ],
+    "collocationTranslations": [
+      "简单来说",
+      "仅仅因为",
+      "简而言之"
+    ],
+    "example": "Put simply, we need more time.",
+    "translation": "简单来说，我们需要更多时间。",
+    "note": "simply可表示简单地或仅仅；put simply表示简单来说。"
+  },
+  {
+    "word": "situation",
+    "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+    "pos": "n.",
+    "meaning": "情况；形势；处境；位置",
+    "forms": "situational adj. 情境的；situate v. 使位于；situated adj. 位于……的",
+    "family": [
+      "situational adj. 情境的",
+      "situate v. 使位于",
+      "situated adj. 位于……的"
+    ],
+    "collocations": [
+      "in this situation",
+      "a difficult situation",
+      "under the situation"
+    ],
+    "collocationTranslations": [
+      "在这种情况下",
+      "困难的处境",
+      "在当前形势下"
+    ],
+    "example": "We must stay calm in this situation.",
+    "translation": "在这种情况下我们必须保持冷静。",
+    "note": "in this situation表示在这种情况下；situation常指具体处境。"
+  },
+  {
+    "word": "skill",
+    "phonetic": "/skɪl/",
+    "pos": "n.",
+    "meaning": "技能；技巧；熟练",
+    "forms": "skilled adj. 熟练的；skillful adj. 灵巧的；skillfully adv. 熟练地",
+    "family": [
+      "skilled adj. 熟练的",
+      "skillful adj. 灵巧的",
+      "skillfully adv. 熟练地"
+    ],
+    "collocations": [
+      "develop a skill",
+      "communication skills",
+      "a skilled worker"
+    ],
+    "collocationTranslations": [
+      "培养一项技能",
+      "沟通技巧",
+      "熟练工人"
+    ],
+    "example": "Good communication skills are important.",
+    "translation": "良好的沟通技巧很重要。",
+    "note": "skill常用复数skills表示综合技能；skilled表示熟练的。"
+  },
+  {
+    "word": "society",
+    "phonetic": "/səˈsaɪəti/",
+    "pos": "n.",
+    "meaning": "社会；社团；协会",
+    "forms": "social adj. 社会的；socially adv. 社会上；sociable adj. 善于交际的",
+    "family": [
+      "social adj. 社会的",
+      "socially adv. 社会上",
+      "sociable adj. 善于交际的"
+    ],
+    "collocations": [
+      "modern society",
+      "society as a whole",
+      "social problems"
+    ],
+    "collocationTranslations": [
+      "现代社会",
+      "整个社会",
+      "社会问题"
+    ],
+    "example": "Technology plays an important role in modern society.",
+    "translation": "科技在现代社会中发挥着重要作用。",
+    "note": "society可指社会整体或协会；social是形容词。"
+  },
+  {
+    "word": "solution",
+    "phonetic": "/səˈluːʃn/",
+    "pos": "n.",
+    "meaning": "解决办法；答案；溶液",
+    "forms": "solve v. 解决；solvable adj. 可解决的；solution-based adj. 以解决方案为基础的",
+    "family": [
+      "solve v. 解决",
+      "solvable adj. 可解决的",
+      "solution-based adj. 以解决方案为基础的"
+    ],
+    "collocations": [
+      "find a solution to",
+      "a practical solution",
+      "solution to a problem"
+    ],
+    "collocationTranslations": [
+      "找到……的解决办法",
+      "切实可行的解决方案",
+      "问题的解决办法"
+    ],
+    "example": "We need to find a solution to this problem.",
+    "translation": "我们需要找到这个问题的解决办法。",
+    "note": "solution to表示……的解决办法；solve是动词。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
