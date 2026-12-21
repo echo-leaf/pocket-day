@@ -267,9 +267,14 @@ function renderWrongQuestions(){
  $("wrongCount").textContent=list.length+" 道待复习";
  $("wrongSubjects").innerHTML=subjects.map(x=>'<button class="chip '+(active===x?"active":"")+'" onclick="wrongSubject='+jsArg(x)+';renderWrongQuestions()">'+esc(x)+'</button>').join("");
  const rows=list.filter(x=>active==="全部"||x.subject===active);
- $("wrongList").innerHTML=rows.length?rows.map(x=>'<article class="lesson"><div class="row between"><span class="pill">'+esc(x.subject)+' · '+esc(x.book)+'</span><span class="sub">错 '+(x.mistakes||1)+' 次</span></div><div class="sub">'+esc(x.lesson)+'</div><h3>'+esc(x.q)+'</h3><p class="sub">你选的答案：'+esc(x.options[x.selected]??"未记录")+'</p><p class="gold">正确答案：'+esc(x.options[x.answer])+'</p><div class="quiz-feedback"><b>解析</b><p>'+esc(x.explain)+'</p></div><button class="btn primary" style="width:100%" onclick="removeWrongQuestion('+jsArg(x.key)+')">已掌握，移出错题本</button></article>').join(""):'<div class="empty">这个范围暂时没有错题。继续保持！</div>';
+ $("wrongList").innerHTML=rows.length?rows.map(x=>'<article class="lesson"><div class="row between"><span class="pill">'+esc(x.subject)+' · '+esc(x.book)+'</span><span class="sub">错 '+(x.mistakes||1)+' 次</span></div><div class="sub">'+esc(x.lesson)+'</div><h3>'+esc(x.q)+'</h3><p class="sub">你选的答案：'+esc(x.options[x.selected]??"未记录")+'</p><p class="gold">正确答案：'+esc(x.options[x.answer])+'</p><div class="quiz-feedback"><b>解析</b><p>'+esc(x.explain)+'</p></div><div class="row"><button class="btn grow" onclick="retryWrongQuestion('+jsArg(x.key)+')">再做一次</button><button class="btn primary grow" onclick="removeWrongQuestion('+jsArg(x.key)+')">已掌握</button></div></article>').join(""):'<div class="empty">这个范围暂时没有错题。继续保持！</div>';
 }
 let wrongSubject="全部";
+function retryWrongQuestion(key){
+ const q=(data.wrongQuestions||[]).find(x=>x.key===key);if(!q)return;
+ quizSession=[{subject:q.subject,book:q.book,lesson:q.lesson,q:q.q,options:q.options,answer:q.answer,explain:q.explain}];
+ quizSubject=q.subject;quizIndex=0;quizScore=0;quizAnswered=false;quizFinished=false;quizSelected=-1;nav("quiz");
+}
 function removeWrongQuestion(key){data.wrongQuestions=data.wrongQuestions.filter(x=>x.key!==key);try{localStorage.setItem("pocket-day-v2",JSON.stringify(data));}catch(e){}renderWrongQuestions()}
 function clearWrongQuestions(){if(!data.wrongQuestions.length)return;if(!confirm("确定清空全部错题记录吗？"))return;data.wrongQuestions=[];try{localStorage.setItem("pocket-day-v2",JSON.stringify(data));}catch(e){}renderWrongQuestions()}
 
