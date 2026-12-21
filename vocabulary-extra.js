@@ -16895,6 +16895,466 @@ const VOCAB_EXTRA = [
     "确实是一项挑战",
     "是的，确实如此"
   ]
+},
+{
+  "word": "headline",
+  "phonetic": "/ˈhedlaɪn/",
+  "pos": "n.",
+  "meaning": "标题；新闻提要；头条",
+  "forms": "headline news 头条新闻；headline writer 标题撰稿人",
+  "family": [
+    "headline news 头条新闻；headline writer 标题撰稿人"
+  ],
+  "collocations": [
+    "news headline",
+    "make headlines",
+    "headline story"
+  ],
+  "example": "The story made headlines around the world.",
+  "translation": "这则报道成为全球头条。",
+  "note": "make headlines表示成为新闻焦点。",
+  "collocationTranslations": [
+    "新闻标题",
+    "成为头条新闻",
+    "头条报道"
+  ]
+},
+{
+  "word": "heal",
+  "phonetic": "/hiːl/",
+  "pos": "v.",
+  "meaning": "治愈；康复；愈合",
+  "forms": "healing n. 康复；healer n. 治疗者；healthy adj. 健康的",
+  "family": [
+    "healing n. 康复；healer n. 治疗者；healthy adj. 健康的"
+  ],
+  "collocations": [
+    "heal a wound",
+    "heal from",
+    "time to heal"
+  ],
+  "example": "It takes time to heal after an injury.",
+  "translation": "受伤后需要时间恢复。",
+  "note": "heal强调伤口或身心恢复；区分heal（治愈）与heel（脚后跟）。",
+  "collocationTranslations": [
+    "治愈伤口",
+    "从……中恢复",
+    "愈合所需时间"
+  ]
+},
+{
+  "word": "hence",
+  "phonetic": "/hens/",
+  "pos": "adv.",
+  "meaning": "因此；从此以后；今后",
+  "forms": "henceforth adv. 从今以后；hence the name 因此得名",
+  "family": [
+    "henceforth adv. 从今以后；hence the name 因此得名"
+  ],
+  "collocations": [
+    "hence the result",
+    "two years hence",
+    "henceforth"
+  ],
+  "example": "The road was closed, hence the delay.",
+  "translation": "道路封闭，因此出现了延误。",
+  "note": "hence常用于较正式的因果表达，也可表示从现在起经过一段时间。",
+  "collocationTranslations": [
+    "因此得到结果",
+    "两年后",
+    "从今以后"
+  ]
+},
+{
+  "word": "honesty",
+  "phonetic": "/ˈɒnəsti/",
+  "pos": "n.",
+  "meaning": "诚实；正直",
+  "forms": "honest adj. 诚实的；honestly adv. 诚实地；dishonest adj. 不诚实的",
+  "family": [
+    "honest adj. 诚实的；honestly adv. 诚实地；dishonest adj. 不诚实的"
+  ],
+  "collocations": [
+    "honesty is the best policy",
+    "value honesty",
+    "complete honesty"
+  ],
+  "example": "Honesty is important in every relationship.",
+  "translation": "诚实在每一段关系中都很重要。",
+  "note": "honesty通常作不可数名词，表示诚实这一品质。",
+  "collocationTranslations": [
+    "诚实为上策",
+    "重视诚实",
+    "完全坦诚"
+  ]
+},
+{
+  "word": "horizon",
+  "phonetic": "/həˈraɪzn/",
+  "pos": "n.",
+  "meaning": "地平线；眼界；范围",
+  "forms": "horizontal adj. 水平的；horizontally adv. 水平地",
+  "family": [
+    "horizontal adj. 水平的；horizontally adv. 水平地"
+  ],
+  "collocations": [
+    "on the horizon",
+    "broaden one's horizons",
+    "beyond the horizon"
+  ],
+  "example": "Travel can broaden your horizons.",
+  "translation": "旅行能够开阔你的眼界。",
+  "note": "on the horizon可比喻即将出现；broaden horizons表示开阔眼界。",
+  "collocationTranslations": [
+    "即将出现",
+    "开阔眼界",
+    "地平线之外"
+  ]
+},
+{
+  "word": "hostile",
+  "phonetic": "/ˈhɒstaɪl/",
+  "pos": "adj.",
+  "meaning": "敌对的；不友善的；不利的",
+  "forms": "hostility n. 敌意；hostilely adv. 怀有敌意地",
+  "family": [
+    "hostility n. 敌意；hostilely adv. 怀有敌意地"
+  ],
+  "collocations": [
+    "hostile attitude",
+    "hostile environment",
+    "be hostile to"
+  ],
+  "example": "The team faced a hostile environment.",
+  "translation": "这个团队面临着不利的环境。",
+  "note": "be hostile to sb./sth.表示对……怀有敌意或不友好。",
+  "collocationTranslations": [
+    "敌对态度",
+    "恶劣环境",
+    "对……有敌意"
+  ]
+},
+{
+  "word": "humble",
+  "phonetic": "/ˈhʌmbl/",
+  "pos": "adj./v.",
+  "meaning": "谦逊的；卑微的；使谦卑",
+  "forms": "humility n. 谦逊；humbly adv. 谦逊地；humbled adj. 感到谦卑的",
+  "family": [
+    "humility n. 谦逊；humbly adv. 谦逊地；humbled adj. 感到谦卑的"
+  ],
+  "collocations": [
+    "remain humble",
+    "a humble beginning",
+    "humble oneself"
+  ],
+  "example": "Despite his success, he remains humble.",
+  "translation": "尽管取得了成功，他仍然保持谦逊。",
+  "note": "humble强调不自夸；作动词时可表示使某人认识到自身局限。",
+  "collocationTranslations": [
+    "保持谦逊",
+    "卑微的起点",
+    "放低姿态"
+  ]
+},
+{
+  "word": "immigrant",
+  "phonetic": "/ˈɪmɪɡrənt/",
+  "pos": "n.",
+  "meaning": "移民；移入某国的人",
+  "forms": "immigrate v. 移居；immigration n. 移民；emigrant n. 移出者",
+  "family": [
+    "immigrate v. 移居；immigration n. 移民；emigrant n. 移出者"
+  ],
+  "collocations": [
+    "immigrant family",
+    "immigrant community",
+    "new immigrant"
+  ],
+  "example": "The city has a large immigrant community.",
+  "translation": "这座城市有一个规模较大的移民群体。",
+  "note": "immigrant强调进入某国的人；emigrant强调离开原居国的人。",
+  "collocationTranslations": [
+    "移民家庭",
+    "移民社区",
+    "新移民"
+  ]
+},
+{
+  "word": "impatient",
+  "phonetic": "/ɪmˈpeɪʃnt/",
+  "pos": "adj.",
+  "meaning": "不耐烦的；急切的",
+  "forms": "impatience n. 不耐烦；impatiently adv. 不耐烦地；patient adj. 耐心的",
+  "family": [
+    "impatience n. 不耐烦；impatiently adv. 不耐烦地；patient adj. 耐心的"
+  ],
+  "collocations": [
+    "be impatient with",
+    "grow impatient",
+    "impatient to do"
+  ],
+  "example": "He became impatient with the long wait.",
+  "translation": "漫长的等待让他变得不耐烦。",
+  "note": "be impatient with表示对某人或某事不耐烦；be impatient to do表示急于做。",
+  "collocationTranslations": [
+    "对……不耐烦",
+    "变得不耐烦",
+    "急于做某事"
+  ]
+},
+{
+  "word": "impose",
+  "phonetic": "/ɪmˈpəʊz/",
+  "pos": "v.",
+  "meaning": "强加；征收；施加",
+  "forms": "imposition n. 强加；imposed adj. 强加的",
+  "family": [
+    "imposition n. 强加；imposed adj. 强加的"
+  ],
+  "collocations": [
+    "impose a tax",
+    "impose restrictions",
+    "impose sth on sb"
+  ],
+  "example": "The government imposed new safety rules.",
+  "translation": "政府实施了新的安全规定。",
+  "note": "impose A on B表示把A强加于B；也可指征税或施加限制。",
+  "collocationTranslations": [
+    "征税",
+    "施加限制",
+    "把某事强加给某人"
+  ]
+},
+{
+  "word": "impression",
+  "phonetic": "/ɪmˈpreʃn/",
+  "pos": "n.",
+  "meaning": "印象；感想；压痕",
+  "forms": "impress v. 给……留下印象；impressive adj. 令人印象深刻的；impressionist n. 印象派画家",
+  "family": [
+    "impress v. 给……留下印象；impressive adj. 令人印象深刻的；impressionist n. 印象派画家"
+  ],
+  "collocations": [
+    "make an impression",
+    "first impression",
+    "give the impression that"
+  ],
+  "example": "Her first impression of the city was positive.",
+  "translation": "她对这座城市的第一印象很好。",
+  "note": "make a good impression表示留下好印象；impression常与first连用。",
+  "collocationTranslations": [
+    "留下印象",
+    "第一印象",
+    "给人一种……的感觉"
+  ]
+},
+{
+  "word": "impressive",
+  "phonetic": "/ɪmˈpresɪv/",
+  "pos": "adj.",
+  "meaning": "令人印象深刻的；令人赞叹的",
+  "forms": "impress v. 使印象深刻；impression n. 印象；impressively adv. 出色地",
+  "family": [
+    "impress v. 使印象深刻；impression n. 印象；impressively adv. 出色地"
+  ],
+  "collocations": [
+    "impressive achievement",
+    "impressive performance",
+    "highly impressive"
+  ],
+  "example": "The student made impressive progress.",
+  "translation": "这名学生取得了令人瞩目的进步。",
+  "note": "impressive描述事物给人留下强烈而积极的印象。",
+  "collocationTranslations": [
+    "令人瞩目的成就",
+    "出色的表现",
+    "非常令人赞叹"
+  ]
+},
+{
+  "word": "independent",
+  "phonetic": "/ˌɪndɪˈpendənt/",
+  "pos": "adj.",
+  "meaning": "独立的；自主的；无关联的",
+  "forms": "independence n. 独立；independently adv. 独立地；dependent adj. 依赖的",
+  "family": [
+    "independence n. 独立；independently adv. 独立地；dependent adj. 依赖的"
+  ],
+  "collocations": [
+    "be independent of",
+    "independent study",
+    "remain independent"
+  ],
+  "example": "Young people should learn to think independently.",
+  "translation": "年轻人应该学会独立思考。",
+  "note": "independent of表示不依赖或不受……影响；数学中也可指独立事件。",
+  "collocationTranslations": [
+    "独立于……",
+    "自主学习",
+    "保持独立"
+  ]
+},
+{
+  "word": "index",
+  "phonetic": "/ˈɪndeks/",
+  "pos": "n./v.",
+  "meaning": "索引；指数；指标；编入索引",
+  "forms": "indexes/indices n. 复数；indexing n. 编索引",
+  "family": [
+    "indexes/indices n. 复数；indexing n. 编索引"
+  ],
+  "collocations": [
+    "index finger",
+    "price index",
+    "index of a book"
+  ],
+  "example": "Use the index to find the topic quickly.",
+  "translation": "利用索引可以快速找到这个主题。",
+  "note": "index的复数可为indexes或indices；数学和经济学中常指指数或指标。",
+  "collocationTranslations": [
+    "食指",
+    "价格指数",
+    "书籍索引"
+  ]
+},
+{
+  "word": "industrial",
+  "phonetic": "/ɪnˈdʌstriəl/",
+  "pos": "adj.",
+  "meaning": "工业的；产业的",
+  "forms": "industry n. 工业；industrialize v. 使工业化；industrialization n. 工业化",
+  "family": [
+    "industry n. 工业；industrialize v. 使工业化；industrialization n. 工业化"
+  ],
+  "collocations": [
+    "industrial development",
+    "industrial waste",
+    "industrial production"
+  ],
+  "example": "The area is known for industrial production.",
+  "translation": "这个地区以工业生产闻名。",
+  "note": "industrial描述与工业或产业有关的事物。",
+  "collocationTranslations": [
+    "工业发展",
+    "工业废物",
+    "工业生产"
+  ]
+},
+{
+  "word": "industry",
+  "phonetic": "/ˈɪndəstri/",
+  "pos": "n.",
+  "meaning": "工业；行业；勤奋",
+  "forms": "industrial adj. 工业的；industrious adj. 勤奋的；industrialize v. 工业化",
+  "family": [
+    "industrial adj. 工业的；industrious adj. 勤奋的；industrialize v. 工业化"
+  ],
+  "collocations": [
+    "tourism industry",
+    "heavy industry",
+    "show industry"
+  ],
+  "example": "The tourism industry creates many jobs.",
+  "translation": "旅游业创造了许多就业岗位。",
+  "note": "industry可指行业，也可指勤奋；heavy industry表示重工业。",
+  "collocationTranslations": [
+    "旅游业",
+    "重工业",
+    "表现出勤奋"
+  ]
+},
+{
+  "word": "inevitable",
+  "phonetic": "/ɪnˈevɪtəbl/",
+  "pos": "adj.",
+  "meaning": "不可避免的；必然发生的",
+  "forms": "inevitably adv. 不可避免地；avoid v. 避免",
+  "family": [
+    "inevitably adv. 不可避免地；avoid v. 避免"
+  ],
+  "collocations": [
+    "inevitable result",
+    "almost inevitable",
+    "seem inevitable"
+  ],
+  "example": "Some changes are inevitable.",
+  "translation": "有些变化是不可避免的。",
+  "note": "inevitable表示无法避免，不等于可能发生。",
+  "collocationTranslations": [
+    "必然结果",
+    "几乎不可避免",
+    "似乎不可避免"
+  ]
+},
+{
+  "word": "infection",
+  "phonetic": "/ɪnˈfekʃn/",
+  "pos": "n.",
+  "meaning": "感染；传染；影响",
+  "forms": "infect v. 感染；infectious adj. 传染性的；infected adj. 受感染的",
+  "family": [
+    "infect v. 感染；infectious adj. 传染性的；infected adj. 受感染的"
+  ],
+  "collocations": [
+    "viral infection",
+    "prevent infection",
+    "infection control"
+  ],
+  "example": "Hand washing helps prevent infection.",
+  "translation": "洗手有助于预防感染。",
+  "note": "infection可指疾病感染，也可比喻情绪或观念的传播。",
+  "collocationTranslations": [
+    "病毒感染",
+    "预防感染",
+    "感染控制"
+  ]
+},
+{
+  "word": "inflation",
+  "phonetic": "/ɪnˈfleɪʃn/",
+  "pos": "n.",
+  "meaning": "通货膨胀；膨胀",
+  "forms": "inflate v. 使膨胀；inflationary adj. 通货膨胀的；deflation n. 通货紧缩",
+  "family": [
+    "inflate v. 使膨胀；inflationary adj. 通货膨胀的；deflation n. 通货紧缩"
+  ],
+  "collocations": [
+    "high inflation",
+    "inflation rate",
+    "control inflation"
+  ],
+  "example": "High inflation reduces the purchasing power of money.",
+  "translation": "高通胀会降低货币的购买力。",
+  "note": "经济学中inflation指总体价格水平持续上涨。",
+  "collocationTranslations": [
+    "高通货膨胀",
+    "通胀率",
+    "控制通胀"
+  ]
+},
+{
+  "word": "ingredient",
+  "phonetic": "/ɪnˈɡriːdiənt/",
+  "pos": "n.",
+  "meaning": "成分；原料；要素",
+  "forms": "ingredient list 成分表；key ingredient 关键因素",
+  "family": [
+    "ingredient list 成分表；key ingredient 关键因素"
+  ],
+  "collocations": [
+    "main ingredient",
+    "fresh ingredients",
+    "secret ingredient"
+  ],
+  "example": "Fresh ingredients make the dish taste better.",
+  "translation": "新鲜食材能让这道菜味道更好。",
+  "note": "ingredient既可指食物原料，也可比喻构成某事物的要素。",
+  "collocationTranslations": [
+    "主要原料",
+    "新鲜食材",
+    "关键要素"
+  ]
 }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
