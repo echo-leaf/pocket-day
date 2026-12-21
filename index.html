@@ -351,7 +351,13 @@ function importExamText(){
  let questions=[];try{if(raw.startsWith("{")||raw.startsWith("[")){const obj=JSON.parse(raw);questions=Array.isArray(obj)?obj:(obj.questions||[]);}else questions=parseExamText(raw);}catch(e){alert("文件格式无法解析，请检查 JSON 或题目文本。");return;}
  questions=questions.filter(q=>q&&q.q);
  if(!questions.length){alert("没有识别到题目。请检查题号、选项和答案格式。");return;}
- questions=questions.map(q=>({...q,type:q.type||(Array.isArray(q.options)?"choice":"text"),options:Array.isArray(q.options)?q.options:[],answer:Number.isInteger(q.answer)?q.answer:(typeof q.answer==="string"?"ABCD".indexOf(q.answer.toUpperCase()):-1),explain:q.explain||"",subject}));
+ questions=questions.map(q=>{
+  const type=q.type||(Array.isArray(q.options)&&q.options.length?"choice":"text"),options=Array.isArray(q.options)?q.options:[];
+  let answer=q.answer,answerText=q.answerText||"";
+  if(type==="choice"){if(typeof answer==="string")answer="ABCD".indexOf(answer.trim().toUpperCase());if(!Number.isInteger(answer)||answer<0||answer>=options.length)answer=-1;}
+  else{if(!answerText&&typeof answer==="string")answerText=answer;answer=-1;}
+  return {...q,type,options,answer,answerText,explain:q.explain||"",subject};
+ });
  const paper={id:uid(),title,subject,minutes,origin:"用户录入 / 导入",createdAt:Date.now(),questions};
  data.examPapers.unshift(paper);save();closeModal();renderExamCenter();alert("已保存 "+questions.length+" 道题。");
 }
