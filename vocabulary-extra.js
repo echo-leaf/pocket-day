@@ -10719,6 +10719,631 @@ const VOCAB_EXTRA = [
     "example": "People learn in various ways.",
     "translation": "人们通过各种方式学习。",
     "note": "various后接名词复数；various kinds of表示各种类型的。"
+  },
+  {
+    "word": "wealth",
+    "phonetic": "/welθ/",
+    "pos": "n.",
+    "meaning": "财富；富裕；大量",
+    "forms": "wealthy adj. 富有的；wealthiness n. 富裕；wealth creation 财富创造",
+    "family": [
+      "wealthy adj. 富有的",
+      "wealthiness n. 富裕",
+      "wealth creation 财富创造"
+    ],
+    "collocations": [
+      "create wealth",
+      "great wealth",
+      "wealth of experience"
+    ],
+    "collocationTranslations": [
+      "创造财富",
+      "巨额财富",
+      "丰富的经验"
+    ],
+    "example": "The country has a wealth of natural resources.",
+    "translation": "这个国家拥有丰富的自然资源。",
+    "note": "wealth通常不可数；a wealth of表示大量的或丰富的。"
+  },
+  {
+    "word": "wealthy",
+    "phonetic": "/ˈwelθi/",
+    "pos": "adj.",
+    "meaning": "富有的；富裕的",
+    "forms": "wealth n. 财富；wealthily adv. 富裕地；wealthiness n. 富裕",
+    "family": [
+      "wealth n. 财富",
+      "wealthily adv. 富裕地",
+      "wealthiness n. 富裕"
+    ],
+    "collocations": [
+      "a wealthy family",
+      "wealthy countries",
+      "become wealthy"
+    ],
+    "collocationTranslations": [
+      "富裕的家庭",
+      "富裕国家",
+      "变得富有"
+    ],
+    "example": "He comes from a wealthy family.",
+    "translation": "他来自一个富裕的家庭。",
+    "note": "wealthy是形容词；wealth是名词。"
+  },
+  {
+    "word": "weather",
+    "phonetic": "/ˈweðə(r)/",
+    "pos": "n./v.",
+    "meaning": "天气；气象；经受风雨",
+    "forms": "weather forecast 天气预报；weathering n. 风化；weatherproof adj. 防风雨的",
+    "family": [
+      "weather forecast 天气预报",
+      "weathering n. 风化",
+      "weatherproof adj. 防风雨的"
+    ],
+    "collocations": [
+      "weather forecast",
+      "bad weather",
+      "weather conditions"
+    ],
+    "collocationTranslations": [
+      "天气预报",
+      "恶劣天气",
+      "天气状况"
+    ],
+    "example": "The weather forecast says it will rain.",
+    "translation": "天气预报说会下雨。",
+    "note": "weather作名词通常不可数；表示天气好坏常用fine/bad weather。"
+  },
+  {
+    "word": "website",
+    "phonetic": "/ˈwebsaɪt/",
+    "pos": "n.",
+    "meaning": "网站；网址",
+    "forms": "webpage n. 网页；webmaster n. 网站管理员；web-based adj. 基于网络的",
+    "family": [
+      "webpage n. 网页",
+      "webmaster n. 网站管理员",
+      "web-based adj. 基于网络的"
+    ],
+    "collocations": [
+      "official website",
+      "visit a website",
+      "website address"
+    ],
+    "collocationTranslations": [
+      "官方网站",
+      "访问网站",
+      "网站地址"
+    ],
+    "example": "You can find the information on our website.",
+    "translation": "你可以在我们的网站上找到这些信息。",
+    "note": "website指网站整体；webpage指网站中的一个网页。"
+  },
+  {
+    "word": "whereas",
+    "phonetic": "/ˌweərˈæz/",
+    "pos": "conj.",
+    "meaning": "然而；但是；鉴于",
+    "forms": "while conj. 而；whereby adv. 凭借；whereas conj. 然而",
+    "family": [
+      "while conj. 而",
+      "whereby adv. 凭借",
+      "whereas conj. 然而"
+    ],
+    "collocations": [
+      "whereas others",
+      "whereas in fact",
+      "A whereas B"
+    ],
+    "collocationTranslations": [
+      "而其他人……",
+      "然而事实上",
+      "A……而B……"
+    ],
+    "example": "Some people enjoy city life, whereas others prefer the countryside.",
+    "translation": "有些人喜欢城市生活，而另一些人更喜欢乡村。",
+    "note": "whereas用于对比两个事实或观点，语气较正式。"
+  },
+  {
+    "word": "whether",
+    "phonetic": "/ˈweðə(r)/",
+    "pos": "conj.",
+    "meaning": "是否；不管；无论",
+    "forms": "whether...or... 无论……还是……；whether or not 是否；whether conj. 是否",
+    "family": [
+      "whether...or... 无论……还是……",
+      "whether or not 是否",
+      "whether conj. 是否"
+    ],
+    "collocations": [
+      "whether or not",
+      "whether to do",
+      "whether...or..."
+    ],
+    "collocationTranslations": [
+      "是否",
+      "是否做某事",
+      "无论……还是……"
+    ],
+    "example": "I don't know whether he will come.",
+    "translation": "我不知道他是否会来。",
+    "note": "whether可引导宾语从句或主语从句；whether to do表示是否做某事。"
+  },
+  {
+    "word": "whole",
+    "phonetic": "/həʊl/",
+    "pos": "adj./n.",
+    "meaning": "全部的；整体；完整的",
+    "forms": "wholly adv. 完全地；wholeness n. 完整；wholehearted adj. 全心全意的",
+    "family": [
+      "wholly adv. 完全地",
+      "wholeness n. 完整",
+      "wholehearted adj. 全心全意的"
+    ],
+    "collocations": [
+      "the whole world",
+      "on the whole",
+      "a whole day"
+    ],
+    "collocationTranslations": [
+      "全世界",
+      "总的来说",
+      "一整天"
+    ],
+    "example": "The whole class took part in the activity.",
+    "translation": "全班都参加了这项活动。",
+    "note": "the whole修饰单数名词；on the whole表示总体而言。"
+  },
+  {
+    "word": "widely",
+    "phonetic": "/ˈwaɪdli/",
+    "pos": "adv.",
+    "meaning": "广泛地；普遍地；大幅度地",
+    "forms": "wide adj./adv. 宽的；width n. 宽度；widen v. 加宽",
+    "family": [
+      "wide adj./adv. 宽的",
+      "width n. 宽度",
+      "widen v. 加宽"
+    ],
+    "collocations": [
+      "widely used",
+      "widely known",
+      "widely accepted"
+    ],
+    "collocationTranslations": [
+      "广泛使用的",
+      "广为人知的",
+      "被广泛接受的"
+    ],
+    "example": "English is widely used around the world.",
+    "translation": "英语在世界各地被广泛使用。",
+    "note": "widely是副词，常修饰used/known/accepted等过去分词。"
+  },
+  {
+    "word": "willing",
+    "phonetic": "/ˈwɪlɪŋ/",
+    "pos": "adj.",
+    "meaning": "愿意的；乐意的；自愿的",
+    "forms": "willingly adv. 乐意地；willingness n. 意愿；unwilling adj. 不愿意的",
+    "family": [
+      "willingly adv. 乐意地",
+      "willingness n. 意愿",
+      "unwilling adj. 不愿意的"
+    ],
+    "collocations": [
+      "be willing to do",
+      "willing participant",
+      "show willingness"
+    ],
+    "collocationTranslations": [
+      "愿意做某事",
+      "自愿参与者",
+      "表现出意愿"
+    ],
+    "example": "She is willing to help others.",
+    "translation": "她愿意帮助别人。",
+    "note": "be willing to do表示愿意做某事；unwilling表示不愿意。"
+  },
+  {
+    "word": "within",
+    "phonetic": "/wɪˈðɪn/",
+    "pos": "prep./adv.",
+    "meaning": "在……之内；不超过；在内部",
+    "forms": "within reach 够得着；within limits 在合理范围内；within oneself 在能力范围内",
+    "family": [
+      "within reach 够得着",
+      "within limits 在合理范围内",
+      "within oneself 在能力范围内"
+    ],
+    "collocations": [
+      "within a week",
+      "within reach",
+      "within limits"
+    ],
+    "collocationTranslations": [
+      "一周之内",
+      "够得着；在可达到范围内",
+      "在合理范围内"
+    ],
+    "example": "Please reply within three days.",
+    "translation": "请在三天内回复。",
+    "note": "within强调在某个范围或期限之内；与without（没有）区分。"
+  },
+  {
+    "word": "wonder",
+    "phonetic": "/ˈwʌndə(r)/",
+    "pos": "v./n.",
+    "meaning": "想知道；感到惊讶；奇迹",
+    "forms": "wonderful adj. 精彩的；wonderfully adv. 精彩地；wondering adj. 好奇的",
+    "family": [
+      "wonderful adj. 精彩的",
+      "wonderfully adv. 精彩地",
+      "wondering adj. 好奇的"
+    ],
+    "collocations": [
+      "wonder why",
+      "no wonder",
+      "wonder about"
+    ],
+    "collocationTranslations": [
+      "想知道为什么",
+      "难怪；不足为奇",
+      "对……感到好奇"
+    ],
+    "example": "I wonder why he left early.",
+    "translation": "我想知道他为什么早早离开。",
+    "note": "I wonder后常接疑问词引导的宾语从句；no wonder表示难怪。"
+  },
+  {
+    "word": "wonderful",
+    "phonetic": "/ˈwʌndəfl/",
+    "pos": "adj.",
+    "meaning": "精彩的；令人惊叹的；极好的",
+    "forms": "wonder n./v. 惊奇；wonderfully adv. 精彩地；wonderfulness n. 美妙",
+    "family": [
+      "wonder n./v. 惊奇",
+      "wonderfully adv. 精彩地",
+      "wonderfulness n. 美妙"
+    ],
+    "collocations": [
+      "a wonderful idea",
+      "wonderful experience",
+      "wonderful opportunity"
+    ],
+    "collocationTranslations": [
+      "绝妙的主意",
+      "美好的经历",
+      "极好的机会"
+    ],
+    "example": "We had a wonderful time together.",
+    "translation": "我们一起度过了美好的时光。",
+    "note": "wonderful是形容词，常用于表达积极评价。"
+  },
+  {
+    "word": "work",
+    "phonetic": "/wɜːk/",
+    "pos": "n./v.",
+    "meaning": "工作；劳动；作品；起作用",
+    "forms": "worker n. 工人；working adj. 工作的；workplace n. 工作场所；workable adj. 可行的",
+    "family": [
+      "worker n. 工人",
+      "working adj. 工作的",
+      "workplace n. 工作场所"
+    ],
+    "collocations": [
+      "work hard",
+      "work on a project",
+      "work out a solution"
+    ],
+    "collocationTranslations": [
+      "努力工作",
+      "从事一个项目",
+      "想出解决办法"
+    ],
+    "example": "We need to work out a better solution.",
+    "translation": "我们需要想出一个更好的解决办法。",
+    "note": "work既可作名词也可作动词；work out可表示解决、计算或锻炼。"
+  },
+  {
+    "word": "worker",
+    "phonetic": "/ˈwɜːkə(r)/",
+    "pos": "n.",
+    "meaning": "工人；工作者；员工",
+    "forms": "work v./n. 工作；workforce n. 劳动力；workplace n. 工作场所",
+    "family": [
+      "work v./n. 工作",
+      "workforce n. 劳动力",
+      "workplace n. 工作场所"
+    ],
+    "collocations": [
+      "office worker",
+      "factory worker",
+      "social worker"
+    ],
+    "collocationTranslations": [
+      "办公室职员",
+      "工厂工人",
+      "社会工作者"
+    ],
+    "example": "The factory employs hundreds of workers.",
+    "translation": "这家工厂雇用了数百名工人。",
+    "note": "worker指从事某种工作的人；social worker表示社会工作者。"
+  },
+  {
+    "word": "worldwide",
+    "phonetic": "/ˌwɜːldˈwaɪd/",
+    "pos": "adj./adv.",
+    "meaning": "全世界的；遍及全球地",
+    "forms": "world n. 世界；wide adj. 广泛的；worldwide adv. 在全世界",
+    "family": [
+      "world n. 世界",
+      "wide adj. 广泛的",
+      "worldwide adv. 在全世界"
+    ],
+    "collocations": [
+      "worldwide attention",
+      "worldwide market",
+      "be known worldwide"
+    ],
+    "collocationTranslations": [
+      "全球关注",
+      "全球市场",
+      "闻名世界"
+    ],
+    "example": "The news attracted worldwide attention.",
+    "translation": "这条新闻引起了全球关注。",
+    "note": "worldwide可作形容词或副词，表示遍及全世界。"
+  },
+  {
+    "word": "worth",
+    "phonetic": "/wɜːθ/",
+    "pos": "adj./n./prep.",
+    "meaning": "值得；价值；值……钱",
+    "forms": "worthy adj. 值得尊敬的；worthwhile adj. 值得做的；worthless adj. 无价值的",
+    "family": [
+      "worthy adj. 值得尊敬的",
+      "worthwhile adj. 值得做的",
+      "worthless adj. 无价值的"
+    ],
+    "collocations": [
+      "be worth doing",
+      "be worth the money",
+      "worth a try"
+    ],
+    "collocationTranslations": [
+      "值得做某事",
+      "物有所值",
+      "值得一试"
+    ],
+    "example": "The book is worth reading.",
+    "translation": "这本书值得一读。",
+    "note": "be worth doing中worth后接动名词主动形式表示被动意义。"
+  },
+  {
+    "word": "worthy",
+    "phonetic": "/ˈwɜːði/",
+    "pos": "adj.",
+    "meaning": "值得的；值得尊敬的；配得上的",
+    "forms": "worth n./adj. 价值；worthiness n. 价值；worthily adv. 值得地",
+    "family": [
+      "worth n./adj. 价值",
+      "worthiness n. 价值",
+      "worthily adv. 值得地"
+    ],
+    "collocations": [
+      "be worthy of",
+      "a worthy cause",
+      "worthy of attention"
+    ],
+    "collocationTranslations": [
+      "值得……",
+      "值得支持的事业",
+      "值得关注"
+    ],
+    "example": "Her work is worthy of praise.",
+    "translation": "她的工作值得称赞。",
+    "note": "be worthy of sth表示值得……；worthy与worth的结构不同。"
+  },
+  {
+    "word": "write",
+    "phonetic": "/raɪt/",
+    "pos": "v.",
+    "meaning": "写；写作；书写",
+    "forms": "writer n. 作家；writing n. 写作；written adj. 书面的；wrote 过去式",
+    "family": [
+      "writer n. 作家",
+      "writing n. 写作",
+      "written adj. 书面的"
+    ],
+    "collocations": [
+      "write a letter",
+      "write down",
+      "write about"
+    ],
+    "collocationTranslations": [
+      "写一封信",
+      "写下；记下",
+      "写关于……的内容"
+    ],
+    "example": "Please write down the new words.",
+    "translation": "请把这些新单词写下来。",
+    "note": "write的过去式是wrote，过去分词是written；write down表示写下。"
+  },
+  {
+    "word": "writer",
+    "phonetic": "/ˈraɪtə(r)/",
+    "pos": "n.",
+    "meaning": "作家；作者；撰稿人",
+    "forms": "write v. 写；writing n. 写作；written adj. 书面的",
+    "family": [
+      "write v. 写",
+      "writing n. 写作",
+      "written adj. 书面的"
+    ],
+    "collocations": [
+      "a famous writer",
+      "science writer",
+      "screenwriter n. 编剧"
+    ],
+    "collocationTranslations": [
+      "著名作家",
+      "科学类作者",
+      "编剧"
+    ],
+    "example": "The writer is working on a new novel.",
+    "translation": "这位作家正在创作一部新小说。",
+    "note": "writer可指书籍作者、记者或各类撰稿人。"
+  },
+  {
+    "word": "writing",
+    "phonetic": "/ˈraɪtɪŋ/",
+    "pos": "n.",
+    "meaning": "写作；书写；著作",
+    "forms": "write v. 写；writer n. 作家；written adj. 书面的",
+    "family": [
+      "write v. 写",
+      "writer n. 作家",
+      "written adj. 书面的"
+    ],
+    "collocations": [
+      "creative writing",
+      "writing skills",
+      "in writing"
+    ],
+    "collocationTranslations": [
+      "创意写作",
+      "写作技巧",
+      "以书面形式"
+    ],
+    "example": "Writing regularly can improve your English.",
+    "translation": "经常写作可以提高你的英语水平。",
+    "note": "writing既可指写作活动，也可指书面作品；in writing表示以书面形式。"
+  },
+  {
+    "word": "wrong",
+    "phonetic": "/rɒŋ/",
+    "pos": "adj./adv./n.",
+    "meaning": "错误的；不正确地；不公正",
+    "forms": "wrongly adv. 错误地；wrongdoing n. 不法行为；wrongful adj. 不正当的",
+    "family": [
+      "wrongly adv. 错误地",
+      "wrongdoing n. 不法行为",
+      "wrongful adj. 不正当的"
+    ],
+    "collocations": [
+      "get sth. wrong",
+      "go wrong",
+      "wrong answer"
+    ],
+    "collocationTranslations": [
+      "把某事弄错",
+      "出错；发生故障",
+      "错误答案"
+    ],
+    "example": "I got the answer wrong.",
+    "translation": "我把答案弄错了。",
+    "note": "wrong可作形容词、副词或名词；get sth. wrong表示把某事弄错。"
+  },
+  {
+    "word": "youth",
+    "phonetic": "/juːθ/",
+    "pos": "n.",
+    "meaning": "青年；青春；年轻人",
+    "forms": "youthful adj. 年轻的；youthfully adv. 年轻地；youthfulness n. 青春",
+    "family": [
+      "youthful adj. 年轻的",
+      "youthfully adv. 年轻地",
+      "youthfulness n. 青春"
+    ],
+    "collocations": [
+      "youth culture",
+      "in one's youth",
+      "youth employment"
+    ],
+    "collocationTranslations": [
+      "青年文化",
+      "在某人的青年时期",
+      "青年就业"
+    ],
+    "example": "The festival celebrates youth culture.",
+    "translation": "这个节日庆祝青年文化。",
+    "note": "youth可指青年时期或年轻人群体；作集合概念时常用单数。"
+  },
+  {
+    "word": "zone",
+    "phonetic": "/zəʊn/",
+    "pos": "n./v.",
+    "meaning": "区域；地带；分区",
+    "forms": "zonal adj. 区域的；zone out phr. 走神；time zone n. 时区",
+    "family": [
+      "zonal adj. 区域的",
+      "zone out phr. 走神",
+      "time zone n. 时区"
+    ],
+    "collocations": [
+      "time zone",
+      "danger zone",
+      "in the zone"
+    ],
+    "collocationTranslations": [
+      "时区",
+      "危险区域",
+      "状态极佳；全神贯注"
+    ],
+    "example": "Japan is in a different time zone from China.",
+    "translation": "日本和中国处于不同的时区。",
+    "note": "zone可指地理区域或功能区；time zone表示时区。"
+  },
+  {
+    "word": "zero",
+    "phonetic": "/ˈzɪərəʊ/",
+    "pos": "num./n./v.",
+    "meaning": "零；零度；归零",
+    "forms": "zero-based adj. 从零开始的；zero out phr. 归零；zero-sum adj. 零和的",
+    "family": [
+      "zero-based adj. 从零开始的",
+      "zero out phr. 归零",
+      "zero-sum adj. 零和的"
+    ],
+    "collocations": [
+      "zero tolerance",
+      "below zero",
+      "zero in on"
+    ],
+    "collocationTranslations": [
+      "零容忍",
+      "零度以下",
+      "把注意力集中于"
+    ],
+    "example": "The temperature fell below zero.",
+    "translation": "气温降到了零度以下。",
+    "note": "zero既可作数字也可作名词；zero in on表示集中注意力于。"
+  },
+  {
+    "word": "welfare",
+    "phonetic": "/ˈwelfeə(r)/",
+    "pos": "n.",
+    "meaning": "福利；幸福；社会保障",
+    "forms": "welfare state 福利国家；welfare worker 社会福利工作者；well-being n. 幸福",
+    "family": [
+      "welfare state 福利国家",
+      "welfare worker 社会福利工作者",
+      "well-being n. 幸福"
+    ],
+    "collocations": [
+      "social welfare",
+      "child welfare",
+      "welfare system"
+    ],
+    "collocationTranslations": [
+      "社会福利",
+      "儿童福利",
+      "福利制度"
+    ],
+    "example": "The policy aims to improve social welfare.",
+    "translation": "这项政策旨在改善社会福利。",
+    "note": "welfare指个人幸福或社会福利保障；well-being也表示身心健康和幸福。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
