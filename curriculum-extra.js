@@ -31,7 +31,7 @@ for (const [subject, lessons] of Object.entries(EXTRA_LESSONS)) {
 
 /* 第三批系统课程：扩展到后续必修与选择性必修核心模块。 */
 const makePocketLesson = (x) => ({
- chapter:x.chapter,title:x.title,level:"核心知识",summary:x.summary,
+ chapter:x.chapter,title:x.title,level:x.level||"核心知识",summary:x.summary,
  concept:x.concept,theory:x.theory,formula:x.formula||"",
  example:{q:x.q,analysis:x.analysis,answer:x.answer},
  mistakes:x.mistakes,extension:x.extension,
