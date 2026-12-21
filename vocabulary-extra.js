@@ -14569,6 +14569,630 @@ const VOCAB_EXTRA = [
     "example": "He has a tendency to worry too much.",
     "translation": "他容易过度担心。",
     "note": "have a tendency to do表示有做某事的倾向。"
+  },
+  {
+    "word": "widespread",
+    "phonetic": "/ˈwaɪdspred/",
+    "pos": "adj.",
+    "meaning": "广泛的；普遍的；分布广的",
+    "forms": "spread v. 传播；widely adv. 广泛地；widespreadly adv. 广泛地",
+    "family": [
+      "spread v. 传播",
+      "widely adv. 广泛地",
+      "widespreadly adv. 广泛地"
+    ],
+    "collocations": [
+      "widespread use",
+      "widespread support",
+      "widespread damage"
+    ],
+    "collocationTranslations": [
+      "广泛使用",
+      "广泛支持",
+      "大范围破坏"
+    ],
+    "example": "The disease caused widespread concern.",
+    "translation": "这种疾病引起了广泛关注。",
+    "note": "widespread强调分布或影响范围广，常修饰use、support、damage等。"
+  },
+  {
+    "word": "withdraw",
+    "phonetic": "/wɪðˈdrɔː/",
+    "pos": "v.",
+    "meaning": "撤回；撤退；提取；退出",
+    "forms": "withdrew 过去式；withdrawn 过去分词；withdrawal n. 撤回；提取",
+    "family": [
+      "withdrew 过去式",
+      "withdrawn 过去分词",
+      "withdrawal n. 撤回"
+    ],
+    "collocations": [
+      "withdraw money",
+      "withdraw from a competition",
+      "withdraw an offer"
+    ],
+    "collocationTranslations": [
+      "取钱",
+      "退出比赛",
+      "撤回提议"
+    ],
+    "example": "He decided to withdraw from the competition.",
+    "translation": "他决定退出比赛。",
+    "note": "withdraw是不规则动词：withdraw— withdrew—withdrawn；withdraw from表示退出。"
+  },
+  {
+    "word": "withdrawal",
+    "phonetic": "/wɪðˈdrɔːəl/",
+    "pos": "n.",
+    "meaning": "撤回；退出；取款；戒断",
+    "forms": "withdraw v. 撤回；withdrawn adj. 内向的；withdrawable adj. 可提取的",
+    "family": [
+      "withdraw v. 撤回",
+      "withdrawn adj. 内向的",
+      "withdrawable adj. 可提取的"
+    ],
+    "collocations": [
+      "withdrawal symptoms",
+      "withdrawal from",
+      "cash withdrawal"
+    ],
+    "collocationTranslations": [
+      "戒断症状",
+      "退出……",
+      "现金取款"
+    ],
+    "example": "The bank allows cash withdrawal at any time.",
+    "translation": "这家银行允许随时提取现金。",
+    "note": "withdrawal可指退出、取款或戒断反应，需结合语境。"
+  },
+  {
+    "word": "witness",
+    "phonetic": "/ˈwɪtnəs/",
+    "pos": "n./v.",
+    "meaning": "目击者；证人；目睹；见证",
+    "forms": "witnessed adj. 目睹的；witnessing n. 见证；eyewitness n. 目击者",
+    "family": [
+      "witnessed adj. 目睹的",
+      "witnessing n. 见证",
+      "eyewitness n. 目击者"
+    ],
+    "collocations": [
+      "witness an event",
+      "a key witness",
+      "bear witness to"
+    ],
+    "collocationTranslations": [
+      "目睹一件事",
+      "关键证人",
+      "为……作证；见证"
+    ],
+    "example": "She witnessed the accident.",
+    "translation": "她目睹了这场事故。",
+    "note": "witness既可作名词也可作动词；bear witness to表示见证或证明。"
+  },
+  {
+    "word": "workforce",
+    "phonetic": "/ˈwɜːkfɔːs/",
+    "pos": "n.",
+    "meaning": "劳动力；员工总数；劳动人口",
+    "forms": "work n./v. 工作；worker n. 工人；workplace n. 工作场所",
+    "family": [
+      "work n./v. 工作",
+      "worker n. 工人",
+      "workplace n. 工作场所"
+    ],
+    "collocations": [
+      "skilled workforce",
+      "workforce development",
+      "the entire workforce"
+    ],
+    "collocationTranslations": [
+      "熟练劳动力",
+      "劳动力发展",
+      "全体员工"
+    ],
+    "example": "The company is training its workforce.",
+    "translation": "公司正在培训员工。",
+    "note": "workforce通常指一个组织或地区的全体劳动者。"
+  },
+  {
+    "word": "workshop",
+    "phonetic": "/ˈwɜːkʃɒp/",
+    "pos": "n.",
+    "meaning": "车间；研讨会；工作坊",
+    "forms": "workshop-based adj. 以工作坊为基础的；workshop leader 工作坊主持人",
+    "family": [
+      "workshop-based adj. 以工作坊为基础的",
+      "workshop leader 工作坊主持人"
+    ],
+    "collocations": [
+      "attend a workshop",
+      "writing workshop",
+      "workshop discussion"
+    ],
+    "collocationTranslations": [
+      "参加研讨会",
+      "写作工作坊",
+      "工作坊讨论"
+    ],
+    "example": "I attended a workshop on creative writing.",
+    "translation": "我参加了一场关于创意写作的工作坊。",
+    "note": "workshop可指实际生产车间，也可指互动式研讨会。"
+  },
+  {
+    "word": "worthwhile",
+    "phonetic": "/ˌwɜːθˈwaɪl/",
+    "pos": "adj.",
+    "meaning": "值得花时间/精力的；有意义的",
+    "forms": "worth adj./n. 值得；worthy adj. 值得尊敬的；worthwhile activity 有意义的活动",
+    "family": [
+      "worth adj./n. 值得",
+      "worthy adj. 值得尊敬的",
+      "worthwhile activity 有意义的活动"
+    ],
+    "collocations": [
+      "a worthwhile experience",
+      "be worthwhile doing",
+      "a worthwhile goal"
+    ],
+    "collocationTranslations": [
+      "有意义的经历",
+      "值得做某事",
+      "值得追求的目标"
+    ],
+    "example": "Volunteering is a worthwhile experience.",
+    "translation": "做志愿者是一段有意义的经历。",
+    "note": "worthwhile表示值得投入时间或精力；可用It is worthwhile to do/doing。"
+  },
+  {
+    "word": "wrap",
+    "phonetic": "/ræp/",
+    "pos": "v./n.",
+    "meaning": "包裹；包扎；结束；包装材料",
+    "forms": "wrapped adj. 包好的；wrapper n. 包装纸；wrapping n. 包装",
+    "family": [
+      "wrapped adj. 包好的",
+      "wrapper n. 包装纸",
+      "wrapping n. 包装"
+    ],
+    "collocations": [
+      "wrap up a meeting",
+      "wrap a gift",
+      "be wrapped in"
+    ],
+    "collocationTranslations": [
+      "结束会议",
+      "包装礼物",
+      "被包裹在……中"
+    ],
+    "example": "She wrapped the gift in colourful paper.",
+    "translation": "她用彩纸包装了礼物。",
+    "note": "wrap up可表示结束或总结；wrap sth. in表示用……包裹某物。"
+  },
+  {
+    "word": "worry",
+    "phonetic": "/ˈwʌri/",
+    "pos": "v./n.",
+    "meaning": "担心；使担忧；烦恼",
+    "forms": "worried adj. 担心的；worrying adj. 令人担忧的；worryingly adv. 令人担忧地",
+    "family": [
+      "worried adj. 担心的",
+      "worrying adj. 令人担忧的",
+      "worryingly adv. 令人担忧地"
+    ],
+    "collocations": [
+      "worry about",
+      "be worried about",
+      "cause worry"
+    ],
+    "collocationTranslations": [
+      "担心……",
+      "为……担心",
+      "引起担忧"
+    ],
+    "example": "Don't worry about making mistakes.",
+    "translation": "不要担心犯错。",
+    "note": "worry about表示担心某事；be worried about表示处于担心状态。"
+  },
+  {
+    "word": "worship",
+    "phonetic": "/ˈwɜːʃɪp/",
+    "pos": "n./v.",
+    "meaning": "崇拜；敬奉；礼拜",
+    "forms": "worshipper n. 崇拜者；worshipful adj. 崇敬的；worshipping n. 崇拜",
+    "family": [
+      "worshipper n. 崇拜者",
+      "worshipful adj. 崇敬的",
+      "worshipping n. 崇拜"
+    ],
+    "collocations": [
+      "worship a god",
+      "worship service",
+      "hero worship"
+    ],
+    "collocationTranslations": [
+      "敬奉神明",
+      "礼拜仪式",
+      "英雄崇拜"
+    ],
+    "example": "The building is used for worship.",
+    "translation": "这座建筑用于礼拜。",
+    "note": "worship可指宗教敬拜，也可指对人物的过度崇拜。"
+  },
+  {
+    "word": "wound",
+    "phonetic": "/wuːnd/",
+    "pos": "n./v.",
+    "meaning": "伤口；创伤；使受伤",
+    "forms": "wounded adj. 受伤的；wounding adj. 伤人的；wound过去式/过去分词（wind的另一读音时注意区分）",
+    "family": [
+      "wounded adj. 受伤的",
+      "wounding adj. 伤人的",
+      "wound过去式/过去分词（wind的另一读音时注意区分）"
+    ],
+    "collocations": [
+      "a serious wound",
+      "wound one's pride",
+      "be wounded in"
+    ],
+    "collocationTranslations": [
+      "严重伤口",
+      "伤害某人的自尊",
+      "在……部位受伤"
+    ],
+    "example": "The soldier was wounded in the leg.",
+    "translation": "这名士兵腿部受了伤。",
+    "note": "wound作名词表示伤口，作动词表示使受伤；与wind的过去式拼写相同但读音不同。"
+  },
+  {
+    "word": "yell",
+    "phonetic": "/jel/",
+    "pos": "v./n.",
+    "meaning": "大喊；叫喊；喊声",
+    "forms": "yelling n. 喊叫；yelled 过去式/过去分词；yeller n. 喊叫者",
+    "family": [
+      "yelling n. 喊叫",
+      "yelled 过去式/过去分词",
+      "yeller n. 喊叫者"
+    ],
+    "collocations": [
+      "yell at sb.",
+      "yell for help",
+      "yell with excitement"
+    ],
+    "collocationTranslations": [
+      "对某人大喊",
+      "大声呼救",
+      "兴奋地大叫"
+    ],
+    "example": "He yelled for help when he fell.",
+    "translation": "他摔倒时大声呼救。",
+    "note": "yell通常指声音很大的喊叫；yell at sb.常带有生气或责备意味。"
+  },
+  {
+    "word": "yesterday",
+    "phonetic": "/ˈjestədeɪ/",
+    "pos": "adv./n.",
+    "meaning": "昨天；不久前；往昔",
+    "forms": "yesteryear n. 往昔；yesterday's adj. 昨天的；the day before yesterday 前天",
+    "family": [
+      "yesteryear n. 往昔",
+      "yesterday's adj. 昨天的",
+      "the day before yesterday 前天"
+    ],
+    "collocations": [
+      "yesterday morning",
+      "the day before yesterday",
+      "as recently as yesterday"
+    ],
+    "collocationTranslations": [
+      "昨天早上",
+      "前天",
+      "就在昨天"
+    ],
+    "example": "I saw her yesterday morning.",
+    "translation": "我昨天早上见过她。",
+    "note": "yesterday通常与一般过去时连用；the day before yesterday表示前天。"
+  },
+  {
+    "word": "yet",
+    "phonetic": "/jet/",
+    "pos": "adv./conj.",
+    "meaning": "还；尚；然而；到目前为止",
+    "forms": "not yet 还没有；yet another 又一个；as yet 迄今为止",
+    "family": [
+      "not yet 还没有",
+      "yet another 又一个",
+      "as yet 迄今为止"
+    ],
+    "collocations": [
+      "not yet",
+      "have yet to do",
+      "and yet"
+    ],
+    "collocationTranslations": [
+      "还没有",
+      "尚未做某事",
+      "然而；可是"
+    ],
+    "example": "The train has not arrived yet.",
+    "translation": "火车还没有到。",
+    "note": "yet常用于疑问句和否定句；have yet to do表示尚未做某事。"
+  },
+  {
+    "word": "yield",
+    "phonetic": "/jiːld/",
+    "pos": "v./n.",
+    "meaning": "产生；屈服；让步；产量",
+    "forms": "yielded 过去式/过去分词；yielding adj. 易屈服的；high-yield adj. 高产的",
+    "family": [
+      "yielded 过去式/过去分词",
+      "yielding adj. 易屈服的",
+      "high-yield adj. 高产的"
+    ],
+    "collocations": [
+      "yield results",
+      "yield to pressure",
+      "crop yield"
+    ],
+    "collocationTranslations": [
+      "产生结果",
+      "屈服于压力",
+      "农作物产量"
+    ],
+    "example": "The new method yielded good results.",
+    "translation": "这种新方法取得了良好效果。",
+    "note": "yield可表示产生结果、屈服或产量；yield to表示向……让步。"
+  },
+  {
+    "word": "youngster",
+    "phonetic": "/ˈjʌŋstə(r)/",
+    "pos": "n.",
+    "meaning": "年轻人；少年；儿童",
+    "forms": "young adj. 年轻的；youngster n. 年轻人；youngish adj. 稍年轻的",
+    "family": [
+      "young adj. 年轻的",
+      "youngster n. 年轻人",
+      "youngish adj. 稍年轻的"
+    ],
+    "collocations": [
+      "youngsters today",
+      "a group of youngsters",
+      "help youngsters"
+    ],
+    "collocationTranslations": [
+      "如今的年轻人",
+      "一群年轻人",
+      "帮助青少年"
+    ],
+    "example": "The programme is designed for young people and youngsters.",
+    "translation": "这个项目是为年轻人和青少年设计的。",
+    "note": "youngster通常指儿童或年轻人，语气较口语。"
+  },
+  {
+    "word": "yourself",
+    "phonetic": "/jɔːˈself/",
+    "pos": "pron.",
+    "meaning": "你自己；亲自；独自",
+    "forms": "yourselves pron. 你们自己；self-esteem n. 自尊；self-confidence n. 自信",
+    "family": [
+      "yourselves pron. 你们自己",
+      "self-esteem n. 自尊",
+      "self-confidence n. 自信"
+    ],
+    "collocations": [
+      "by yourself",
+      "help yourself",
+      "be yourself"
+    ],
+    "collocationTranslations": [
+      "独自；靠自己",
+      "请自便；请随意",
+      "做你自己"
+    ],
+    "example": "You should try to solve the problem yourself.",
+    "translation": "你应该自己试着解决这个问题。",
+    "note": "yourself用于单数；by yourself表示独自，help yourself表示请自便。"
+  },
+  {
+    "word": "yourselves",
+    "phonetic": "/jɔːˈselvz/",
+    "pos": "pron.",
+    "meaning": "你们自己；亲自",
+    "forms": "yourself pron. 你自己；self-confidence n. 自信；self-respect n. 自尊",
+    "family": [
+      "yourself pron. 你自己",
+      "self-confidence n. 自信",
+      "self-respect n. 自尊"
+    ],
+    "collocations": [
+      "by yourselves",
+      "help yourselves",
+      "enjoy yourselves"
+    ],
+    "collocationTranslations": [
+      "你们独自；靠你们自己",
+      "请随意；请自便",
+      "玩得开心"
+    ],
+    "example": "Please make yourselves at home.",
+    "translation": "请不要拘束。",
+    "note": "yourselves是you的反身代词复数形式；enjoy yourselves表示玩得开心。"
+  },
+  {
+    "word": "yearly",
+    "phonetic": "/ˈjɪəli/",
+    "pos": "adj./adv.",
+    "meaning": "每年的；一年一次地",
+    "forms": "year n. 年；annually adv. 每年；year-round adj./adv. 全年的",
+    "family": [
+      "year n. 年",
+      "annually adv. 每年",
+      "year-round adj./adv. 全年的"
+    ],
+    "collocations": [
+      "yearly report",
+      "yearly income",
+      "once yearly"
+    ],
+    "collocationTranslations": [
+      "年度报告",
+      "年收入",
+      "每年一次"
+    ],
+    "example": "The company publishes a yearly report.",
+    "translation": "公司每年发布一份年度报告。",
+    "note": "yearly可作形容词或副词；annually也表示每年。"
+  },
+  {
+    "word": "youthful",
+    "phonetic": "/ˈjuːθfl/",
+    "pos": "adj.",
+    "meaning": "年轻的；有朝气的；青春的",
+    "forms": "youth n. 青年；youthfully adv. 年轻地；youthfulness n. 青春活力",
+    "family": [
+      "youth n. 青年",
+      "youthfully adv. 年轻地",
+      "youthfulness n. 青春活力"
+    ],
+    "collocations": [
+      "youthful energy",
+      "a youthful appearance",
+      "youthful enthusiasm"
+    ],
+    "collocationTranslations": [
+      "青春活力",
+      "年轻的外表",
+      "年轻人的热情"
+    ],
+    "example": "She has a youthful energy.",
+    "translation": "她充满青春活力。",
+    "note": "youthful强调年轻、有朝气；youth是名词。"
+  },
+  {
+    "word": "x-ray",
+    "phonetic": "/ˈeks reɪ/",
+    "pos": "n./v.",
+    "meaning": "X射线；X光片；用X光检查",
+    "forms": "X-rayed adj. 经X光检查的；X-raying n. X光检查；radiography n. 放射摄影",
+    "family": [
+      "X-rayed adj. 经X光检查的",
+      "X-raying n. X光检查",
+      "radiography n. 放射摄影"
+    ],
+    "collocations": [
+      "X-ray image",
+      "chest X-ray",
+      "have an X-ray"
+    ],
+    "collocationTranslations": [
+      "X光图像",
+      "胸部X光检查",
+      "做X光检查"
+    ],
+    "example": "The doctor ordered a chest X-ray.",
+    "translation": "医生安排了一次胸部X光检查。",
+    "note": "X-ray可指射线、影像或检查；have an X-ray表示做X光检查。"
+  },
+  {
+    "word": "xenon",
+    "phonetic": "/ˈzenɒn/",
+    "pos": "n.",
+    "meaning": "氙（化学元素）",
+    "forms": "xenon gas 氙气；xenon lamp 氙灯；xenon-based adj. 基于氙的",
+    "family": [
+      "xenon gas 氙气",
+      "xenon lamp 氙灯",
+      "xenon-based adj. 基于氙的"
+    ],
+    "collocations": [
+      "xenon gas",
+      "xenon lamp",
+      "xenon headlights"
+    ],
+    "collocationTranslations": [
+      "氙气",
+      "氙灯",
+      "氙气车灯"
+    ],
+    "example": "Xenon is a noble gas.",
+    "translation": "氙是一种稀有气体。",
+    "note": "xenon是化学元素氙，元素符号为Xe。"
+  },
+  {
+    "word": "yawn",
+    "phonetic": "/jɔːn/",
+    "pos": "v./n.",
+    "meaning": "打哈欠；哈欠",
+    "forms": "yawning adj. 打哈欠的；yawned 过去式/过去分词；yawner n. 打哈欠的人",
+    "family": [
+      "yawning adj. 打哈欠的",
+      "yawned 过去式/过去分词",
+      "yawner n. 打哈欠的人"
+    ],
+    "collocations": [
+      "give a yawn",
+      "yawn widely",
+      "can't stop yawning"
+    ],
+    "collocationTranslations": [
+      "打一个哈欠",
+      "大大地打哈欠",
+      "忍不住打哈欠"
+    ],
+    "example": "He began to yawn during the lecture.",
+    "translation": "他在讲座期间开始打哈欠。",
+    "note": "yawn既可作动词也可作名词；give a yawn表示打一个哈欠。"
+  },
+  {
+    "word": "yard",
+    "phonetic": "/jɑːd/",
+    "pos": "n.",
+    "meaning": "院子；场地；码（长度单位）",
+    "forms": "yardage n. 码数；yardstick n. 码尺；backyard n. 后院",
+    "family": [
+      "yardage n. 码数",
+      "yardstick n. 码尺",
+      "backyard n. 后院"
+    ],
+    "collocations": [
+      "in the yard",
+      "back yard",
+      "a yard long"
+    ],
+    "collocationTranslations": [
+      "在院子里",
+      "后院",
+      "一 yard长"
+    ],
+    "example": "The children are playing in the yard.",
+    "translation": "孩子们正在院子里玩。",
+    "note": "yard可指院子或长度单位码，1 yard约等于0.9144米。"
+  },
+  {
+    "word": "yarn",
+    "phonetic": "/jɑːn/",
+    "pos": "n.",
+    "meaning": "纱线；毛线；故事（口语）",
+    "forms": "yarn-dyed adj. 色织的；yarn-based adj. 纱线制的；yarn spinning 纺纱",
+    "family": [
+      "yarn-dyed adj. 色织的",
+      "yarn-based adj. 纱线制的",
+      "yarn spinning 纺纱"
+    ],
+    "collocations": [
+      "a ball of yarn",
+      "wool yarn",
+      "spin a yarn"
+    ],
+    "collocationTranslations": [
+      "一团毛线",
+      "羊毛纱线",
+      "讲故事；编故事"
+    ],
+    "example": "She bought a ball of wool yarn.",
+    "translation": "她买了一团羊毛线。",
+    "note": "yarn可指纱线，也可在口语中指故事；spin a yarn表示讲故事。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
