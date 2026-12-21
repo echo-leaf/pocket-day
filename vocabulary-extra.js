@@ -10094,6 +10094,631 @@ const VOCAB_EXTRA = [
     "example": "Online learning has become a growing trend.",
     "translation": "在线学习已经成为一种日益增长的趋势。",
     "note": "trend常与current/growing/follow连用，表示发展方向或潮流。"
+  },
+  {
+    "word": "understand",
+    "phonetic": "/ˌʌndəˈstænd/",
+    "pos": "v.",
+    "meaning": "理解；明白；了解；认为",
+    "forms": "understanding n. 理解；understood 过去式/过去分词；understandable adj. 可理解的",
+    "family": [
+      "understanding n. 理解",
+      "understood 过去式/过去分词",
+      "understandable adj. 可理解的"
+    ],
+    "collocations": [
+      "understand the meaning",
+      "make oneself understood",
+      "come to understand"
+    ],
+    "collocationTranslations": [
+      "理解含义",
+      "使别人明白自己的意思",
+      "逐渐理解"
+    ],
+    "example": "I didn't understand the question at first.",
+    "translation": "起初我没有理解这个问题。",
+    "note": "understand的过去式和过去分词均为understood；make oneself understood表示让别人理解自己。"
+  },
+  {
+    "word": "undertake",
+    "phonetic": "/ˌʌndəˈteɪk/",
+    "pos": "v.",
+    "meaning": "承担；着手做；承诺",
+    "forms": "undertook 过去式；undertaken 过去分词；undertaking n. 任务；事业",
+    "family": [
+      "undertook 过去式",
+      "undertaken 过去分词",
+      "undertaking n. 任务"
+    ],
+    "collocations": [
+      "undertake a task",
+      "undertake research",
+      "undertake to do"
+    ],
+    "collocationTranslations": [
+      "承担任务",
+      "开展研究",
+      "承诺做某事"
+    ],
+    "example": "The team undertook a detailed study.",
+    "translation": "团队开展了一项详细研究。",
+    "note": "undertake较正式，表示承担责任或着手进行重要工作。"
+  },
+  {
+    "word": "unemployment",
+    "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+    "pos": "n.",
+    "meaning": "失业；失业人数",
+    "forms": "unemployed adj. 失业的；employ v. 雇用；employment n. 就业",
+    "family": [
+      "unemployed adj. 失业的",
+      "employ v. 雇用",
+      "employment n. 就业"
+    ],
+    "collocations": [
+      "unemployment rate",
+      "reduce unemployment",
+      "long-term unemployment"
+    ],
+    "collocationTranslations": [
+      "失业率",
+      "减少失业",
+      "长期失业"
+    ],
+    "example": "The government is trying to reduce unemployment.",
+    "translation": "政府正在努力减少失业。",
+    "note": "unemployment通常不可数；unemployment rate表示失业率。"
+  },
+  {
+    "word": "unique",
+    "phonetic": "/juˈniːk/",
+    "pos": "adj.",
+    "meaning": "独特的；唯一的；独一无二的",
+    "forms": "uniquely adv. 独特地；uniqueness n. 独特性；unique selling point n. 独特卖点",
+    "family": [
+      "uniquely adv. 独特地",
+      "uniqueness n. 独特性",
+      "unique selling point n. 独特卖点"
+    ],
+    "collocations": [
+      "a unique opportunity",
+      "unique feature",
+      "be unique to"
+    ],
+    "collocationTranslations": [
+      "难得的机会",
+      "独特特征",
+      "为……所特有"
+    ],
+    "example": "Each person has a unique way of learning.",
+    "translation": "每个人都有独特的学习方式。",
+    "note": "unique强调独一无二；be unique to表示为某地或某群体所特有。"
+  },
+  {
+    "word": "unite",
+    "phonetic": "/juˈnaɪt/",
+    "pos": "v.",
+    "meaning": "联合；团结；统一",
+    "forms": "unity n. 团结；united adj. 联合的；unification n. 统一",
+    "family": [
+      "unity n. 团结",
+      "united adj. 联合的",
+      "unification n. 统一"
+    ],
+    "collocations": [
+      "unite to do",
+      "unite against",
+      "united efforts"
+    ],
+    "collocationTranslations": [
+      "联合起来做某事",
+      "联合起来反对",
+      "共同努力"
+    ],
+    "example": "The community united to help the family.",
+    "translation": "社区团结起来帮助这个家庭。",
+    "note": "unite表示使人或团体联合；unity是名词“团结”。"
+  },
+  {
+    "word": "unity",
+    "phonetic": "/ˈjuːnəti/",
+    "pos": "n.",
+    "meaning": "团结；统一；整体性",
+    "forms": "unite v. 联合；united adj. 团结的；unit n. 单位",
+    "family": [
+      "unite v. 联合",
+      "united adj. 团结的",
+      "unit n. 单位"
+    ],
+    "collocations": [
+      "national unity",
+      "unity of purpose",
+      "promote unity"
+    ],
+    "collocationTranslations": [
+      "国家团结",
+      "目标一致",
+      "促进团结"
+    ],
+    "example": "The event helped promote unity.",
+    "translation": "这次活动有助于促进团结。",
+    "note": "unity强调团结或整体性；unit表示单位或单元。"
+  },
+  {
+    "word": "universal",
+    "phonetic": "/ˌjuːnɪˈvɜːsl/",
+    "pos": "adj.",
+    "meaning": "普遍的；全世界的；通用的",
+    "forms": "universally adv. 普遍地；universe n. 宇宙；universality n. 普遍性",
+    "family": [
+      "universally adv. 普遍地",
+      "universe n. 宇宙",
+      "universality n. 普遍性"
+    ],
+    "collocations": [
+      "universal truth",
+      "universal access",
+      "universal language"
+    ],
+    "collocationTranslations": [
+      "普遍真理",
+      "普遍可及；人人可用",
+      "通用语言"
+    ],
+    "example": "The need for friendship is universal.",
+    "translation": "对友谊的需求是普遍存在的。",
+    "note": "universal表示普遍适用的；universe表示宇宙。"
+  },
+  {
+    "word": "universe",
+    "phonetic": "/ˈjuːnɪvɜːs/",
+    "pos": "n.",
+    "meaning": "宇宙；天地万物；领域",
+    "forms": "universal adj. 普遍的；universally adv. 普遍地；universalism n. 普遍主义",
+    "family": [
+      "universal adj. 普遍的",
+      "universally adv. 普遍地",
+      "universalism n. 普遍主义"
+    ],
+    "collocations": [
+      "the universe",
+      "the universe of knowledge",
+      "universe of possibilities"
+    ],
+    "collocationTranslations": [
+      "宇宙",
+      "知识领域",
+      "各种可能性"
+    ],
+    "example": "Scientists study the origin of the universe.",
+    "translation": "科学家研究宇宙的起源。",
+    "note": "universe通常指宇宙，也可比喻某个广阔领域。"
+  },
+  {
+    "word": "unless",
+    "phonetic": "/ənˈles/",
+    "pos": "conj.",
+    "meaning": "除非；如果不",
+    "forms": "if not 如果不；unless otherwise 除非另有说明；unless conj. 除非",
+    "family": [
+      "if not 如果不",
+      "unless otherwise 除非另有说明",
+      "unless conj. 除非"
+    ],
+    "collocations": [
+      "unless necessary",
+      "unless otherwise stated",
+      "unless you agree"
+    ],
+    "collocationTranslations": [
+      "除非有必要",
+      "除非另有说明",
+      "除非你同意"
+    ],
+    "example": "We will go unless it rains.",
+    "translation": "除非下雨，否则我们会去。",
+    "note": "unless引导条件状语从句，通常相当于if...not；从句常用一般现在时表将来。"
+  },
+  {
+    "word": "unlike",
+    "phonetic": "/ˌʌnˈlaɪk/",
+    "pos": "prep./adj.",
+    "meaning": "不像；与……不同；不同的",
+    "forms": "likeness n. 相似；unlikeness n. 不相似；unlike prep. 不像",
+    "family": [
+      "likeness n. 相似",
+      "unlikeness n. 不相似",
+      "unlike prep. 不像"
+    ],
+    "collocations": [
+      "unlike before",
+      "unlike sb. to do",
+      "be unlike"
+    ],
+    "collocationTranslations": [
+      "与以前不同",
+      "做某事不像某人的风格",
+      "与……不同"
+    ],
+    "example": "Unlike his brother, he enjoys reading.",
+    "translation": "与他的兄弟不同，他喜欢阅读。",
+    "note": "unlike是介词，后接名词或代词；不等同于dislike（不喜欢）。"
+  },
+  {
+    "word": "unlikely",
+    "phonetic": "/ʌnˈlaɪkli/",
+    "pos": "adj./adv.",
+    "meaning": "不太可能的；未必会",
+    "forms": "likely adj. 可能的；likelihood n. 可能性；unlikely adj. 不大可能的",
+    "family": [
+      "likely adj. 可能的",
+      "likelihood n. 可能性",
+      "unlikely adj. 不大可能的"
+    ],
+    "collocations": [
+      "be unlikely to do",
+      "highly unlikely",
+      "an unlikely event"
+    ],
+    "collocationTranslations": [
+      "不太可能做某事",
+      "极不可能",
+      "不太可能发生的事件"
+    ],
+    "example": "It is unlikely to snow here in summer.",
+    "translation": "这里夏天不太可能下雪。",
+    "note": "be unlikely to do表示不太可能做某事；likely的反义词是unlikely。"
+  },
+  {
+    "word": "update",
+    "phonetic": "/ˌʌpˈdeɪt/",
+    "pos": "v./n.",
+    "meaning": "更新；使现代化；最新消息",
+    "forms": "updated adj. 更新的；updating n. 更新；up-to-date adj. 最新的",
+    "family": [
+      "updated adj. 更新的",
+      "updating n. 更新",
+      "up-to-date adj. 最新的"
+    ],
+    "collocations": [
+      "update information",
+      "keep sb. updated",
+      "the latest update"
+    ],
+    "collocationTranslations": [
+      "更新信息",
+      "让某人了解最新情况",
+      "最新更新"
+    ],
+    "example": "Please update your contact information.",
+    "translation": "请更新你的联系信息。",
+    "note": "update可作动词或名词；keep sb. updated表示让某人随时了解情况。"
+  },
+  {
+    "word": "upon",
+    "phonetic": "/əˈpɒn/",
+    "pos": "prep.",
+    "meaning": "在……之上；一……就",
+    "forms": "on prep. 在……上；upon prep. 在……之上；upon doing 一……就",
+    "family": [
+      "on prep. 在……上",
+      "upon prep. 在……之上",
+      "upon doing 一……就"
+    ],
+    "collocations": [
+      "once upon a time",
+      "upon arrival",
+      "depend upon"
+    ],
+    "collocationTranslations": [
+      "从前",
+      "一到达",
+      "依靠；取决于"
+    ],
+    "example": "Upon arrival, please check in at the desk.",
+    "translation": "到达后请在服务台办理登记。",
+    "note": "upon较正式；upon doing相当于as soon as sb. does。"
+  },
+  {
+    "word": "upper",
+    "phonetic": "/ˈʌpə(r)/",
+    "pos": "adj./n.",
+    "meaning": "上面的；较高的；鞋帮",
+    "forms": "uppermost adj. 最上面的；upper-class adj. 上层社会的；upper limit n. 上限",
+    "family": [
+      "uppermost adj. 最上面的",
+      "upper-class adj. 上层社会的",
+      "upper limit n. 上限"
+    ],
+    "collocations": [
+      "upper floor",
+      "upper body",
+      "upper limit"
+    ],
+    "collocationTranslations": [
+      "上层楼面",
+      "上半身",
+      "上限"
+    ],
+    "example": "The office is on the upper floor.",
+    "translation": "办公室在楼上。",
+    "note": "upper表示位置或等级较高；upper body表示上半身。"
+  },
+  {
+    "word": "upset",
+    "phonetic": "/ʌpˈset/",
+    "pos": "adj./v./n.",
+    "meaning": "难过的；烦恼的；使心烦；打乱",
+    "forms": "upsetting adj. 令人难过的；upset 过去式/过去分词；upsettable adj. 易受影响的",
+    "family": [
+      "upsetting adj. 令人难过的",
+      "upset 过去式/过去分词",
+      "upsettable adj. 易受影响的"
+    ],
+    "collocations": [
+      "be upset about",
+      "upset the balance",
+      "feel upset"
+    ],
+    "collocationTranslations": [
+      "因……而难过",
+      "打破平衡",
+      "感到难过"
+    ],
+    "example": "She was upset about the result.",
+    "translation": "她对结果感到难过。",
+    "note": "upset可作形容词或动词；过去式和过去分词仍为upset。"
+  },
+  {
+    "word": "urban",
+    "phonetic": "/ˈɜːbən/",
+    "pos": "adj.",
+    "meaning": "城市的；都市的",
+    "forms": "urbanization n. 城市化；urbanize v. 使城市化；urbanized adj. 城市化的",
+    "family": [
+      "urbanization n. 城市化",
+      "urbanize v. 使城市化",
+      "urbanized adj. 城市化的"
+    ],
+    "collocations": [
+      "urban areas",
+      "urban development",
+      "urban life"
+    ],
+    "collocationTranslations": [
+      "城市地区",
+      "城市发展",
+      "城市生活"
+    ],
+    "example": "Urban areas are growing rapidly.",
+    "translation": "城市地区正在迅速扩张。",
+    "note": "urban与rural（乡村的）相对。"
+  },
+  {
+    "word": "urge",
+    "phonetic": "/ɜːdʒ/",
+    "pos": "v./n.",
+    "meaning": "敦促；力劝；强烈愿望",
+    "forms": "urgent adj. 紧急的；urgently adv. 紧急地；urgency n. 紧迫性",
+    "family": [
+      "urgent adj. 紧急的",
+      "urgently adv. 紧急地",
+      "urgency n. 紧迫性"
+    ],
+    "collocations": [
+      "urge sb. to do",
+      "feel the urge to",
+      "urge that"
+    ],
+    "collocationTranslations": [
+      "敦促某人做某事",
+      "有做某事的强烈愿望",
+      "强烈要求……"
+    ],
+    "example": "Doctors urge people to exercise regularly.",
+    "translation": "医生敦促人们定期锻炼。",
+    "note": "urge sb. to do表示敦促某人做某事；urge that后常用虚拟语气。"
+  },
+  {
+    "word": "urgent",
+    "phonetic": "/ˈɜːdʒənt/",
+    "pos": "adj.",
+    "meaning": "紧急的；急迫的",
+    "forms": "urgently adv. 紧急地；urgency n. 紧迫性；urge v. 敦促",
+    "family": [
+      "urgently adv. 紧急地",
+      "urgency n. 紧迫性",
+      "urge v. 敦促"
+    ],
+    "collocations": [
+      "urgent need",
+      "urgent action",
+      "an urgent message"
+    ],
+    "collocationTranslations": [
+      "迫切需要",
+      "紧急行动",
+      "紧急消息"
+    ],
+    "example": "The problem requires urgent attention.",
+    "translation": "这个问题需要紧急处理。",
+    "note": "urgent表示事情紧迫；urgently是副词。"
+  },
+  {
+    "word": "usage",
+    "phonetic": "/ˈjuːsɪdʒ/",
+    "pos": "n.",
+    "meaning": "用法；使用；使用量",
+    "forms": "use v./n. 使用；user n. 使用者；usable adj. 可用的",
+    "family": [
+      "use v./n. 使用",
+      "user n. 使用者",
+      "usable adj. 可用的"
+    ],
+    "collocations": [
+      "common usage",
+      "language usage",
+      "usage of energy"
+    ],
+    "collocationTranslations": [
+      "常见用法",
+      "语言用法",
+      "能源使用量"
+    ],
+    "example": "This dictionary explains common usage.",
+    "translation": "这本词典解释常见用法。",
+    "note": "usage强调使用方式或使用量；use是更广泛的使用。"
+  },
+  {
+    "word": "useful",
+    "phonetic": "/ˈjuːsfl/",
+    "pos": "adj.",
+    "meaning": "有用的；实用的",
+    "forms": "usefully adv. 有用地；usefulness n. 有用性；useless adj. 无用的",
+    "family": [
+      "usefully adv. 有用地",
+      "usefulness n. 有用性",
+      "useless adj. 无用的"
+    ],
+    "collocations": [
+      "be useful for",
+      "useful information",
+      "find sth. useful"
+    ],
+    "collocationTranslations": [
+      "对……有用",
+      "有用的信息",
+      "觉得某物有用"
+    ],
+    "example": "The website provides useful information.",
+    "translation": "这个网站提供有用的信息。",
+    "note": "be useful for表示对某用途有用；useful的反义词是useless。"
+  },
+  {
+    "word": "user",
+    "phonetic": "/ˈjuːzə(r)/",
+    "pos": "n.",
+    "meaning": "使用者；用户",
+    "forms": "use v./n. 使用；useful adj. 有用的；user-friendly adj. 用户友好的",
+    "family": [
+      "use v./n. 使用",
+      "useful adj. 有用的",
+      "user-friendly adj. 用户友好的"
+    ],
+    "collocations": [
+      "user guide",
+      "user account",
+      "user-friendly design"
+    ],
+    "collocationTranslations": [
+      "用户指南",
+      "用户账户",
+      "用户友好的设计"
+    ],
+    "example": "The app has a simple user-friendly design.",
+    "translation": "这款应用采用了简单易用的设计。",
+    "note": "user指使用产品或服务的人；user-friendly表示易于使用。"
+  },
+  {
+    "word": "usual",
+    "phonetic": "/ˈjuːʒuəl/",
+    "pos": "adj./n.",
+    "meaning": "通常的；惯常的；常态",
+    "forms": "usually adv. 通常；unusual adj. 不寻常的；usualness n. 通常性",
+    "family": [
+      "usually adv. 通常",
+      "unusual adj. 不寻常的",
+      "usualness n. 通常性"
+    ],
+    "collocations": [
+      "as usual",
+      "usual practice",
+      "than usual"
+    ],
+    "collocationTranslations": [
+      "像往常一样",
+      "惯常做法",
+      "比平时……"
+    ],
+    "example": "He arrived late as usual.",
+    "translation": "他像往常一样迟到了。",
+    "note": "as usual表示像往常一样；usually是频度副词。"
+  },
+  {
+    "word": "value",
+    "phonetic": "/ˈvæljuː/",
+    "pos": "n./v.",
+    "meaning": "价值；重要性；重视；估价",
+    "forms": "valuable adj. 有价值的；invaluable adj. 极有价值的；valuation n. 估价",
+    "family": [
+      "valuable adj. 有价值的",
+      "invaluable adj. 极有价值的",
+      "valuation n. 估价"
+    ],
+    "collocations": [
+      "the value of",
+      "place value on",
+      "good value for money"
+    ],
+    "collocationTranslations": [
+      "……的价值",
+      "重视……",
+      "物有所值"
+    ],
+    "example": "We should recognize the value of teamwork.",
+    "translation": "我们应该认识到团队合作的价值。",
+    "note": "value既可作名词也可作动词；place value on表示重视。"
+  },
+  {
+    "word": "variety",
+    "phonetic": "/vəˈraɪəti/",
+    "pos": "n.",
+    "meaning": "多样化；种类；变化",
+    "forms": "various adj. 各种各样的；vary v. 变化；varied adj. 多样的",
+    "family": [
+      "various adj. 各种各样的",
+      "vary v. 变化",
+      "varied adj. 多样的"
+    ],
+    "collocations": [
+      "a variety of",
+      "variety show",
+      "variety of choices"
+    ],
+    "collocationTranslations": [
+      "各种各样的",
+      "综艺节目",
+      "多种选择"
+    ],
+    "example": "The shop sells a variety of books.",
+    "translation": "这家商店出售各种各样的书。",
+    "note": "a variety of后接可数名词复数；variety强调多样性。"
+  },
+  {
+    "word": "various",
+    "phonetic": "/ˈveəriəs/",
+    "pos": "adj.",
+    "meaning": "各种各样的；不同的",
+    "forms": "variety n. 种类；variously adv. 以不同方式；variousness n. 多样性",
+    "family": [
+      "variety n. 种类",
+      "variously adv. 以不同方式",
+      "variousness n. 多样性"
+    ],
+    "collocations": [
+      "various reasons",
+      "various kinds of",
+      "for various purposes"
+    ],
+    "collocationTranslations": [
+      "各种原因",
+      "各种各样的",
+      "出于不同目的"
+    ],
+    "example": "People learn in various ways.",
+    "translation": "人们通过各种方式学习。",
+    "note": "various后接名词复数；various kinds of表示各种类型的。"
   }
 ];
 for (const item of VOCAB_EXTRA) { if (!VOCAB.some(existing => existing.word.toLowerCase() === item.word.toLowerCase())) VOCAB.push(item); }
