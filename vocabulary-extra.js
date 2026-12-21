@@ -7375,5 +7375,615 @@ const VOCAB_EXTRA = [
     "translation": "她设法按时完成了工作。",
     "note": "manage to do强调设法成功做到。"
   }
+,
+[
+  {
+    "word": "manner",
+    "phonetic": "/ˈmænə(r)/",
+    "pos": "n.",
+    "meaning": "方式；态度；礼貌",
+    "forms": "manners n. 礼貌；mannerly adj. 有礼貌的",
+    "family": [
+      "manners n. 礼貌",
+      "mannerly adj. 有礼貌的"
+    ],
+    "collocations": [
+      "in a ... manner",
+      "good manners",
+      "table manners"
+    ],
+    "collocationTranslations": [
+      "以……方式",
+      "有礼貌；良好的举止",
+      "餐桌礼仪"
+    ],
+    "example": "He spoke in a calm manner.",
+    "translation": "他以平静的方式讲话。",
+    "note": "manner表示方式时常与形容词连用；manners常用复数表示礼貌。"
+  },
+  {
+    "word": "manufacture",
+    "phonetic": "/ˌmænjuˈfæktʃə(r)/",
+    "pos": "v./n.",
+    "meaning": "大量制造；生产；制造业",
+    "forms": "manufacturer n. 制造商；manufacturing n. 制造业",
+    "family": [
+      "manufacturer n. 制造商",
+      "manufacturing n. 制造业"
+    ],
+    "collocations": [
+      "manufacture cars",
+      "mass production",
+      "manufacturing industry"
+    ],
+    "collocationTranslations": [
+      "制造汽车",
+      "大规模生产",
+      "制造业"
+    ],
+    "example": "The factory manufactures electric cars.",
+    "translation": "这家工厂生产电动汽车。",
+    "note": "manufacture强调工业化生产；manufacturer指制造商。"
+  },
+  {
+    "word": "mark",
+    "phonetic": "/mɑːk/",
+    "pos": "n./v.",
+    "meaning": "标记；分数；做记号；纪念",
+    "forms": "marks n. 分数；marked adj. 显著的；marker n. 标记物",
+    "family": [
+      "marks n. 分数",
+      "marked adj. 显著的",
+      "marker n. 标记物"
+    ],
+    "collocations": [
+      "mark an answer",
+      "get high marks",
+      "mark the occasion"
+    ],
+    "collocationTranslations": [
+      "标记答案",
+      "取得高分",
+      "纪念这一时刻"
+    ],
+    "example": "Please mark the correct answer.",
+    "translation": "请标出正确答案。",
+    "note": "mark作名词可表示分数或痕迹，作动词表示标记。"
+  },
+  {
+    "word": "material",
+    "phonetic": "/məˈtɪəriəl/",
+    "pos": "n./adj.",
+    "meaning": "材料；素材；物质的；重要的",
+    "forms": "materials n. 材料；materially adv. 实质上",
+    "family": [
+      "materials n. 材料",
+      "materially adv. 实质上"
+    ],
+    "collocations": [
+      "raw materials",
+      "study materials",
+      "material evidence"
+    ],
+    "collocationTranslations": [
+      "原材料",
+      "学习资料",
+      "重要证据；实质性证据"
+    ],
+    "example": "We need more study materials.",
+    "translation": "我们需要更多学习资料。",
+    "note": "material作名词常指材料或资料；作形容词可表示物质的或重要的。"
+  },
+  {
+    "word": "measure",
+    "phonetic": "/ˈmeʒə(r)/",
+    "pos": "v./n.",
+    "meaning": "测量；衡量；措施；计量单位",
+    "forms": "measurement n. 测量；measurable adj. 可测量的",
+    "family": [
+      "measurement n. 测量",
+      "measurable adj. 可测量的"
+    ],
+    "collocations": [
+      "measure the length",
+      "take measures to do",
+      "a measure of success"
+    ],
+    "collocationTranslations": [
+      "测量长度",
+      "采取措施做某事",
+      "衡量成功的标准"
+    ],
+    "example": "We must take measures to protect the river.",
+    "translation": "我们必须采取措施保护这条河。",
+    "note": "measure作“措施”时常用复数measures；measure up to表示达到标准。"
+  },
+  {
+    "word": "mention",
+    "phonetic": "/ˈmenʃn/",
+    "pos": "v./n.",
+    "meaning": "提到；提及；提及之事",
+    "forms": "mentioned adj. 提到的；mentionable adj. 值得提及的",
+    "family": [
+      "mentioned adj. 提到的",
+      "mentionable adj. 值得提及的"
+    ],
+    "collocations": [
+      "mention a problem",
+      "not to mention",
+      "don't mention it"
+    ],
+    "collocationTranslations": [
+      "提到一个问题",
+      "更不用说",
+      "不客气；别客气"
+    ],
+    "example": "She mentioned the plan at the meeting.",
+    "translation": "她在会上提到了这个计划。",
+    "note": "mention后可接名词、动名词或that从句；不说mention about。"
+  },
+  {
+    "word": "method",
+    "phonetic": "/ˈmeθəd/",
+    "pos": "n.",
+    "meaning": "方法；办法",
+    "forms": "methodical adj. 有条理的；methodology n. 方法论",
+    "family": [
+      "methodical adj. 有条理的",
+      "methodology n. 方法论"
+    ],
+    "collocations": [
+      "a method of learning",
+      "teaching methods",
+      "by this method"
+    ],
+    "collocationTranslations": [
+      "一种学习方法",
+      "教学方法",
+      "用这种方法"
+    ],
+    "example": "Reading aloud is an effective method of learning.",
+    "translation": "朗读是一种有效的学习方法。",
+    "note": "method of doing sth表示做某事的方法；way后常接to do或of doing。"
+  },
+  {
+    "word": "military",
+    "phonetic": "/ˈmɪlətri/",
+    "pos": "adj./n.",
+    "meaning": "军事的；军队",
+    "forms": "militarily adv. 在军事上；militarism n. 军国主义",
+    "family": [
+      "militarily adv. 在军事上",
+      "militarism n. 军国主义"
+    ],
+    "collocations": [
+      "military service",
+      "military training",
+      "military forces"
+    ],
+    "collocationTranslations": [
+      "兵役；服兵役",
+      "军事训练",
+      "军队"
+    ],
+    "example": "Military training requires discipline.",
+    "translation": "军事训练需要纪律。",
+    "note": "military通常作形容词；the military可表示军方或军队。"
+  },
+  {
+    "word": "mind",
+    "phonetic": "/maɪnd/",
+    "pos": "n./v.",
+    "meaning": "头脑；想法；介意；注意",
+    "forms": "mindful adj. 留心的；mindless adj. 不动脑的；remind v. 提醒",
+    "family": [
+      "mindful adj. 留心的",
+      "mindless adj. 不动脑的",
+      "remind v. 提醒"
+    ],
+    "collocations": [
+      "make up one's mind",
+      "keep in mind",
+      "mind doing sth"
+    ],
+    "collocationTranslations": [
+      "下定决心",
+      "记住；牢记",
+      "介意做某事"
+    ],
+    "example": "Please keep in mind that practice matters.",
+    "translation": "请记住，练习很重要。",
+    "note": "mind doing表示介意做某事；would you mind后接动名词。"
+  },
+  {
+    "word": "minor",
+    "phonetic": "/ˈmaɪnə(r)/",
+    "pos": "adj./n.",
+    "meaning": "较小的；次要的；未成年人；辅修科目",
+    "forms": "minority n. 少数；minimally adv. 最低限度地",
+    "family": [
+      "minority n. 少数",
+      "minimally adv. 最低限度地"
+    ],
+    "collocations": [
+      "a minor problem",
+      "minor changes",
+      "a minority of"
+    ],
+    "collocationTranslations": [
+      "小问题",
+      "小幅调整",
+      "少数的……"
+    ],
+    "example": "There are only minor differences between them.",
+    "translation": "它们之间只有细微差别。",
+    "note": "minor与major相对；the minority表示少数群体。"
+  },
+  {
+    "word": "mission",
+    "phonetic": "/ˈmɪʃn/",
+    "pos": "n.",
+    "meaning": "任务；使命；代表团",
+    "forms": "missionary n. 传教士；mission-driven adj. 以使命为导向的",
+    "family": [
+      "missionary n. 传教士",
+      "mission-driven adj. 以使命为导向的"
+    ],
+    "collocations": [
+      "a mission to do",
+      "complete a mission",
+      "mission statement"
+    ],
+    "collocationTranslations": [
+      "做某事的任务",
+      "完成任务",
+      "使命宣言"
+    ],
+    "example": "Their mission is to help local children.",
+    "translation": "他们的使命是帮助当地儿童。",
+    "note": "mission可指重要任务、使命或外交代表团。"
+  },
+  {
+    "word": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "pos": "n./v.",
+    "meaning": "错误；误会；弄错",
+    "forms": "mistaken adj. 错误的；mistakenly adv. 错误地",
+    "family": [
+      "mistaken adj. 错误的",
+      "mistakenly adv. 错误地"
+    ],
+    "collocations": [
+      "make a mistake",
+      "by mistake",
+      "mistake A for B"
+    ],
+    "collocationTranslations": [
+      "犯错误",
+      "错误地；无意中",
+      "把A误认为B"
+    ],
+    "example": "I took your bag by mistake.",
+    "translation": "我不小心拿错了你的包。",
+    "note": "make a mistake in sth表示在某方面犯错；mistake A for B表示错把A当成B。"
+  },
+  {
+    "word": "modern",
+    "phonetic": "/ˈmɒdn/",
+    "pos": "adj.",
+    "meaning": "现代的；近代的；时髦的",
+    "forms": "modernize v. 使现代化；modernization n. 现代化",
+    "family": [
+      "modernize v. 使现代化",
+      "modernization n. 现代化"
+    ],
+    "collocations": [
+      "modern society",
+      "modern technology",
+      "modern art"
+    ],
+    "collocationTranslations": [
+      "现代社会",
+      "现代科技",
+      "现代艺术"
+    ],
+    "example": "Modern technology has changed our lives.",
+    "translation": "现代科技改变了我们的生活。",
+    "note": "modern强调与当代相联系；modernize表示使现代化。"
+  },
+  {
+    "word": "monitor",
+    "phonetic": "/ˈmɒnɪtə(r)/",
+    "pos": "v./n.",
+    "meaning": "监测；监控；显示器；班长",
+    "forms": "monitoring n. 监测；monitored adj. 受监控的",
+    "family": [
+      "monitoring n. 监测",
+      "monitored adj. 受监控的"
+    ],
+    "collocations": [
+      "monitor progress",
+      "monitor the situation",
+      "computer monitor"
+    ],
+    "collocationTranslations": [
+      "监测进展",
+      "监控局势",
+      "电脑显示器"
+    ],
+    "example": "Teachers monitor students' progress.",
+    "translation": "老师们会关注学生的学习进展。",
+    "note": "monitor作动词表示持续观察或监测。"
+  },
+  {
+    "word": "moral",
+    "phonetic": "/ˈmɒrəl/",
+    "pos": "adj./n.",
+    "meaning": "道德的；寓意；品行",
+    "forms": "morality n. 道德；morally adv. 道德上",
+    "family": [
+      "morality n. 道德",
+      "morally adv. 道德上"
+    ],
+    "collocations": [
+      "moral values",
+      "moral responsibility",
+      "the moral of a story"
+    ],
+    "collocationTranslations": [
+      "道德价值观",
+      "道德责任",
+      "故事的寓意"
+    ],
+    "example": "The story teaches an important moral lesson.",
+    "translation": "这个故事传达了重要的道理。",
+    "note": "moral指道德层面；morale表示士气，二者不要混淆。"
+  },
+  {
+    "word": "moreover",
+    "phonetic": "/mɔːrˈəʊvə(r)/",
+    "pos": "adv.",
+    "meaning": "此外；而且",
+    "forms": "more adj./adv. 更多；over prep./adv. 在……上方",
+    "family": [
+      "more adj./adv. 更多",
+      "over prep./adv. 在……上方"
+    ],
+    "collocations": [
+      "moreover, ...",
+      "what is more",
+      "in addition"
+    ],
+    "collocationTranslations": [
+      "此外；而且",
+      "而且；更重要的是",
+      "另外；此外"
+    ],
+    "example": "The plan is cheap; moreover, it is easy to use.",
+    "translation": "这个方案成本低，而且容易使用。",
+    "note": "moreover用于补充更有力的理由，通常连接两个句子。"
+  },
+  {
+    "word": "movement",
+    "phonetic": "/ˈmuːvmənt/",
+    "pos": "n.",
+    "meaning": "运动；移动；活动；乐章",
+    "forms": "move v. 移动；mover n. 搬运者；moving adj. 感人的",
+    "family": [
+      "move v. 移动",
+      "mover n. 搬运者",
+      "moving adj. 感人的"
+    ],
+    "collocations": [
+      "movement of people",
+      "social movement",
+      "freedom of movement"
+    ],
+    "collocationTranslations": [
+      "人员流动",
+      "社会运动",
+      "行动自由"
+    ],
+    "example": "The movement spread across the country.",
+    "translation": "这场运动传遍了全国。",
+    "note": "movement可指物体移动，也可指社会或政治运动。"
+  },
+  {
+    "word": "multiply",
+    "phonetic": "/ˈmʌltɪplaɪ/",
+    "pos": "v.",
+    "meaning": "乘；成倍增加；繁殖",
+    "forms": "multiplication n. 乘法；multiple adj./n. 多种的；倍数",
+    "family": [
+      "multiplication n. 乘法",
+      "multiple adj./n. 多种的",
+      "倍数"
+    ],
+    "collocations": [
+      "multiply A by B",
+      "multiply rapidly",
+      "multiply the risk"
+    ],
+    "collocationTranslations": [
+      "A乘以B",
+      "迅速增加",
+      "增加风险"
+    ],
+    "example": "Multiply six by four to get twenty-four.",
+    "translation": "六乘以四等于二十四。",
+    "note": "数学表达multiply A by B表示A乘以B；multiply也可表示数量激增。"
+  },
+  {
+    "word": "mutual",
+    "phonetic": "/ˈmjuːtʃuəl/",
+    "pos": "adj.",
+    "meaning": "相互的；共同的",
+    "forms": "mutually adv. 相互地；mutuality n. 相互关系",
+    "family": [
+      "mutually adv. 相互地",
+      "mutuality n. 相互关系"
+    ],
+    "collocations": [
+      "mutual understanding",
+      "mutual respect",
+      "mutual benefit"
+    ],
+    "collocationTranslations": [
+      "相互理解",
+      "相互尊重",
+      "互利"
+    ],
+    "example": "Trust is based on mutual respect.",
+    "translation": "信任建立在相互尊重的基础上。",
+    "note": "mutual通常描述双方或多方共同具有的关系。"
+  },
+  {
+    "word": "mystery",
+    "phonetic": "/ˈmɪstri/",
+    "pos": "n.",
+    "meaning": "谜；神秘；奥秘",
+    "forms": "mysterious adj. 神秘的；mysteriously adv. 神秘地",
+    "family": [
+      "mysterious adj. 神秘的",
+      "mysteriously adv. 神秘地"
+    ],
+    "collocations": [
+      "solve a mystery",
+      "remain a mystery",
+      "mystery novel"
+    ],
+    "collocationTranslations": [
+      "解开谜团",
+      "仍然是个谜",
+      "推理小说；悬疑小说"
+    ],
+    "example": "The cause of the problem remains a mystery.",
+    "translation": "这个问题的原因仍然是个谜。",
+    "note": "mystery可指难以解释的事情，也可指悬疑作品。"
+  },
+  {
+    "word": "nation",
+    "phonetic": "/ˈneɪʃn/",
+    "pos": "n.",
+    "meaning": "国家；民族",
+    "forms": "national adj. 国家的；nationality n. 国籍；nationalize v. 国有化",
+    "family": [
+      "national adj. 国家的",
+      "nationality n. 国籍",
+      "nationalize v. 国有化"
+    ],
+    "collocations": [
+      "a developing nation",
+      "national identity",
+      "the whole nation"
+    ],
+    "collocationTranslations": [
+      "发展中国家",
+      "民族/国家认同",
+      "全国人民"
+    ],
+    "example": "The whole nation celebrated the victory.",
+    "translation": "全国人民庆祝了这场胜利。",
+    "note": "nation强调国家或民族整体；country更常指地理国家。"
+  },
+  {
+    "word": "native",
+    "phonetic": "/ˈneɪtɪv/",
+    "pos": "adj./n.",
+    "meaning": "本地的；土生土长的；母语者",
+    "forms": "native speaker n. 母语者；natively adv. 天生地",
+    "family": [
+      "native speaker n. 母语者",
+      "natively adv. 天生地"
+    ],
+    "collocations": [
+      "native language",
+      "native speaker",
+      "be native to"
+    ],
+    "collocationTranslations": [
+      "母语",
+      "母语使用者",
+      "原产于；源自"
+    ],
+    "example": "Chinese is her native language.",
+    "translation": "中文是她的母语。",
+    "note": "be native to表示原产于某地；native speaker表示母语使用者。"
+  },
+  {
+    "word": "natural",
+    "phonetic": "/ˈnætʃrəl/",
+    "pos": "adj.",
+    "meaning": "自然的；天生的；合理的",
+    "forms": "naturally adv. 自然地；nature n. 自然；naturalist n. 博物学家",
+    "family": [
+      "naturally adv. 自然地",
+      "nature n. 自然",
+      "naturalist n. 博物学家"
+    ],
+    "collocations": [
+      "natural resources",
+      "natural environment",
+      "it is natural to do"
+    ],
+    "collocationTranslations": [
+      "自然资源",
+      "自然环境",
+      "做某事是很自然的"
+    ],
+    "example": "It is natural to feel nervous before an exam.",
+    "translation": "考试前感到紧张是很自然的。",
+    "note": "natural可指自然界的，也可指天生的或合乎常理的。"
+  },
+  {
+    "word": "nearly",
+    "phonetic": "/ˈnɪəli/",
+    "pos": "adv.",
+    "meaning": "几乎；差不多",
+    "forms": "near adj./prep./adv. 接近；nearness n. 接近",
+    "family": [
+      "near adj./prep./adv. 接近",
+      "nearness n. 接近"
+    ],
+    "collocations": [
+      "nearly finished",
+      "nearly impossible",
+      "not nearly enough"
+    ],
+    "collocationTranslations": [
+      "几乎完成",
+      "几乎不可能",
+      "远远不够"
+    ],
+    "example": "The work is nearly finished.",
+    "translation": "工作快完成了。",
+    "note": "nearly表示接近某个程度；not nearly表示远远不及。"
+  },
+  {
+    "word": "necessary",
+    "phonetic": "/ˈnesəsəri/",
+    "pos": "adj.",
+    "meaning": "必要的；必需的",
+    "forms": "necessity n. 必要性；necessarily adv. 必然地；unnecessary adj. 不必要的",
+    "family": [
+      "necessity n. 必要性",
+      "necessarily adv. 必然地",
+      "unnecessary adj. 不必要的"
+    ],
+    "collocations": [
+      "it is necessary to do",
+      "if necessary",
+      "make the necessary changes"
+    ],
+    "collocationTranslations": [
+      "做某事是必要的",
+      "如果有必要",
+      "作出必要的修改"
+    ],
+    "example": "It is necessary to check your answers.",
+    "translation": "检查答案是有必要的。",
+    "note": "necessary常用于It is necessary for sb to do sth句型。"
+  }
+]
 ];
 VOCAB.push(...VOCAB_EXTRA);
