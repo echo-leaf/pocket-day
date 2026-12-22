@@ -54,12 +54,8 @@
  ["伴X遗传中父亲患病、儿子患病，能否据此认定父传子？",["能","不能，儿子的Y来自父亲，X来自母亲","一定是伴X显性","一定是常染色体"],1,"父亲不会把X染色体直接传给儿子。"]
  ])]
  ];
+ window.POCKET_PENDING_LESSON_EXPANSION_12=additions.map(([subject,bookName,lesson])=>({subject,bookName,lesson}));
  let addedLessons=0;
- for(const [subject,bookName,l] of additions){
-  const b=CURRICULUM[subject]?.books.find(x=>x.name===bookName);
-  if(!b)continue;
-  if(!b.lessons.some(x=>x.title===l.title)){b.lessons.push(l);addedLessons++;}
- }
  const vocabRows=[
  ["afford","/əˈfɔːd/","v.","买得起；承担得起","afford to do sth.","Many families cannot afford a new car.","许多家庭买不起新车。","常接名词或不定式；常用于can/can't afford。","affordability n."],
  ["analyze","/ˈænəlaɪz/","v.","分析；解析","analyze data","We need to analyze the results carefully.","我们需要仔细分析结果。","英式拼写常作analyse；分析对象可为data、problem等。","analysis n.; analytical adj."],
