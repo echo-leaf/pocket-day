@@ -1,9 +1,9 @@
 /* 第十四批：薄弱册次补强、实验题和英语高频词表。 */
 (function(){
  const lesson=(...args)=>{
-  const [subject,bookName,chapter,title,summary,concept,theory,formula,q,analysis,answer,mistakes,extension,rawQuiz]=args;
+  const [subject,bookName,chapter,title,summary,concept,theory,formula,q,answerText,mistakes,extension,rawQuiz]=args;
   const quiz=(Array.isArray(rawQuiz)?rawQuiz:[]).map(x=>Array.isArray(x)?{q:x[0],options:x[1],answer:x[2],explain:x[3]}:x);
-  return {subject,bookName,lesson:{chapter,title,level:"核心进阶",summary,concept,theory,formula,example:{q,analysis,answer},mistakes,extension,quiz}};
+  return {subject,bookName,lesson:{chapter,title,level:"核心进阶",summary,concept,theory,formula,example:{q,analysis:answerText,answer:answerText},mistakes,extension,quiz}};
  };
  const lessons=[
  lesson("语文","必修下册","实用类文本阅读","实用类文本阅读：数据图表、事实核验与信息整合","训练从新闻、报告和图表中筛选事实，核对数据口径，并整合多则材料形成可靠结论。","实用类文本强调信息准确和现实指向。图表阅读要先辨认标题、单位、时间范围和样本来源；多材料整合要区分事实、观点、推测与建议。","阅读图表先读图名、坐标轴、单位和图例，再比较变化趋势与差异；核验信息时查找来源、时间、样本量和统计口径；整合材料时按共同主题分类，保留不同材料之间的互补或矛盾。","信息核验：来源→时间→样本→口径→结论","一份报告称“调查对象中80%支持增加体育课”，但没有说明样本来自哪些学校。评价该数据时应指出什么限制？","缺少样本来源和抽样方法，无法判断样本代表性；80%只能说明该调查样本中的比例，不能直接推广到所有学生。",["把样本比例直接当作总体比例。","只看柱形高度，不看纵轴是否从零开始。","将作者建议误读为已经证实的事实。"],"材料出现不同统计口径时，不能直接比较绝对数；必要时先换算比例，并说明样本和时间差异。",[
