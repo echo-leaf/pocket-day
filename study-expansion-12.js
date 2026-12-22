@@ -1,9 +1,13 @@
 /* 第十二批：六科完整课程扩展、英语词汇与词块。 */
 (function(){
- const makeLesson=(chapter,title,summary,concept,theory,formula,q,analysis,answer,mistakes,extension,quiz)=>({
-  chapter,title,level:"核心进阶",summary,concept,theory,formula,
-  example:{q,analysis,answer},mistakes,extension,quiz
- });
+ const makeLesson=(...args)=>{
+  const [chapter,title,summary,concept,theory,formula,q,analysis,answer]=args;
+  let mistakes,extension,rawQuiz;
+  if(Array.isArray(args[9])){[mistakes,extension,rawQuiz]=args.slice(9,12);}
+  else{mistakes=args[10];extension=args[11];rawQuiz=args[12];}
+  const quiz=(Array.isArray(rawQuiz)?rawQuiz:[]).map(row=>Array.isArray(row)?{q:row[0],options:row[1],answer:row[2],explain:row[3]}:row);
+  return {chapter,title,level:"核心进阶",summary,concept,theory,formula,example:{q,analysis,answer},mistakes,extension,quiz};
+ };
  const additions=[
  ["语文","选择性必修中册",makeLesson("文学类文本阅读","文学类文本阅读：叙述视角、人物心理与标题作用","综合分析叙述人称、视角限制、人物心理变化和标题的结构与主题作用。","叙述视角决定读者获得信息的范围与方式；标题可能交代对象、概括情节、象征主题或构成线索。人物心理分析必须结合动作、语言、环境和叙述语气等文本证据。","答题时先判断叙述者与聚焦方式，再标出视角变化处；分析心理要写出“文本细节—心理状态—人物关系/情节作用”；分析标题需联系内容、结构和主题，不可只罗列术语。","叙述者/聚焦→信息范围→文本细节→人物心理→结构与主题","小说以第三人称叙述，前半段紧跟孩子的所见所闻，结尾转而交代多年后的结果。这种视角安排有何作用？","前半段限制信息，增强现场感和悬念；结尾补充时间距离与结果，使读者重新理解人物选择，并形成照应。","先指出视角限制，再结合前后信息差说明悬念、人物塑造或主题效果。",["把第三人称一概说成全知视角。","心理分析没有引用动作、语言等证据。","标题作用只写“点明中心”，不联系文本。"],"标题若有双关或象征义，应分别解释表层含义和深层含义，并用情节细节证明。",[
  ["第三人称叙述一定属于全知视角吗？",["一定是","不一定，还要看叙述掌握的信息范围","一定是第一人称","与视角无关"],1,"第三人称是人称形式，视角还取决于信息范围和聚焦方式。"],
