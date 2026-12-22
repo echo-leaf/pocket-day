@@ -27,6 +27,7 @@ jobs:
           node --check curriculum-extra.js
           node --check curriculum-enhance.js
           node --check curriculum-round9.js
+          node --check study-expansion-10.js
           node --check vocabulary.js
           node --check vocabulary-extra.js
           node --check phrases.js
