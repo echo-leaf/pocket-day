@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101827"><meta name="description" content="拾光 Pocket Day：学习、计划、习惯与词汇工作台"><link rel="manifest" href="./manifest.webmanifest"><title>拾光 · Pocket Day</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1421;--panel:#142238;--panel2:#1a2b42;--line:#2b3d54;--ink:#f3efe6;--muted:#a3b0c0;--gold:#d8b77a;--mint:#91d5b6;--red:#e58e8e}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#344866 0,transparent 43%),linear-gradient(160deg,#0b1421,#101c2e 70%,#0b1421);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"PingFang SC",sans-serif;padding-bottom:90px}.app{max-width:850px;margin:auto;padding:20px 15px}.top{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 22px}.brand{font:27px Georgia,serif;letter-spacing:.08em}.brand small{display:block;font:10px system-ui;letter-spacing:.22em;color:var(--muted)}.muted,.sub{color:var(--muted)}.sub{font-size:12px}.gold{color:var(--gold)}.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--gold)}.hero,.card{background:linear-gradient(145deg,#1a2c43,#132238);border:1px solid var(--line);border-radius:20px;padding:17px;margin:10px 0;box-shadow:0 12px 35px #02081338}.hero{padding:23px}.hero h1{font:30px/1.3 Georgia,serif;margin:8px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}.stat{background:#0d1929;border:1px solid #34465c;border-radius:14px;padding:10px}.stat b{display:block;font-size:22px;color:var(--gold)}.stat span{font-size:11px;color:var(--muted)}.head{display:flex;justify-content:space-between;align-items:center;margin:25px 2px 10px}.head h2{font:22px Georgia,serif;margin:0}.btn{background:#263a53;color:var(--ink);border:1px solid #52647a;padding:9px 13px;border-radius:12px}.btn.primary{background:var(--gold);border-color:var(--gold);color:#152236;font-weight:700}.btn.ghost{background:transparent}.btn:active{transform:scale(.98)}.field{width:100%;background:#0d1928;color:var(--ink);border:1px solid #3b4e65;border-radius:12px;padding:12px;font:inherit;margin:5px 0}.row{display:flex;align-items:center;gap:9px}.between{justify-content:space-between}.grow{flex:1;min-width:0}.page{display:none}.page.active{display:block}.nav{position:fixed;bottom:0;left:0;right:0;z-index:10;background:#0a1322ed;backdrop-filter:blur(18px);border-top:1px solid #2c3e55;padding:8px 3px calc(8px + env(safe-area-inset-bottom))}.navin{max-width:850px;margin:auto;display:flex;justify-content:space-around}.nav button{border:0;background:none;color:#8e9eb2;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:47px;padding:3px}.nav button strong{font-size:19px;font-weight:400}.nav button.active{color:var(--gold)}.task{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid #2b3b50}.task:last-child{border:0}.check{width:23px;height:23px;border:1px solid #71839a;border-radius:7px;background:transparent;color:#102032}.check.done{background:var(--mint);border-color:var(--mint)}.done .taskname{text-decoration:line-through;color:#8493a5}.pill,.tag{display:inline-block;border:1px solid #465a72;border-radius:30px;padding:3px 9px;font-size:11px;color:#c3cfdb}.tag{border-radius:8px;background:#263a52;margin:3px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.habit{background:#172941;border:1px solid var(--line);border-radius:15px;padding:13px}.week{display:flex;gap:4px;margin-top:10px}.day{height:7px;flex:1;border-radius:8px;background:#34455b}.day.on{background:var(--mint)}.quote{font:20px Georgia,serif;color:#e9d9b9}.note{padding:12px 0;border-bottom:1px solid var(--line)}.chips{display:flex;gap:7px;overflow:auto;padding:4px 0 10px;scrollbar-width:none}.chip{white-space:nowrap;background:#17283e;border:1px solid #40536b;color:#bdc9d7;border-radius:30px;padding:7px 12px;font-size:12px}.chip.active{background:var(--gold);color:#152236;border-color:var(--gold)}.lesson{background:#172940;border:1px solid var(--line);border-radius:16px;padding:15px;margin:10px 0}.lesson h3{margin:4px 0;font-size:17px}.lesson h4{font-size:13px;color:var(--gold);margin:16px 0 5px}.lesson p{margin:6px 0}.formula{font:18px Georgia,serif;background:#0d1928;border:1px solid #30435a;border-radius:11px;padding:12px;margin:9px 0;color:#f1d9a9;overflow:auto}.example{background:#0e1a2a;border-left:3px solid var(--gold);padding:11px;border-radius:8px;margin:9px 0}.word{font:33px Georgia,serif;color:#f0dcae}.progress{height:8px;border-radius:10px;background:#304158;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#d8b77a,#91d5b6)}.modal{display:none;position:fixed;inset:0;background:#030914c9;z-index:30;align-items:end;justify-content:center}.modal.open{display:flex}.sheet{background:#172940;border:1px solid #40536b;border-radius:22px 22px 0 0;width:100%;max-width:850px;max-height:88vh;overflow:auto;padding:20px 17px calc(25px + env(safe-area-inset-bottom))}.sheet h3{font:22px Georgia,serif;margin:0 0 12px}.empty{text-align:center;padding:22px;color:var(--muted)}@media(min-width:620px){.app{padding:28px}.grid{grid-template-columns:repeat(3,1fr)}}
-.daily-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}.daily-item{border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:12px}.daily-item .word{font-size:20px}.daily-item .sub{margin:3px 0}.daily-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.daily-actions button{flex:1;min-width:110px}/* Random quiz UI */.quiz-hero{background:linear-gradient(135deg,#243b55,#17283d);border:1px solid #52647a;border-radius:18px;padding:18px;margin:12px 0}.quiz-question{font-size:19px;line-height:1.6;font-weight:650;margin:14px 0}.quiz-option{display:block;width:100%;text-align:left;margin:9px 0;padding:13px 14px;border-radius:13px;background:#102036;border:1px solid #40536b;color:var(--ink);font:inherit}.quiz-option:disabled{opacity:1}.quiz-option.correct{border-color:var(--mint);background:#17382f}.quiz-option.wrong{border-color:var(--red);background:#3b252b}.quiz-feedback{border:1px solid var(--line);background:#0d1928;border-radius:13px;padding:13px;margin-top:12px}.quiz-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.navin{overflow-x:auto;justify-content:space-between;gap:2px;scrollbar-width:none}.navin button{flex:1;min-width:39px;padding-left:1px;padding-right:1px}.exam-paper{background:linear-gradient(145deg,#1a2b42,#101d30);border:1px solid var(--line);border-radius:16px;padding:15px;margin:10px 0}.exam-q{padding:14px 0;border-bottom:1px solid var(--line)}.exam-q:last-child{border:0}.exam-choice{display:block;width:100%;text-align:left;padding:11px;margin:7px 0;border:1px solid #40536b;background:#0e1b2d;color:var(--ink);border-radius:11px}.exam-choice.selected{border-color:var(--gold);background:#3a3428}.exam-choice:disabled{opacity:1}.exam-timer{font-variant-numeric:tabular-nums;font-size:20px;color:var(--gold);font-weight:700}.exam-score{font:32px Georgia,serif;color:var(--gold)}.exam-toolbar{position:sticky;top:0;z-index:5;background:#0b1421ed;padding:10px 0;backdrop-filter:blur(12px)}.exam-textarea{min-height:180px;white-space:pre-wrap}@media(max-width:420px){.exam-grid{grid-template-columns:1fr}}</style></head><body><div class="app">
+.daily-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}.daily-item{border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:12px}.daily-item .word{font-size:20px}.daily-item .sub{margin:3px 0}.daily-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.daily-actions button{flex:1;min-width:110px}/* Random quiz UI */.quiz-hero{background:linear-gradient(135deg,#243b55,#17283d);border:1px solid #52647a;border-radius:18px;padding:18px;margin:12px 0}.quiz-question{font-size:19px;line-height:1.6;font-weight:650;margin:14px 0}.quiz-option{display:block;width:100%;text-align:left;margin:9px 0;padding:13px 14px;border-radius:13px;background:#102036;border:1px solid #40536b;color:var(--ink);font:inherit}.quiz-option:disabled{opacity:1}.quiz-option.correct{border-color:var(--mint);background:#17382f}.quiz-option.wrong{border-color:var(--red);background:#3b252b}.quiz-feedback{border:1px solid var(--line);background:#0d1928;border-radius:13px;padding:13px;margin-top:12px}.quiz-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.navin{overflow-x:auto;justify-content:space-between;gap:2px;scrollbar-width:none}.navin button{flex:1;min-width:39px;padding-left:1px;padding-right:1px}.exam-paper{background:linear-gradient(145deg,#1a2b42,#101d30);border:1px solid var(--line);border-radius:16px;padding:15px;margin:10px 0}.exam-q{padding:14px 0;border-bottom:1px solid var(--line)}.exam-q:last-child{border:0}.exam-choice{display:block;width:100%;text-align:left;padding:11px;margin:7px 0;border:1px solid #40536b;background:#0e1b2d;color:var(--ink);border-radius:11px}.exam-choice.selected{border-color:var(--gold);background:#3a3428}.exam-choice:disabled{opacity:1}.exam-timer{font-variant-numeric:tabular-nums;font-size:20px;color:var(--gold);font-weight:700}.exam-score{font:32px Georgia,serif;color:var(--gold)}.exam-toolbar{position:sticky;top:0;z-index:5;background:#0b1421ed;padding:10px 0;backdrop-filter:blur(12px)}.exam-textarea{min-height:180px;white-space:pre-wrap}@media(max-width:420px){.exam-grid{grid-template-columns:1fr}} .exam-paper-head{text-align:center;padding:8px 4px 14px;border-bottom:1px solid var(--line);margin-bottom:12px}.exam-paper-head h2{font:25px Georgia,serif;margin:8px 0}.exam-section-title{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:16px 0 4px;padding:10px 12px;border:1px solid #40536b;border-radius:10px;background:#20334a}.exam-section-title span{font-size:12px;color:var(--muted);white-space:nowrap}.exam-q[data-index]{scroll-margin-top:70px}.exam-choice.selected{border-color:var(--gold);background:#3a3428}</style></head><body><div class="app">
 <header class="top"><div class="brand">拾光<small>POCKET DAY · YOUR QUIET DESK</small></div><div class="sub" id="date"></div></header>
 <section id="home" class="page active"><div class="hero"><div class="eyebrow">A LITTLE BETTER, EVERY DAY</div><h1>把今天，过得清楚一点。</h1><p class="muted">不必一次完成所有事，先做好眼前这一件。</p><div class="stats"><div class="stat"><b id="sTask">0/0</b><span>今日任务</span></div><div class="stat"><b id="sHabit">0</b><span>今日打卡</span></div><div class="stat"><b id="sNote">0</b><span>随手记事</span></div></div></div><div class="head"><h2>今日任务</h2><button class="btn" onclick="taskForm()">＋ 添加</button></div><div class="card" id="homeTasks"></div><div class="head"><h2>习惯打卡</h2><span class="sub">每天一点点</span></div><div class="grid" id="homeHabits"></div><div class="head"><h2>今日灵感</h2></div><div class="card quote" id="quote"></div></section>
 <section id="tasks" class="page"><div class="head"><h2>任务清单</h2><button class="btn primary" onclick="taskForm()">＋ 新任务</button></div><div class="card"><div class="row between"><span class="sub">今日完成进度</span><b class="gold" id="taskPct">0%</b></div><div class="progress"><i id="taskBar" style="width:0"></i></div><div id="taskList"></div></div></section>
@@ -341,63 +341,107 @@ function clearWrongQuestions(){if(!data.wrongQuestions.length)return;if(!confirm
 function nextRandomQuestion(){if(!quizAnswered)return;if(quizIndex>=quizSession.length-1)quizFinished=true;else{quizIndex++;quizAnswered=false;quizSelected=-1;}renderQuiz();}
 
 let activeExam=null,examAnswers={},examSubmitted=false,examDeadline=0,examTicker=null;
+const EXAM_PROFILES={
+ "语文":{total:150,minutes:120,choice:"基础知识与文本理解选择题",written:"阅读鉴赏与综合表达题",instructions:"请结合文本证据作答，简答题写清观点、依据与分析；本练习卷不自动生成作文题。",subjective:["文言阅读与翻译","古诗文鉴赏","文学类文本分析","语言文字运用与综合表达"]},
+ "数学":{total:150,minutes:120,choice:"单项选择题",written:"解答与推理论证题",instructions:"解答题请写出必要的推导、计算步骤和结论；当前题库未单独收录填空题及多选题时，不会伪装成该题型。",subjective:["函数与导数解答","几何与向量推理","概率统计解答","计算与证明题"]},
+ "英语":{total:150,minutes:120,choice:"语言知识与语篇理解选择题",written:"语言运用与综合表达题",instructions:"当前课程题库主要覆盖语言知识和部分语篇训练；完整阅读组篇、完形、听力、应用文及读后续写仍需专门题库，不以孤立选择题冒充整套高考英语卷。",subjective:["阅读理解与信息表达","语法与词汇运用","写作与续写表达","综合语言应用"]},
+ "物理":{total:100,minutes:75,choice:"单项选择题",written:"实验探究与计算解答题",instructions:"计算题须写出研究对象、规律、方程和单位；实验题需说明变量、步骤、现象与误差。课程例题改编题会标明来源。",subjective:["实验探究题","力学与运动计算","电学与电磁计算","规律分析与综合解答"]},
+ "化学":{total:100,minutes:75,choice:"单项选择题",written:"实验、推断与综合解答题",instructions:"实验题请写明试剂、操作、现象和结论；推断题需说明结构或反应依据。当前题库没有完整流程图时，不会生成虚假的流程图题。",subjective:["实验方案与误差分析","反应原理综合","有机推断与合成","物质结构与性质"]},
+ "生物":{total:100,minutes:75,choice:"单项选择题",written:"材料分析与实验探究题",instructions:"非选择题请写出变量、实验对照、结果解释和生物学依据；遗传概率题需列出亲本基因型与推导过程。",subjective:["遗传规律与概率分析","实验设计与结果分析","稳态调节与信息材料","生态与生物技术综合"]}
+};
+function classifySubjective(subject,lessonTitle,q){
+ const t=String(lessonTitle||"")+" "+String(q||"");
+ const rules={
+ "语文":[[/作文|写作|表达/,"语言文字运用与综合表达"],[/文言|翻译/,"文言阅读与翻译"],[/诗歌|古诗|诗词/,"古诗文鉴赏"],[/阅读|小说|散文|文本/,"文学类文本分析"]],
+ "数学":[[/导数|函数|极值|单调/,"函数与导数解答"],[/几何|向量|立体/,"几何与向量推理"],[/概率|统计|抽样/,"概率统计解答"]],
+ "英语":[[/读后续写|写作|应用文/,"写作与续写表达"],[/阅读|语篇/,"阅读理解与信息表达"],[/语法|词汇/,"语法与词汇运用"]],
+ "物理":[[/实验|测量|误差/,"实验探究题"],[/电场|电磁|电路|磁场/,"电学与电磁计算"],[/力学|运动|动量|能量/,"力学与运动计算"]],
+ "化学":[[/实验|误差|装置/,"实验方案与误差分析"],[/有机|官能团/,"有机推断与合成"],[/结构|晶体|化学键/,"物质结构与性质"],[/平衡|电化学|反应热/,"反应原理综合"]],
+ "生物":[[/遗传|基因|染色体/,"遗传规律与概率分析"],[/实验|探究|变量/,"实验设计与结果分析"],[/生态|种群|群落/,"生态与生物技术综合"],[/神经|体液|免疫|稳态/,"稳态调节与信息材料"]]
+ };
+ const hit=(rules[subject]||[]).find(([re])=>re.test(t));
+ return hit?hit[1]:(EXAM_PROFILES[subject]?.subjective?.at(-1)||"综合解答题");
+}
 function collectExamBank(subject,bookFilter){
- const bank=[];
+ const bank=[],seen=new Set();
  for(const [sub,info] of Object.entries(CURRICULUM)){if(sub!==subject)continue;
-  for(const book of info.books||[]){if(bookFilter&&book.name!==bookFilter)continue;for(const lesson of book.lessons||[])for(const raw of lesson.quiz||[]){
-   const q=Array.isArray(raw)?{q:raw[0],options:raw[1],answer:raw[2],explain:raw[3]}:raw;
-   if(q&&q.q&&Array.isArray(q.options)&&q.options.length>=2&&Number.isInteger(Number(q.answer))&&Number(q.answer)>=0&&Number(q.answer)<q.options.length)
-    bank.push({type:"choice",subject:sub,book:book.name,lesson:lesson.title,q:q.q,options:q.options,answer:Number(q.answer),explain:q.explain||"请复习对应课程知识点。"});
-  }}
+  for(const book of info.books||[]){if(bookFilter&&book.name!==bookFilter)continue;
+   for(const lesson of book.lessons||[])for(const raw of lesson.quiz||[]){
+    const q=Array.isArray(raw)?{q:raw[0],options:raw[1],answer:raw[2],explain:raw[3]}:raw;
+    if(!q||!q.q||!Array.isArray(q.options)||q.options.length<2||!Number.isInteger(Number(q.answer))||Number(q.answer)<0||Number(q.answer)>=q.options.length)continue;
+    const key=String(q.q).trim().toLowerCase();if(seen.has(key))continue;seen.add(key);
+    bank.push({type:"choice",subject:sub,book:book.name,lesson:lesson.title,q:q.q,options:q.options.slice(),answer:Number(q.answer),explain:q.explain||"请复习对应课程知识点。",sectionTitle:EXAM_PROFILES[sub].choice,sourceType:"课程随堂选择题"});
+   }
+  }
  }return bank;
 }
 function collectExamSubjectiveBank(subject,bookFilter){
- const bank=[];
+ const bank=[],seen=new Set();
  for(const [sub,info] of Object.entries(CURRICULUM)){if(sub!==subject)continue;
-  for(const book of info.books||[]){if(bookFilter&&book.name!==bookFilter)continue;for(const lesson of book.lessons||[]){
-   const ex=lesson.example||{};
-   if(ex.q&&ex.answer)bank.push({type:"text",subject:sub,book:book.name,lesson:lesson.title,q:ex.q,answerText:ex.answer,explain:ex.analysis||"请结合本课知识点组织完整答案。"});
-  }}
+  for(const book of info.books||[]){if(bookFilter&&book.name!==bookFilter)continue;
+   for(const lesson of book.lessons||[]){
+    const ex=lesson.example||{};if(!ex.q||!ex.answer)continue;
+    const key=String(ex.q).trim().toLowerCase();if(seen.has(key))continue;seen.add(key);
+    const sectionTitle=classifySubjective(sub,lesson.title,ex.q);
+    bank.push({type:"text",subject:sub,book:book.name,lesson:lesson.title,q:ex.q,answerText:ex.answer,explain:ex.analysis||"请结合本课知识点组织完整答案。",sectionTitle,sourceType:"课程典型例题素材"});
+   }
+  }
  }return bank;
 }
 function shuffleExamBank(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function spreadExamPick(items,count,keyFn){
+ const groups=new Map();
+ for(const x of shuffleExamBank(items)){const k=keyFn(x);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x);}
+ const keys=shuffleExamBank([...groups.keys()]),out=[];
+ while(out.length<count&&keys.some(k=>groups.get(k).length)){
+  for(const k of keys){if(out.length>=count)break;const a=groups.get(k);if(a.length)out.push(a.shift());}
+ }
+ return out;
+}
+function groupExamSections(questions){
+ const groups=[];for(const q of questions){let g=groups.find(x=>x.title===q.sectionTitle);if(!g){g={title:q.sectionTitle,items:[],score:0};groups.push(g);}g.items.push(q);g.score+=Number(q.score)||0;}return groups;
+}
 let examDraft=null;
 function updateExamBookOptions(){
  const subject=$("egSubject")?.value,el=$("egBook");if(!el)return;
  const books=CURRICULUM[subject]?.books||[];
  el.innerHTML='<option value="">全部册次</option>'+books.map(b=>'<option value="'+esc(b.name)+'">'+esc(b.name)+'</option>').join("");
+ const profile=EXAM_PROFILES[subject];if(profile){if($("egMinutes"))$("egMinutes").value=String(profile.minutes);if($("egTotalScore"))$("egTotalScore").value=String(profile.total);}
  updateExamAvailability();
 }
 function updateExamAvailability(){
- const subject=$("egSubject")?.value,book=$("egBook")?.value||"";
- if(!subject)return;
- const c=collectExamBank(subject,book).length,t=collectExamSubjectiveBank(subject,book).length;
- const el=$("egAvailability");if(el)el.innerHTML='当前范围可用：<b>'+c+'</b> 道客观题 · <b>'+t+'</b> 道解答题素材。<br><span class="sub">解答题取自对应课程的例题与参考答案，不会凭空伪造真题。</span>';
+ const subject=$("egSubject")?.value,book=$("egBook")?.value||"";if(!subject)return;
+ const c=collectExamBank(subject,book),t=collectExamSubjectiveBank(subject,book);
+ const sections=[...new Set(t.map(x=>x.sectionTitle))];
+ const el=$("egAvailability");if(el)el.innerHTML='<b>当前可用素材</b><div class="grid exam-grid" style="margin-top:8px"><div class="stat"><b>'+c.length+'</b><span>单项选择题</span></div><div class="stat"><b>'+t.length+'</b><span>课程例题解答素材</span></div></div><p class="sub">可生成的主观题类别：'+(sections.length?sections.map(esc).join("、"):"暂无")+'。没有足够素材的题型不会硬凑。</p>';
 }
 function openGenerateExam(){
- const subjects=Object.keys(CURRICULUM),first=subjects[0];
- openModal("结构化原创组卷",'<div class="eyebrow">PAPER BUILDER · KNOWLEDGE-BASED</div><p class="sub">先选一门学科和教材范围，再设置题型比例。系统会使用已有课程题目与例题素材组卷。</p><label class="sub">试卷名称</label><input class="field" id="egTitle" value="高中原创模拟试卷"><label class="sub">学科（单科组卷）</label><select class="field" id="egSubject" onchange="updateExamBookOptions()">'+subjects.map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">教材范围</label><select class="field" id="egBook" onchange="updateExamAvailability()"><option value="">全部册次</option></select><label class="sub">题量</label><select class="field" id="egCount" onchange="updateExamAvailability()"><option value="10">10 题</option><option value="20" selected>20 题</option><option value="30">30 题</option><option value="50">50 题</option></select><label class="sub">题型结构</label><select class="field" id="egMix"><option value="mixed" selected>均衡卷：约 60% 选择 + 40% 解答</option><option value="choice">客观题卷：约 75% 选择 + 25% 解答</option><option value="written">解答强化：约 40% 选择 + 60% 解答</option></select><label class="sub">考试时长</label><select class="field" id="egMinutes"><option value="30">30 分钟</option><option value="45">45 分钟</option><option value="60" selected>60 分钟</option><option value="90">90 分钟</option><option value="120">120 分钟</option></select><div class="card" id="egAvailability" style="margin:10px 0"></div><button class="btn primary" style="width:100%;margin-top:10px" onclick="generateExam()">生成组卷预览</button><p class="sub">说明：这是基于本地课程知识库的自动组卷，不是联网大模型即时创作；当前解答题由课程例题转为作答题，主观题需人工核对。</p>');
+ const subjects=Object.keys(CURRICULUM);
+ openModal("分科结构化组卷",'<div class="eyebrow">SUBJECT PAPER BUILDER</div><p class="sub">先选学科，系统会显示该科当前实际具备的题型素材，再按题库覆盖范围组卷。正式试卷版式还需按你提供的样卷校对。</p><label class="sub">试卷名称</label><input class="field" id="egTitle" value="高中分科综合训练卷"><label class="sub">学科</label><select class="field" id="egSubject" onchange="updateExamBookOptions()">'+subjects.map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">教材范围</label><select class="field" id="egBook" onchange="updateExamAvailability()"><option value="">全部册次</option></select><label class="sub">题量</label><select class="field" id="egCount" onchange="updateExamAvailability()"><option value="10">10题</option><option value="20" selected>20题</option><option value="30">30题</option><option value="50">50题</option></select><label class="sub">组卷侧重</label><select class="field" id="egMix" onchange="updateExamAvailability()"><option value="mixed" selected>综合训练：选择题约60%，解答题约40%</option><option value="choice">客观题强化：选择题约80%</option><option value="written">解答题强化：解答题约60%</option></select><div class="grid exam-grid"><div><label class="sub">总分</label><select class="field" id="egTotalScore"><option value="100">100分</option><option value="150">150分</option></select></div><div><label class="sub">考试时长</label><select class="field" id="egMinutes"><option value="45">45分钟</option><option value="60">60分钟</option><option value="75">75分钟</option><option value="90">90分钟</option><option value="120">120分钟</option></select></div></div><div class="card" id="egAvailability" style="margin:10px 0"></div><button class="btn primary" style="width:100%" onclick="generateExam()">生成试卷预览</button><p class="sub">重要：这是课程题库训练卷，不等同于完整省级高考真题。现阶段主观题素材来自课程例题；未入库的英语完整阅读、作文、数学填空、多选、实验图表等不会冒充已具备。</p>');
  updateExamBookOptions();
 }
 function generateExam(){
  const subject=$("egSubject").value,book=$("egBook").value,count=Number($("egCount").value),mix=$("egMix").value;
- let choice=shuffleExamBank(collectExamBank(subject,book)),written=shuffleExamBank(collectExamSubjectiveBank(subject,book));
- if(!choice.length&&!written.length){alert("当前范围没有可用题目，请扩大教材范围。");return;}
- const ratio=mix==="choice"?.75:mix==="written"?.4:.6;
- let nc=Math.min(choice.length,Math.round(count*ratio)),nt=Math.min(written.length,count-nc);
- if(nc+nt<count){const addC=Math.min(choice.length-nc,count-nc-nt);nc+=addC;nt+=Math.min(written.length-nt,count-nc-nt);}
- const qs=shuffleExamBank([...choice.slice(0,nc),...written.slice(0,nt)]);
- if(!qs.length){alert("没有组出有效题目。");return;}
- const each=100/qs.length;qs.forEach((q,i)=>q.score=i===qs.length-1?100-each*(qs.length-1):each);
- examDraft={id:uid(),title:$("egTitle").value.trim()||"高中原创模拟试卷",subject,book:book||"全部册次",minutes:Number($("egMinutes").value),category:"原创模拟卷",province:"全国",year:new Date().getFullYear(),origin:"课程知识库结构化组卷（非外部AI生成）",createdAt:Date.now(),totalScore:100,questions:qs};
- const c=qs.filter(q=>q.type==="choice").length,t=qs.filter(q=>q.type==="text").length;
- openModal("组卷预览 · 请确认",'<div class="card"><h3>'+esc(examDraft.title)+'</h3><p>'+esc(subject)+' · '+esc(examDraft.book)+'</p><div class="grid exam-grid"><div class="stat"><b>'+qs.length+'</b><span>总题数</span></div><div class="stat"><b>'+c+'</b><span>选择题</span></div><div class="stat"><b>'+t+'</b><span>解答题</span></div><div class="stat"><b>100</b><span>总分</span></div></div><p class="sub">考试时长：'+examDraft.minutes+' 分钟。解答题参考答案取自课程例题；选择题可自动判分，解答题需要对照参考答案自评。</p></div><h4>题目构成</h4>'+qs.map((q,i)=>'<div class="exam-q"><b>'+(i+1)+'. ['+(q.type==="choice"?"选择题":"解答题")+'] '+esc(q.q)+'</b><p class="sub">'+esc(q.book)+' · '+esc(q.lesson)+' · '+q.score.toFixed(1)+' 分</p></div>').join("")+'<div class="row"><button class="btn grow" onclick="openGenerateExam()">返回调整</button><button class="btn primary grow" onclick="confirmGenerateExam()">确认保存试卷</button></div>');
+ const profile=EXAM_PROFILES[subject],totalScore=Number($("egTotalScore").value)||profile.total;
+ const choices=collectExamBank(subject,book),written=collectExamSubjectiveBank(subject,book);
+ if(!choices.length&&!written.length){alert("当前范围没有可用题目，请扩大教材范围。");return;}
+ const choiceRatio=mix==="choice"?.8:mix==="written"?.4:.6;
+ let nc=Math.min(choices.length,Math.round(count*choiceRatio)),nt=Math.min(written.length,count-nc);
+ if(nc+nt<count){const addC=Math.min(choices.length-nc,count-nc-nt);nc+=addC;nt+=Math.min(written.length-nt,count-nc-nt);}
+ const selected=[...spreadExamPick(choices,nc,x=>x.lesson),...spreadExamPick(written,nt,x=>x.sectionTitle+"|"+x.lesson)];
+ if(!selected.length){alert("没有组出有效题目。");return;}
+ const weighted=selected.map(q=>({...q,weight:q.type==="choice"?1:2.25}));
+ const sumWeight=weighted.reduce((n,x)=>n+x.weight,0);let assigned=0;
+ weighted.forEach((q,i)=>{q.score=i===weighted.length-1?Math.round((totalScore-assigned)*2)/2:Math.round((totalScore*q.weight/sumWeight)*2)/2;assigned+=q.score;});
+ const choiceCount=weighted.filter(q=>q.type==="choice").length,writtenCount=weighted.length-choiceCount;
+ examDraft={id:uid(),title:$("egTitle").value.trim()||"高中分科综合训练卷",subject,book:book||"全部册次",minutes:Number($("egMinutes").value),category:"原创模拟卷",province:"全国",year:new Date().getFullYear(),origin:"分科课程知识库组卷（非联网AI生成）",createdAt:Date.now(),totalScore,templateVersion:"subject-structured-v2",instructions:profile.instructions,questions:weighted};
+ const sections=groupExamSections(weighted);
+ openModal("试卷预览 · 核对题型与分值",'<div class="exam-paper"><div class="exam-paper-head"><div class="eyebrow">POCKET DAY · PRACTICE PAPER</div><h2>'+esc(examDraft.title)+'</h2><p>'+esc(subject)+' · '+esc(examDraft.book)+' · '+examDraft.minutes+'分钟</p><div class="grid exam-grid"><div class="stat"><b>'+weighted.length+'</b><span>实际题数</span></div><div class="stat"><b>'+choiceCount+'</b><span>选择题</span></div><div class="stat"><b>'+writtenCount+'</b><span>解答题</span></div><div class="stat"><b>'+totalScore+'</b><span>总分</span></div></div></div><p class="sub">'+esc(profile.instructions)+'</p></div><h4>试卷结构与分值</h4>'+sections.map(g=>'<div class="exam-section-title"><b>'+esc(g.title)+'</b><span>'+g.items.length+'题 · '+(Math.round(g.score*10)/10)+'分</span></div>'+g.items.map(q=>'<div class="exam-q"><b>'+(weighted.indexOf(q)+1)+'. '+esc(q.q)+'</b><span class="pill">'+q.score+'分 · '+esc(q.sourceType)+'</span></div>').join("")).join("")+'<p class="sub">试卷预览只显示真实入库内容。当前尚缺的官方考试专题题型不会自动补成假题。</p><div class="row"><button class="btn grow" onclick="openGenerateExam()">返回调整</button><button class="btn primary grow" onclick="confirmGenerateExam()">确认保存试卷</button></div>');
 }
 function confirmGenerateExam(){
  if(!examDraft)return;
- data.examPapers.unshift(examDraft);save();examDraft=null;closeModal();renderExamCenter();alert("结构化组卷已保存。");
+ data.examPapers.unshift(examDraft);save();examDraft=null;closeModal();renderExamCenter();alert("已保存分科训练卷。解答题请按参考答案和评分要点人工核对。");
 }
-
 const PUBLIC_EXAM_RESOURCES=[
  {title:"全国各省历年高考真题总目录（2023—2026）",category:"高考真题",province:"全国",subject:"综合",year:"2026",kind:"真题目录",source:"中国教育在线",url:"https://www.eol.cn/e_html/gk/gkst/index.shtml",detail:"按全国卷及北京、天津、上海、江苏、浙江、山东、广东等地区分类，提供语文、数学、英语及选考科目试题、答案、解析入口。"},
  {title:"2025年全国各省高考真题及答案",category:"高考真题",province:"全国",subject:"综合",year:"2025",kind:"真题目录",source:"中国教育在线",url:"https://gaokao.eol.cn/e_html/gk/gkst/2025st.shtml",detail:"2025年全国卷和各省市卷，按地区、科目查看试题与答案解析。"},
