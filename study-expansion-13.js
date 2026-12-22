@@ -1,10 +1,13 @@
 /* 第十三批：六科专题补课、2025高中词表核验词和高频词块。 */
 (function(){
- const L=(chapter,title,summary,concept,theory,formula,q,analysis,answer,mistakes,extension,quiz)=>({
-  chapter,title,level:"核心进阶",summary,concept,theory,formula,
-  example:{q,analysis,answer},mistakes,extension,
-  quiz:quiz.map(x=>({q:x[0],options:x[1],answer:x[2],explain:x[3]}))
- });
+ const L=(...args)=>{
+  const [chapter,title,summary,concept,theory,formula,q,analysis,answer]=args;
+  let mistakes,extension,rawQuiz;
+  if(Array.isArray(args[9])){[mistakes,extension,rawQuiz]=args.slice(9,12);}
+  else{mistakes=args[10];extension=args[11];rawQuiz=args[12];}
+  const quiz=(Array.isArray(rawQuiz)?rawQuiz:[]).map(x=>Array.isArray(x)?{q:x[0],options:x[1],answer:x[2],explain:x[3]}:x);
+  return {chapter,title,level:"核心进阶",summary,concept,theory,formula,example:{q,analysis,answer},mistakes,extension,quiz};
+ };
  const rows=[
  ["语文","必修下册",L("语言文字运用","语言文字运用：句式选择、衔接连贯与标点表达","综合考查句式变换、语段衔接、标点功能和表达效果，提升在真实语境中准确表达的能力。","句式选择影响信息焦点和语气；衔接要关注话题一致、指代明确、逻辑顺序与关联词照应；标点不仅表示停顿，还能提示层次、语气和引用关系。","做语段衔接题先确定话题中心，再看代词指向、时间顺序、因果转折和前后照应；句式变换要保持原意，避免主语偷换或重点偏移；标点判断须结合句法结构，不能只凭停顿长短。","话题一致→指代明确→逻辑顺序→关联照应→语意通顺","将“因为材料不完整，所以目前无法得出确定结论”改为突出“目前无法得出确定结论”的句式，并说明表达效果。","可改为“目前无法得出确定结论，因为材料还不完整”。把结论置于句首，突出判断结果；原因后置，形成先结论后解释的表达顺序。","先确认句式变换不改变逻辑关系，再指出信息焦点如何变化。",["只调整词序，造成因果关系改变。","衔接题只看关联词，不核对指代对象。","标点题只凭朗读停顿，不分析句法层次。"],"语言题应回到完整语境中检验，避免把单句语法规则机械套用到语段。",[
  ["语段衔接最应优先考虑？",["字数相同","话题一致与逻辑顺序","句子长短一致","修辞越多越好"],1,"语段首先要保证话题连续、逻辑关系清晰。"],
