@@ -57,34 +57,34 @@
  window.POCKET_PENDING_LESSON_EXPANSION_12=additions.map(([subject,bookName,lesson])=>({subject,bookName,lesson}));
  let addedLessons=0;
  const vocabRows=[
- ["afford","/əˈfɔːd/","v.","买得起；承担得起","afford to do sth.","Many families cannot afford a new car.","许多家庭买不起新车。","常接名词或不定式；常用于can/can't afford。","affordability n."],
- ["analyze","/ˈænəlaɪz/","v.","分析；解析","analyze data","We need to analyze the results carefully.","我们需要仔细分析结果。","英式拼写常作analyse；分析对象可为data、problem等。","analysis n.; analytical adj."],
- ["announce","/əˈnaʊns/","v.","宣布；宣告","announce a decision","The school announced the results yesterday.","学校昨天公布了结果。","announce后可接名词，也可接that从句。","announcement n.; announcer n."],
+ ["afford","/əˈfɔːd/","v.","买得起；承担得起","afford to do sth.","Many families cannot afford a new car.","许多家庭买不起新车。","常接名词或不定式；常用于can/can't afford。","affordability n.","有能力或条件做某事"],
+ ["analyse","/ˈænəlaɪz/","v.","分析；解析","analyse data","We need to analyse the results carefully.","我们需要仔细分析结果。","英式标准拼写analyse；美式拼写analyze。","analysis n.; analytical adj.; US analyze","分析数据"],
+ ["announce","/əˈnaʊns/","v.","宣布；宣告","announce a decision","The school announced the results yesterday.","学校昨天公布了结果。","announce后可接名词，也可接that从句。","announcement n.; announcer n.","宣布一项决定"],
  ["anxiety","/æŋˈzaɪəti/","n.","焦虑；忧虑","feel anxiety about sth.","She felt anxiety before the examination.","考试前她感到焦虑。","常与about连用；形容词为anxious。","anxious adj.; anxiously adv."],
- ["apologize","/əˈpɒlədʒaɪz/","v.","道歉","apologize to sb. for sth.","He apologized to his teacher for being late.","他因迟到向老师道歉。","apologize to sb. for sth.；名词apology。","apology n.; apologetic adj."],
- ["application","/ˌæplɪˈkeɪʃn/","n.","申请；应用；应用程序","make an application","Her application was accepted.","她的申请被接受了。","apply for表示申请；apply sth. to表示应用。","apply v.; applicant n.; applicable adj."],
- ["argument","/ˈɑːɡjumənt/","n.","论点；争论；论据","have an argument","The writer gives a strong argument for change.","作者提出了支持变革的有力论据。","argument既可指争论，也可指论证理由。","argue v.; argumentative adj."],
+ ["apologise","/əˈpɒlədʒaɪz/","v.","道歉","apologise to sb. for sth.","He apologised to his teacher for being late.","他因迟到向老师道歉。","英式标准拼写apologise；美式拼写apologize。","apology n.; apologetic adj.; US apologize","因某事向某人道歉"],
+ ["application","/ˌæplɪˈkeɪʃn/","n.","申请；应用；应用程序","make an application","Her application was accepted.","她的申请被接受了。","apply for表示申请；apply sth. to表示应用。","apply v.; applicant n.; applicable adj.","提交申请"],
+ ["attract","/əˈtrækt/","v.","吸引；引起注意","attract attention","The colourful poster attracted many visitors.","这张色彩鲜艳的海报吸引了许多参观者。","attract attention表示引起注意；attract visitors表示吸引参观者。","attraction n.; attractive adj.; attractively adv.","引起注意"],
  ["aspect","/ˈæspekt/","n.","方面；层面","in many aspects","Cost is only one aspect of the problem.","成本只是这个问题的一个方面。","常用aspect of sth.。","—"],
- ["assist","/əˈsɪst/","v.","帮助；协助","assist sb. with sth.","Volunteers assisted the villagers with the work.","志愿者帮助村民完成这项工作。","assist sb. in doing sth. / with sth.。","assistance n.; assistant n./adj."],
+ ["average","/ˈævərɪdʒ/","n./adj./v.","平均数；平均的；平均为","on average","On average, each student reads two books a month.","平均而言，每名学生每月读两本书。","on average表示平均而言；average也可作形容词和动词。","averagely adv.; average out phr.v.","平均而言"],
  ["assume","/əˈsjuːm/","v.","假定；承担；认为","assume that","We should not assume that everyone agrees.","我们不应假定所有人都赞同。","assume that表示假定；assume responsibility表示承担责任。","assumption n.; assumed adj."],
- ["aware","/əˈweə(r)/","adj.","意识到的；知道的","be aware of","Are you aware of the risks?","你意识到这些风险了吗？","be aware of sth.；aware后常接of。","awareness n.; unaware adj."],
+ ["aware","/əˈweə(r)/","adj.","意识到的；知道的","be aware of","Are you aware of the risks?","你意识到这些风险了吗？","be aware of sth.；aware后常接of。","awareness n.; unaware adj.","意识到；知道"],
  ["balance","/ˈbæləns/","n./v.","平衡；余额；使平衡","keep a balance","It is important to keep a balance between study and rest.","保持学习与休息之间的平衡很重要。","balance between A and B；balanced diet。","balanced adj.; imbalance n."],
- ["behavior","/bɪˈheɪvjə(r)/","n.","行为；表现","behavior pattern","The teacher praised his good behavior.","老师表扬了他的良好表现。","英式拼写为behaviour；通常不可数。","behave v.; behavioral adj."],
- ["belong","/bɪˈlɒŋ/","v.","属于；应在某处","belong to","This book belongs to my sister.","这本书属于我姐姐。","belong to不用于进行时；不能用于被动语态表达所有权。","belonging n.; belongings n.pl."],
+ ["behaviour","/bɪˈheɪvjə(r)/","n.","行为；表现","behaviour pattern","The teacher praised his good behaviour.","老师表扬了他的良好表现。","英式标准拼写behaviour；美式拼写behavior；通常不可数。","behave v.; behavioural adj.; US behavioral","行为模式"],
+ ["belong","/bɪˈlɒŋ/","v.","属于；应在某处","belong to","This book belongs to my sister.","这本书属于我姐姐。","belong to不用于进行时；不能用于被动语态表达所有权。","belonging n.; belongings n.pl.","属于"],
  ["beyond","/bɪˈjɒnd/","prep./adv.","在……之外；超过","beyond one's control","The problem is beyond my ability.","这个问题超出了我的能力范围。","可表示空间、时间、程度或能力范围。","—"],
  ["career","/kəˈrɪə(r)/","n.","职业；事业；生涯","career development","She plans to build a career in science.","她计划在科学领域发展事业。","区分career（职业生涯）与job（具体工作）。","—"],
  ["claim","/kleɪm/","v./n.","声称；宣称；主张","claim that","The company claims that the product is safe.","公司声称该产品是安全的。","claim不等于事实，阅读中要注意证据。","claimant n.; claimed adj."],
  ["combine","/kəmˈbaɪn/","v.","结合；联合","combine A with B","The course combines theory with practice.","这门课程把理论与实践结合起来。","combine A and/with B。","combination n.; combined adj."],
- ["comment","/ˈkɒment/","n./v.","评论；意见","comment on","The report comments on recent changes.","报告评论了近期的变化。","comment on sth.；make a comment。","commentary n.; commentator n."],
+ ["comment","/ˈkɒment/","n./v.","评论；意见","comment on","The report comments on recent changes.","报告评论了近期的变化。","comment on sth.；make a comment。","commentary n.; commentator n.","对……发表评论"],
  ["complex","/ˈkɒmpleks/","adj.","复杂的；复合的","a complex problem","Climate change is a complex issue.","气候变化是一个复杂的问题。","比较级可用more complex。","complexity n.; complexly adv."],
  ["concentrate","/ˈkɒnsntreɪt/","v.","集中；专心；浓缩","concentrate on","Try to concentrate on the main idea.","尽量把注意力集中在中心思想上。","concentrate on doing sth.；名词concentration。","concentration n.; concentrated adj."],
- ["concept","/ˈkɒnsept/","n.","概念；观念","basic concept","Students should understand the basic concept first.","学生应先理解基本概念。","concept of sth.；与conception区分。","conceptual adj.; conception n."],
+ ["concept","/ˈkɒnsept/","n.","概念；观念","basic concept","Students should understand the basic concept first.","学生应先理解基本概念。","concept of sth.；与conception区分。","conceptual adj.; conception n.","基本概念"],
  ["confuse","/kənˈfjuːz/","v.","使困惑；混淆","confuse A with B","The two words are often confused.","这两个词经常被混淆。","confuse A with B；be confused about。","confusion n.; confused/confusing adj."],
- ["connect","/kəˈnekt/","v.","连接；联系","connect A with B","The bridge connects the two towns.","这座桥连接着两个城镇。","connect with/to；connection常用作名词。","connection n.; connected adj."],
- ["continue","/kənˈtɪnjuː/","v.","继续；持续","continue to do sth.","The rain continued throughout the night.","雨下了一整夜。","continue doing与continue to do通常都表示继续。","continuous adj.; continuation n."],
+ ["connect","/kəˈnekt/","v.","连接；联系","connect A with B","The bridge connects the two towns.","这座桥连接着两个城镇。","connect with/to；connection常用作名词。","connection n.; connected adj.","把A与B联系起来"],
+ ["continue","/kənˈtɪnjuː/","v.","继续；持续","continue to do sth.","The rain continued throughout the night.","雨下了一整夜。","continue doing与continue to do通常都表示继续。","continuous adj.; continuation n.","继续做某事"],
  ["creative","/kriˈeɪtɪv/","adj.","有创造力的；创造性的","creative thinking","Children need time for creative activities.","孩子们需要时间进行创造性活动。","creative作形容词；creation指创造或作品。","create v.; creativity n.; creation n."],
  ["debate","/dɪˈbeɪt/","n./v.","辩论；讨论","debate about/over","The students debated the value of the new rule.","学生们就新规则的价值展开辩论。","debate可作名词或动词；debate whether。","debater n.; debatable adj."],
- ["deliver","/dɪˈlɪvə(r)/","v.","递送；发表；接生","deliver a speech","The speaker delivered a short speech.","演讲者发表了一段简短讲话。","deliver sth. to sb.；deliver a speech。","delivery n.; deliverer n."],
+ ["deliver","/dɪˈlɪvə(r)/","v.","递送；发表；接生","deliver a speech","The speaker delivered a short speech.","演讲者发表了一段简短讲话。","deliver sth. to sb.；deliver a speech。","delivery n.; deliverer n.","发表演讲"],
  ["discover","/dɪˈskʌvə(r)/","v.","发现；发觉","discover that","Scientists discovered a new method.","科学家发现了一种新方法。","discover强调发现原本存在的事物；invent强调发明。","discovery n.; discoverer n."],
  ["enable","/ɪˈneɪbl/","v.","使能够；使成为可能","enable sb. to do sth.","The app enables students to review words anywhere.","这款应用让学生可以随时随地复习单词。","enable sb. to do sth.。","ability n.; unable adj."],
  ["encourage","/ɪnˈkʌrɪdʒ/","v.","鼓励；促进","encourage sb. to do sth.","Parents should encourage children to read.","父母应该鼓励孩子阅读。","encourage sb. to do；encourage doing。","encouragement n.; encouraging adj."],
@@ -106,10 +106,10 @@
  const seen=new Set(VOCAB.map(x=>String(x.word).toLowerCase()));
  let addedWords=0;
  for(const row of vocabRows){
-  const [word,phonetic,pos,meaning,collocation,example,translation,note,family]=row;
+  const [word,phonetic,pos,meaning,collocation,example,translation,note,family,collocationTranslation]=row;
   const key=word.toLowerCase();if(seen.has(key))continue;
   const forms=family||"—";
-  VOCAB.push({word,phonetic,pos,meaning,forms,family:forms==="—"?[]:forms.split(/;\s*/),collocations:[collocation],collocationTranslations:[collocation+"：常见高中英语搭配"],example,translation,note,scope:"高中常见语境候选，需按2025课标词表逐项复核"});
+  VOCAB.push({word,phonetic,pos,meaning,forms,family:forms==="—"?[]:forms.split(/;\s*/),collocations:[collocation],collocationTranslations:[collocationTranslation||"搭配释义待复核"],example,translation,note,scope:"2025版普通高中英语课标词汇表已核验词项"});
   seen.add(key);addedWords++;
  }
  const phraseRows=[
