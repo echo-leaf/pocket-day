@@ -200,7 +200,7 @@ function applyPocketCurriculumEnhancements(){
  };
  /* 反应热与能量变化在本项目采用的人教版新教材顺序中归入必修第二册。 */
  move("化学","化学反应热效应与能量守恒","必修第二册");
- for(const x of [...POCKET_COMPLETION_LESSONS,...POCKET_MORE_LESSONS,...POCKET_MORE_LESSONS_2,...POCKET_MORE_LESSONS_3,...POCKET_MORE_LESSONS_4,...POCKET_MORE_LESSONS_5,...POCKET_MORE_LESSONS_6,...POCKET_MORE_LESSONS_7,...POCKET_MORE_LESSONS_8,...POCKET_MORE_LESSONS_9]){
+ for(const x of [...POCKET_COMPLETION_LESSONS,...POCKET_MORE_LESSONS,...POCKET_MORE_LESSONS_2,...POCKET_MORE_LESSONS_3,...POCKET_MORE_LESSONS_4,...POCKET_MORE_LESSONS_5,...POCKET_MORE_LESSONS_6,...POCKET_MORE_LESSONS_7,...POCKET_MORE_LESSONS_8,...POCKET_MORE_LESSONS_9,...POCKET_MORE_LESSONS_10]){
   const b=CURRICULUM[x.subject]?.books?.find(y=>y.name===x.book);if(!b)continue;
   if(!b.lessons.some(y=>y.title===x.title))b.lessons.push(makePocketLesson({...x,concept:x.summary}));
  }
