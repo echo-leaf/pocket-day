@@ -168,11 +168,11 @@ renameBook("化学","选择性必修第三册","选择性必修3 有机化学基
 applyPocketCurriculumEnhancements();
 /* 第十二批课程在教材册名归一后挂载，避免写入未标准化的旧书册。 */
 let _pocket12AddedLessons=0;
-for(const item of (window.POCKET_PENDING_LESSON_EXPANSION_12||[])){
+for(const item of (globalThis.POCKET_PENDING_LESSON_EXPANSION_12||[])){
  const target=CURRICULUM[item.subject]?.books.find(b=>b.name===item.bookName);
  if(target&&!target.lessons.some(l=>l.title===item.lesson.title)){target.lessons.push(item.lesson);_pocket12AddedLessons++;}
 }
-if(window.POCKET_EXPANSION_12_STATS)window.POCKET_EXPANSION_12_STATS.addedLessons=_pocket12AddedLessons;
+if(window.POCKET_EXPANSION_12_STATS)globalThis.POCKET_EXPANSION_12_STATS.addedLessons=_pocket12AddedLessons;
 
 const $=id=>document.getElementById(id),dateKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-"),today=()=>dateKey(new Date()),uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 const seed={vocabProgress:{},phraseProgress:{},tasks:[{id:"a",text:"整理今天最重要的三件事",priority:"高",done:false,date:today()},{id:"b",text:"阅读 20 分钟",priority:"中",done:false,date:today()}],habits:[{id:"h1",name:"阅读",emoji:"📖",logs:[]},{id:"h2",name:"运动",emoji:"🏃",logs:[]},{id:"h3",name:"英语听力",emoji:"🎧",logs:[]},{id:"h4",name:"早睡",emoji:"🌙",logs:[]}],notes:[],vocab:{},wrongQuestions:[]};
