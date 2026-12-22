@@ -44,7 +44,7 @@
 </div><nav class="nav"><div class="navin"><button class="active" data-p="home"><strong>⌂</strong>首页</button><button data-p="study"><strong>▤</strong>课程</button><button data-p="wrong"><strong>✕</strong>错题</button><button data-p="quiz"><strong>✦</strong>练习</button><button data-p="exam"><strong>▣</strong>试卷</button><button data-p="vocab"><strong>Aa</strong>3500词</button><button data-p="more"><strong>•••</strong>更多</button></div></nav>
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="sheet"><div class="row between"><h3 id="modalTitle">编辑</h3><button class="btn ghost" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
 <script src="./curriculum.js"></script><script src="./curriculum-extra.js"></script>
-<script src="./curriculum-enhance.js"></script><script src="./curriculum-round9.js"></script><script src="./vocabulary.js"></script><script src="./vocabulary-extra.js"></script><script src="./phrases.js"></script><script src="./study-expansion-10.js"></script><script src="./study-expansion-11.js"></script><script>
+<script src="./curriculum-enhance.js"></script><script src="./curriculum-round9.js"></script><script src="./vocabulary.js"></script><script src="./vocabulary-extra.js"></script><script src="./phrases.js"></script><script src="./study-expansion-10.js"></script><script src="./study-expansion-11.js"></script><script src="./study-expansion-12.js"></script><script>
 /* 将拓展内容直接并入各科默认课程列表，打开课程即可看到，不再藏在末尾书册。 */
 for (const [subject, extra] of Object.entries(EXTRA_LESSONS || {})) {
   if (!CURRICULUM[subject] || !Array.isArray(extra) || !extra.length) continue;
