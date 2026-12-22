@@ -320,15 +320,61 @@ function clearWrongQuestions(){if(!data.wrongQuestions.length)return;if(!confirm
 function nextRandomQuestion(){if(!quizAnswered)return;if(quizIndex>=quizSession.length-1)quizFinished=true;else{quizIndex++;quizAnswered=false;quizSelected=-1;}renderQuiz();}
 
 let activeExam=null,examAnswers={},examSubmitted=false,examDeadline=0,examTicker=null;
-function collectExamBank(subject){
+function collectExamBank(subject,bookFilter){
  const bank=[];
- for(const [sub,info] of Object.entries(CURRICULUM)){if(subject!=="全部"&&sub!==subject)continue;
-  for(const book of info.books||[])for(const lesson of book.lessons||[])for(const raw of lesson.quiz||[]){
+ for(const [sub,info] of Object.entries(CURRICULUM)){if(sub!==subject)continue;
+  for(const book of info.books||[]){if(bookFilter&&book.name!==bookFilter)continue;for(const lesson of book.lessons||[])for(const raw of lesson.quiz||[]){
    const q=Array.isArray(raw)?{q:raw[0],options:raw[1],answer:raw[2],explain:raw[3]}:raw;
    if(q&&q.q&&Array.isArray(q.options)&&q.options.length>=2&&Number.isInteger(Number(q.answer))&&Number(q.answer)>=0&&Number(q.answer)<q.options.length)
     bank.push({type:"choice",subject:sub,book:book.name,lesson:lesson.title,q:q.q,options:q.options,answer:Number(q.answer),explain:q.explain||"请复习对应课程知识点。"});
-  }
+  }}
  }return bank;
+}
+function collectExamSubjectiveBank(subject,bookFilter){
+ const bank=[];
+ for(const [sub,info] of Object.entries(CURRICULUM)){if(sub!==subject)continue;
+  for(const book of info.books||[]){if(bookFilter&&book.name!==bookFilter)continue;for(const lesson of book.lessons||[]){
+   const ex=lesson.example||{};
+   if(ex.q&&ex.answer)bank.push({type:"text",subject:sub,book:book.name,lesson:lesson.title,q:ex.q,answerText:ex.answer,explain:ex.analysis||"请结合本课知识点组织完整答案。"});
+  }}
+ }return bank;
+}
+function shuffleExamBank(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+let examDraft=null;
+function updateExamBookOptions(){
+ const subject=$("egSubject")?.value,el=$("egBook");if(!el)return;
+ const books=CURRICULUM[subject]?.books||[];
+ el.innerHTML='<option value="">全部册次</option>'+books.map(b=>'<option value="'+esc(b.name)+'">'+esc(b.name)+'</option>').join("");
+ updateExamAvailability();
+}
+function updateExamAvailability(){
+ const subject=$("egSubject")?.value,book=$("egBook")?.value||"";
+ if(!subject)return;
+ const c=collectExamBank(subject,book).length,t=collectExamSubjectiveBank(subject,book).length;
+ const el=$("egAvailability");if(el)el.innerHTML='当前范围可用：<b>'+c+'</b> 道客观题 · <b>'+t+'</b> 道解答题素材。<br><span class="sub">解答题取自对应课程的例题与参考答案，不会凭空伪造真题。</span>';
+}
+function openGenerateExam(){
+ const subjects=Object.keys(CURRICULUM),first=subjects[0];
+ openModal("结构化原创组卷",'<div class="eyebrow">PAPER BUILDER · KNOWLEDGE-BASED</div><p class="sub">先选一门学科和教材范围，再设置题型比例。系统会使用已有课程题目与例题素材组卷。</p><label class="sub">试卷名称</label><input class="field" id="egTitle" value="高中原创模拟试卷"><label class="sub">学科（单科组卷）</label><select class="field" id="egSubject" onchange="updateExamBookOptions()">'+subjects.map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">教材范围</label><select class="field" id="egBook" onchange="updateExamAvailability()"><option value="">全部册次</option></select><label class="sub">题量</label><select class="field" id="egCount" onchange="updateExamAvailability()"><option value="10">10 题</option><option value="20" selected>20 题</option><option value="30">30 题</option><option value="50">50 题</option></select><label class="sub">题型结构</label><select class="field" id="egMix"><option value="mixed" selected>均衡卷：约 60% 选择 + 40% 解答</option><option value="choice">客观题卷：约 75% 选择 + 25% 解答</option><option value="written">解答强化：约 40% 选择 + 60% 解答</option></select><label class="sub">考试时长</label><select class="field" id="egMinutes"><option value="30">30 分钟</option><option value="45">45 分钟</option><option value="60" selected>60 分钟</option><option value="90">90 分钟</option><option value="120">120 分钟</option></select><div class="card" id="egAvailability" style="margin:10px 0"></div><button class="btn primary" style="width:100%;margin-top:10px" onclick="generateExam()">生成组卷预览</button><p class="sub">说明：这是基于本地课程知识库的自动组卷，不是联网大模型即时创作；当前解答题由课程例题转为作答题，主观题需人工核对。</p>');
+ updateExamBookOptions();
+}
+function generateExam(){
+ const subject=$("egSubject").value,book=$("egBook").value,count=Number($("egCount").value),mix=$("egMix").value;
+ let choice=shuffleExamBank(collectExamBank(subject,book)),written=shuffleExamBank(collectExamSubjectiveBank(subject,book));
+ if(!choice.length&&!written.length){alert("当前范围没有可用题目，请扩大教材范围。");return;}
+ const ratio=mix==="choice"?.75:mix==="written"?.4:.6;
+ let nc=Math.min(choice.length,Math.round(count*ratio)),nt=Math.min(written.length,count-nc);
+ if(nc+nt<count){const addC=Math.min(choice.length-nc,count-nc-nt);nc+=addC;nt+=Math.min(written.length-nt,count-nc-nt);}
+ const qs=shuffleExamBank([...choice.slice(0,nc),...written.slice(0,nt)]);
+ if(!qs.length){alert("没有组出有效题目。");return;}
+ const each=100/qs.length;qs.forEach((q,i)=>q.score=i===qs.length-1?100-each*(qs.length-1):each);
+ examDraft={id:uid(),title:$("egTitle").value.trim()||"高中原创模拟试卷",subject,book:book||"全部册次",minutes:Number($("egMinutes").value),category:"原创模拟卷",province:"全国",year:new Date().getFullYear(),origin:"课程知识库结构化组卷（非外部AI生成）",createdAt:Date.now(),totalScore:100,questions:qs};
+ const c=qs.filter(q=>q.type==="choice").length,t=qs.filter(q=>q.type==="text").length;
+ openModal("组卷预览 · 请确认",'<div class="card"><h3>'+esc(examDraft.title)+'</h3><p>'+esc(subject)+' · '+esc(examDraft.book)+'</p><div class="grid exam-grid"><div class="stat"><b>'+qs.length+'</b><span>总题数</span></div><div class="stat"><b>'+c+'</b><span>选择题</span></div><div class="stat"><b>'+t+'</b><span>解答题</span></div><div class="stat"><b>100</b><span>总分</span></div></div><p class="sub">考试时长：'+examDraft.minutes+' 分钟。解答题参考答案取自课程例题；选择题可自动判分，解答题需要对照参考答案自评。</p></div><h4>题目构成</h4>'+qs.map((q,i)=>'<div class="exam-q"><b>'+(i+1)+'. ['+(q.type==="choice"?"选择题":"解答题")+'] '+esc(q.q)+'</b><p class="sub">'+esc(q.book)+' · '+esc(q.lesson)+' · '+q.score.toFixed(1)+' 分</p></div>').join("")+'<div class="row"><button class="btn grow" onclick="openGenerateExam()">返回调整</button><button class="btn primary grow" onclick="confirmGenerateExam()">确认保存试卷</button></div>');
+}
+function confirmGenerateExam(){
+ if(!examDraft)return;
+ data.examPapers.unshift(examDraft);save();examDraft=null;closeModal();renderExamCenter();alert("结构化组卷已保存。");
 }
 
 const PUBLIC_EXAM_RESOURCES=[
