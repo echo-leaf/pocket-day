@@ -54,7 +54,7 @@
  ["伴X遗传中父亲患病、儿子患病，能否据此认定父传子？",["能","不能，儿子的Y来自父亲，X来自母亲","一定是伴X显性","一定是常染色体"],1,"父亲不会把X染色体直接传给儿子。"]
  ])]
  ];
- window.POCKET_PENDING_LESSON_EXPANSION_12=additions.map(([subject,bookName,lesson])=>({subject,bookName,lesson}));
+ globalThis.POCKET_PENDING_LESSON_EXPANSION_12=additions.map(([subject,bookName,lesson])=>({subject,bookName,lesson}));
  let addedLessons=0;
  const vocabRows=[
  ["afford","/əˈfɔːd/","v.","买得起；承担得起","afford to do sth.","Many families cannot afford a new car.","许多家庭买不起新车。","常接名词或不定式；常用于can/can't afford。","affordability n.","有能力或条件做某事"],
