@@ -105,3 +105,33 @@ const POCKET_PHRASES_ROUND2=[
 ["prevent sb. from doing sth.","阻止某人做某事","The rain prevented us from playing outside.","下雨使我们无法在户外玩耍。","from在被动语态中通常保留。"]
 ];
 for(const row of POCKET_PHRASES_ROUND2){const [phrase,meaning,example,translation,note]=row;if(!PHRASES.some(x=>x.phrase.toLowerCase()===phrase.toLowerCase()))PHRASES.push({phrase,meaning,example,translation,note});}
+
+/* 第三批英语词汇：补齐阅读、写作和学术语境中的常见核心词。 */
+const POCKET_VOCAB_ROUND3 = [
+["annual","/ˈænjuəl/","adj.","每年的；年度的","annually adv. 每年；anniversary n. 周年纪念","annual report；annual event","The school holds an annual science fair.","学校每年举办一次科学展。","annual强调每年发生一次或按年度统计。"],
+["apparent","/əˈpærənt/","adj.","明显的；表面上的","apparently adv. 显然；表面上","it is apparent that；apparent difference","It soon became apparent that the plan needed changes.","很快就明显看出这个计划需要调整。","apparent可表示看起来明显，也可表示表面如此。"],
+["appeal","/əˈpiːl/","n./v.","吸引力；呼吁；上诉","appealing adj. 有吸引力的","appeal to sb.；make an appeal","The idea appeals to many young people.","这个想法吸引了许多年轻人。","appeal to表示对某人有吸引力，也可表示诉诸。"],
+["appreciate","/əˈpriːʃieɪt/","v.","欣赏；感激；理解","appreciation n. 欣赏；感激；appreciative adj. 感激的","appreciate doing；appreciate the value of","I would appreciate hearing your opinion.","如能听听你的意见，我将不胜感激。","appreciate后接名词或动名词，不接不定式。"],
+["aspect","/ˈæspekt/","n.","方面；外观","—","in every aspect；a key aspect of","Safety is an important aspect of the design.","安全是这项设计的一个重要方面。","常用于说明问题的不同侧面。"],
+["attempt","/əˈtempt/","n./v.","尝试；企图","attempted adj. 未遂的；尝试过的","attempt to do；make an attempt","She attempted to solve the problem in another way.","她尝试用另一种方法解决问题。","attempt to do表示试图做某事。"],
+["attitude","/ˈætɪtjuːd/","n.","态度；看法","—","attitude to/towards；change one's attitude","A positive attitude can help us face difficulties.","积极的态度能帮助我们面对困难。","常与to或towards搭配。"],
+["circumstance","/ˈsɜːkəmstəns/","n.","情况；环境；境况","circumstantial adj. 依情况而定的","under the circumstances；in any circumstances","Under the circumstances, we had to change our plan.","在这种情况下，我们不得不改变计划。","常用复数circumstances表示境况。"],
+["community","/kəˈmjuːnəti/","n.","社区；群体；共同体","communal adj. 公共的；community-based adj. 以社区为基础的","local community；community service","The project benefits the local community.","这个项目使当地社区受益。","可指地理社区，也可指有共同特征的人群。"],
+["competition","/ˌkɒmpəˈtɪʃn/","n.","竞争；比赛","compete v. 竞争；competitor n. 竞争者；competitive adj. 有竞争力的","face competition；enter a competition","Healthy competition can encourage improvement.","良性竞争能够促进进步。","competition既指竞争过程，也指比赛活动。"],
+["confidence","/ˈkɒnfɪdəns/","n.","信心；信任","confident adj. 自信的；confidently adv. 自信地","have confidence in；build confidence","Practice helped her build confidence.","练习帮助她建立了信心。","confidence in表示对……有信心。"],
+["conflict","/ˈkɒnflɪkt/","n./v.","冲突；矛盾；抵触","conflicting adj. 冲突的","conflict with；a conflict between","The two reports contain conflicting information.","这两份报告包含相互矛盾的信息。","名词重音通常在前，动词重音通常在后。"],
+["constant","/ˈkɒnstənt/","adj./n.","持续的；恒定的；常数","constantly adv. 不断地；constancy n. 恒定","constant change；remain constant","The temperature remained constant throughout the test.","整个测试过程中温度保持恒定。","数学和科学语境中也表示常数。"],
+["convenient","/kənˈviːniənt/","adj.","方便的；便利的","convenience n. 方便；inconvenient adj. 不方便的","be convenient for；at one's convenience","Online learning is convenient for many students.","在线学习对许多学生来说很方便。","通常说It is convenient for sb.，不说人本身is convenient。"],
+["creative","/kriˈeɪtɪv/","adj.","有创造力的；创造性的","create v. 创造；creation n. 创造；creativity n. 创造力","creative thinking；a creative solution","Creative thinking helps us solve unfamiliar problems.","创造性思维能帮助我们解决陌生问题。","creative描述具有创造性的事物或人。"],
+["critical","/ˈkrɪtɪkl/","adj.","批判性的；关键的；危急的","critic n. 评论家；criticize v. 批评；criticism n. 批评","critical thinking；be critical to","Critical thinking requires careful evaluation of evidence.","批判性思维需要认真评估证据。","critical不总是负面批评，也可表示关键的。"],
+["despite","/dɪˈspaɪt/","prep.","尽管；虽然","—","despite the fact that；despite doing","Despite the rain, the event continued.","尽管下雨，活动仍继续进行。","介词，后接名词、代词或动名词，不直接接完整句。"],
+["distinguish","/dɪˈstɪŋɡwɪʃ/","v.","区分；辨别；使有别于","distinction n. 区别；distinct adj. 明显不同的","distinguish A from B；distinguish between","It is important to distinguish facts from opinions.","区分事实与观点很重要。","常用distinguish A from B。"],
+["emphasize","/ˈemfəsaɪz/","v.","强调；着重指出","emphasis n. 强调；emphatic adj. 强调的","emphasize the importance of；emphasize that","The teacher emphasized the importance of clear evidence.","老师强调了清晰证据的重要性。","emphasize后可接that从句。"],
+["improve","/ɪmˈpruːv/","v.","改善；提高；改进","improvement n. 改进；improved adj. 改善的","improve skills；improve on","Regular feedback can improve writing skills.","定期反馈能够提高写作能力。","improve on表示在原有基础上改进。"],
+["increase","/ɪnˈkriːs/","v./n.","增加；增长","increasing adj. 增长的；increasingly adv. 越来越","increase by；increase to；an increase in","The population increased by five percent.","人口增加了百分之五。","increase by表示增加幅度；increase to表示达到的数值。"],
+["individual","/ˌɪndɪˈvɪdʒuəl/","n./adj.","个人；个体；单独的","individually adv. 单独地；individuality n. 个性","individual differences；each individual","The needs of each individual should be considered.","每个人的需求都应得到考虑。","可作名词，也可作形容词。"],
+["influence","/ˈɪnfluəns/","n./v.","影响；影响力","influential adj. 有影响力的","have an influence on；influence a decision","Friends can influence the choices we make.","朋友会影响我们的选择。","influence作动词时直接接宾语，不加on。"],
+["instead","/ɪnˈsted/","adv.","代替；反而","instead of prep. 代替；而不是","instead of doing；do sth. instead","We took the train instead of driving.","我们没有开车，而是乘坐火车。","instead单独使用；instead of后接名词或动名词。"],
+["issue","/ˈɪʃuː/","n./v.","问题；议题；发行","—","address an issue；a serious issue","The report discusses an important social issue.","这份报告讨论了一个重要的社会议题。","issue常指需要讨论或处理的问题。"]
+];
+for(const row of POCKET_VOCAB_ROUND3){const [word,phonetic,pos,meaning,forms,collocations,example,translation,note]=row;if(!VOCAB.some(x=>x.word.toLowerCase()===word.toLowerCase()))VOCAB.push({word,phonetic,pos,meaning,forms,family:[forms],collocations:collocations.split("；"),example,translation,note,collocationTranslations:[]});}
