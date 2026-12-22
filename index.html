@@ -349,12 +349,12 @@ function nextRandomQuestion(){if(!quizAnswered)return;if(quizIndex>=quizSession.
 
 let activeExam=null,examAnswers={},examSubmitted=false,examDeadline=0,examTicker=null;
 const EXAM_PROFILES={
- "语文":{total:150,minutes:120,choice:"基础知识与文本理解选择题",written:"阅读鉴赏与综合表达题",instructions:"请结合文本证据作答，简答题写清观点、依据与分析；本练习卷不自动生成作文题。",subjective:["文言阅读与翻译","古诗文鉴赏","文学类文本分析","语言文字运用与综合表达"]},
- "数学":{total:150,minutes:120,choice:"单项选择题",written:"解答与推理论证题",instructions:"解答题请写出必要的推导、计算步骤和结论；当前题库未单独收录填空题及多选题时，不会伪装成该题型。",subjective:["函数与导数解答","几何与向量推理","概率统计解答","计算与证明题"]},
- "英语":{total:150,minutes:120,choice:"语言知识与语篇理解选择题",written:"语言运用与综合表达题",instructions:"当前课程题库主要覆盖语言知识和部分语篇训练；完整阅读组篇、完形、听力、应用文及读后续写仍需专门题库，不以孤立选择题冒充整套高考英语卷。",subjective:["阅读理解与信息表达","语法与词汇运用","写作与续写表达","综合语言应用"]},
- "物理":{total:100,minutes:75,choice:"单项选择题",written:"实验探究与计算解答题",instructions:"计算题须写出研究对象、规律、方程和单位；实验题需说明变量、步骤、现象与误差。课程例题改编题会标明来源。",subjective:["实验探究题","力学与运动计算","电学与电磁计算","规律分析与综合解答"]},
- "化学":{total:100,minutes:75,choice:"单项选择题",written:"实验、推断与综合解答题",instructions:"实验题请写明试剂、操作、现象和结论；推断题需说明结构或反应依据。当前题库没有完整流程图时，不会生成虚假的流程图题。",subjective:["实验方案与误差分析","反应原理综合","有机推断与合成","物质结构与性质"]},
- "生物":{total:100,minutes:75,choice:"单项选择题",written:"材料分析与实验探究题",instructions:"非选择题请写出变量、实验对照、结果解释和生物学依据；遗传概率题需列出亲本基因型与推导过程。",subjective:["遗传规律与概率分析","实验设计与结果分析","稳态调节与信息材料","生态与生物技术综合"]}
+ "语文":{total:150,minutes:120,choice:"基础知识与文本理解选择题",written:"阅读鉴赏与综合表达题",instructions:"请结合文本证据作答，简答题写清观点、依据与分析；本练习卷不自动生成作文题。",subjective:["文言阅读与翻译","古诗文鉴赏","文学类文本分析","语言文字运用与综合表达"],missing:["完整现代文阅读材料及组合设问","完整古诗文阅读篇章","正式作文题干与分档评分标准","语言文字运用综合语境题"]},
+ "数学":{total:150,minutes:120,choice:"单项选择题",written:"解答与推理论证题",instructions:"解答题请写出必要的推导、计算步骤和结论；当前题库未单独收录填空题及多选题时，不会伪装成该题型。",subjective:["函数与导数解答","几何与向量推理","概率统计解答","计算与证明题"],missing:["多项选择题","填空题","大题完整分问与分步评分细则","综合压轴题完整题干"]},
+ "英语":{total:150,minutes:120,choice:"语言知识与语篇理解选择题",written:"语言运用与综合表达题",instructions:"当前课程题库主要覆盖语言知识和部分语篇训练；完整阅读组篇、完形、听力、应用文及读后续写仍需专门题库，不以孤立选择题冒充整套高考英语卷。",subjective:["阅读理解与信息表达","语法与词汇运用","写作与续写表达","综合语言应用"],missing:["成组阅读理解文章及题目","完形填空完整语篇","语法填空完整语篇","听力音频与听力题","应用文写作任务与评分量表","读后续写原文及分档评分标准"]},
+ "物理":{total:100,minutes:75,choice:"单项选择题",written:"实验探究与计算解答题",instructions:"计算题须写出研究对象、规律、方程和单位；实验题需说明变量、步骤、现象与误差。课程例题改编题会标明来源。",subjective:["实验探究题","力学与运动计算","电学与电磁计算","规律分析与综合解答"],missing:["实验装置图与原始数据表","图像读数和作图题","多问综合计算题完整题干","按步骤给分的评分细则"]},
+ "化学":{total:100,minutes:75,choice:"单项选择题",written:"实验、推断与综合解答题",instructions:"实验题请写明试剂、操作、现象和结论；推断题需说明结构或反应依据。当前题库没有完整流程图时，不会生成虚假的流程图题。",subjective:["实验方案与误差分析","反应原理综合","有机推断与合成","物质结构与性质"],missing:["工业流程图与逐空设问","实验装置图及实验数据","有机结构简式与合成路线题","定量计算综合题与分步评分"]},
+ "生物":{total:100,minutes:75,choice:"单项选择题",written:"材料分析与实验探究题",instructions:"非选择题请写出变量、实验对照、结果解释和生物学依据；遗传概率题需列出亲本基因型与推导过程。",subjective:["遗传规律与概率分析","实验设计与结果分析","稳态调节与信息材料","生态与生物技术综合"],missing:["成组材料信息题与数据图表","完整实验探究背景和结果表","遗传系谱图及多问分问题","曲线图和生态模型综合题"]}
 };
 function classifySubjective(subject,lessonTitle,q){
  const t=String(lessonTitle||"")+" "+String(q||"");
@@ -420,7 +420,7 @@ function updateExamAvailability(){
  const subject=$("egSubject")?.value,book=$("egBook")?.value||"";if(!subject)return;
  const c=collectExamBank(subject,book),t=collectExamSubjectiveBank(subject,book);
  const sections=[...new Set(t.map(x=>x.sectionTitle))];
- const el=$("egAvailability");if(el)el.innerHTML='<b>当前可用素材</b><div class="grid exam-grid" style="margin-top:8px"><div class="stat"><b>'+c.length+'</b><span>单项选择题</span></div><div class="stat"><b>'+t.length+'</b><span>课程例题解答素材</span></div></div><p class="sub">可生成的主观题类别：'+(sections.length?sections.map(esc).join("、"):"暂无")+'。没有足够素材的题型不会硬凑。</p>';
+ const el=$("egAvailability");if(el)el.innerHTML='<b>当前可用素材</b><div class="grid exam-grid" style="margin-top:8px"><div class="stat"><b>'+c.length+'</b><span>单项选择题</span></div><div class="stat"><b>'+t.length+'</b><span>课程例题解答素材</span></div></div><p class="sub">可生成的主观题类别：'+(sections.length?sections.map(esc).join("、"):"暂无")+'。</p><div class="quiz-feedback"><b>尚未收录的正式题型</b><p class="sub">'+(EXAM_PROFILES[subject].missing||[]).map(esc).join("；")+'</p></div><p class="sub">没有足够素材的题型不会硬凑；以上为课程练习素材，不是完整真题库。</p>';
 }
 function openGenerateExam(){
  const subjects=Object.keys(CURRICULUM);
@@ -438,12 +438,16 @@ function generateExam(){
  const selected=[...spreadExamPick(choices,nc,x=>x.lesson),...spreadExamPick(written,nt,x=>x.sectionTitle+"|"+x.lesson)];
  if(!selected.length){alert("没有组出有效题目。");return;}
  const weighted=selected.map(q=>({...q,weight:q.type==="choice"?1:2.25}));
- const sumWeight=weighted.reduce((n,x)=>n+x.weight,0);let assigned=0;
- weighted.forEach((q,i)=>{q.score=i===weighted.length-1?Math.round((totalScore-assigned)*2)/2:Math.round((totalScore*q.weight/sumWeight)*2)/2;assigned+=q.score;});
+ const sumWeight=weighted.reduce((n,x)=>n+x.weight,0),totalUnits=Math.round(totalScore*10);
+ const units=weighted.map(q=>Math.floor(totalUnits*q.weight/sumWeight));
+ let remainder=totalUnits-units.reduce((a,b)=>a+b,0);
+ const fractions=weighted.map((q,i)=>({i,f:totalUnits*q.weight/sumWeight-units[i]})).sort((a,b)=>b.f-a.f);
+ for(let k=0;k<remainder;k++)units[fractions[k%fractions.length].i]++;
+ weighted.forEach((q,i)=>q.score=units[i]/10);
  const choiceCount=weighted.filter(q=>q.type==="choice").length,writtenCount=weighted.length-choiceCount;
  examDraft={id:uid(),title:$("egTitle").value.trim()||"高中分科综合训练卷",subject,book:book||"全部册次",minutes:Number($("egMinutes").value),category:"原创模拟卷",province:"全国",year:new Date().getFullYear(),origin:"分科课程知识库组卷（非联网AI生成）",createdAt:Date.now(),totalScore,templateVersion:"subject-structured-v2",instructions:profile.instructions,questions:weighted};
  const sections=groupExamSections(weighted);
- openModal("试卷预览 · 核对题型与分值",'<div class="exam-paper"><div class="exam-paper-head"><div class="eyebrow">POCKET DAY · PRACTICE PAPER</div><h2>'+esc(examDraft.title)+'</h2><p>'+esc(subject)+' · '+esc(examDraft.book)+' · '+examDraft.minutes+'分钟</p><div class="grid exam-grid"><div class="stat"><b>'+weighted.length+'</b><span>实际题数</span></div><div class="stat"><b>'+choiceCount+'</b><span>选择题</span></div><div class="stat"><b>'+writtenCount+'</b><span>解答题</span></div><div class="stat"><b>'+totalScore+'</b><span>总分</span></div></div></div><p class="sub">'+esc(profile.instructions)+'</p></div><h4>试卷结构与分值</h4>'+sections.map(g=>'<div class="exam-section-title"><b>'+esc(g.title)+'</b><span>'+g.items.length+'题 · '+(Math.round(g.score*10)/10)+'分</span></div>'+g.items.map(q=>'<div class="exam-q"><b>'+(weighted.indexOf(q)+1)+'. '+esc(q.q)+'</b><span class="pill">'+q.score+'分 · '+esc(q.sourceType)+'</span></div>').join("")).join("")+'<p class="sub">试卷预览只显示真实入库内容。当前尚缺的官方考试专题题型不会自动补成假题。</p><div class="row"><button class="btn grow" onclick="openGenerateExam()">返回调整</button><button class="btn primary grow" onclick="confirmGenerateExam()">确认保存试卷</button></div>');
+ openModal("试卷预览 · 核对题型与分值",'<div class="exam-paper"><div class="exam-paper-head"><div class="eyebrow">POCKET DAY · PRACTICE PAPER</div><h2>'+esc(examDraft.title)+'</h2><p>'+esc(subject)+' · '+esc(examDraft.book)+' · '+examDraft.minutes+'分钟</p><div class="grid exam-grid"><div class="stat"><b>'+weighted.length+'</b><span>实际题数</span></div><div class="stat"><b>'+choiceCount+'</b><span>选择题</span></div><div class="stat"><b>'+writtenCount+'</b><span>解答题</span></div><div class="stat"><b>'+totalScore+'</b><span>总分</span></div></div></div><p class="sub">'+esc(profile.instructions)+'</p></div><h4>试卷结构与分值</h4>'+sections.map(g=>'<div class="exam-section-title"><b>'+esc(g.title)+'</b><span>'+g.items.length+'题 · '+(Math.round(g.score*10)/10)+'分</span></div>'+g.items.map(q=>'<div class="exam-q"><b>'+(weighted.indexOf(q)+1)+'. '+esc(q.q)+'</b><span class="pill">'+q.score+'分 · '+esc(q.sourceType)+'</span></div>').join("")).join("")+'<div class="quiz-feedback"><b>本卷范围说明</b><p class="sub">'+esc(profile.instructions)+'</p><b>当前未收录的正式题型</b><p class="sub">'+(profile.missing||[]).map(esc).join("；")+'</p></div><p class="sub">试卷预览只显示真实入库内容，不会把未收录题型伪装成完整真题。</p><div class="row"><button class="btn grow" onclick="openGenerateExam()">返回调整</button><button class="btn primary grow" onclick="confirmGenerateExam()">确认保存试卷</button></div>');
 }
 function confirmGenerateExam(){
  if(!examDraft)return;
