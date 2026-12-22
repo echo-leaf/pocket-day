@@ -138,5 +138,5 @@
   const key=phrase.toLowerCase();if(phraseSeen.has(key))continue;
   PHRASES.push({phrase,meaning,example,translation,note});phraseSeen.add(key);addedPhrases++;
  }
- window.POCKET_EXPANSION_12_STATS={addedLessons,addedWords,addedPhrases};
+ globalThis.POCKET_EXPANSION_12_STATS={addedLessons,addedWords,addedPhrases};
 })();
