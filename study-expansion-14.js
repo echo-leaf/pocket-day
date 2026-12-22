@@ -3,8 +3,11 @@
  const lesson=(...args)=>{
   const [subject,bookName,chapter,title,summary,concept,theory,formula,q,analysis]=args;
   let answer,mistakes,extension,rawQuiz;
-  if(Array.isArray(args[10])){answer=analysis;mistakes=args[10];extension=args[11];rawQuiz=args[12];}
-  else{answer=args[10];mistakes=args[11];extension=args[12];rawQuiz=args[13];}
+  if(Array.isArray(args[10])){
+   answer=analysis;mistakes=args[10];extension=args[11];rawQuiz=args[12];
+  }else{
+   answer=args[10];mistakes=[args[11],...(Array.isArray(args[12])?args[12]:[])];extension=args[13];rawQuiz=args[14];
+  }
   const quiz=(Array.isArray(rawQuiz)?rawQuiz:[]).map(x=>Array.isArray(x)?{q:x[0],options:x[1],answer:x[2],explain:x[3]}:x);
   return {subject,bookName,lesson:{chapter,title,level:"核心进阶",summary,concept,theory,formula,example:{q,analysis,answer},mistakes,extension,quiz}};
  };
