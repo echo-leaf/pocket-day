@@ -34,6 +34,7 @@ jobs:
           node --check study-expansion-14.js
           node --check study-expansion-15.js
           node --check study-expansion-16.js
+          node --check study-expansion-17.js
           node --check vocabulary.js
           node --check vocabulary-extra.js
           node --check phrases.js
