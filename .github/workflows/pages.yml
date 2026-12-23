@@ -38,6 +38,7 @@ jobs:
           node --check study-expansion-18.js
           node --check vocabulary.js
           node --check vocabulary-extra.js
+          node --check gaokao-core.js
           node --check phrases.js
           node --check sw.js
       - name: Validate textbook order and lesson completeness
