@@ -6,7 +6,7 @@ const count=name=>(app.match(new RegExp("function\\s+"+name+"\\s*\\(","g"))||[])
 const errors=[];
 for(const name of ["openGenerateExam","generateExam","renderExamCenter","renderPublicExamResources"])if(count(name)!==1)errors.push(name+"定义次数应为1，实际"+count(name));
 for(const token of ['id="examSearch"','id="examPaperList"','id="examCategory"','id="examProvince"','id="examSubjectFilter"','id="examYearFilter"','function setExamPage','function setExamCategory','EXAM_PAGE_SIZE=4','function collectExamSubjectiveBank','const selectedWritten=spreadExamPick','writtenCount','exam-answer-lines'])if(!index.includes(token))errors.push("试卷中心缺少关键功能："+token);
-if(!/function renderExamTaking\([\s\S]*?exam-textarea/.test(app))errors.push("考试答题界面未检测到主观题作答区域");
+if(!/function renderExamTaking\([\s\S]*?写出完整过程或答案/.test(app))errors.push("考试答题界面未检测到主观题作答区域");
 const files=["curriculum.js","curriculum-extra.js","curriculum-enhance.js","curriculum-round9.js","study-expansion-10.js","study-expansion-11.js","study-expansion-12.js","study-expansion-13.js","study-expansion-14.js","study-expansion-15.js","study-expansion-16.js","study-expansion-17.js","study-expansion-18.js","vocabulary.js","vocabulary-extra.js","gaokao-core.js","phrases.js"];
 const cut=app.indexOf("const $=id=>");
 if(cut<0)errors.push("找不到应用数据初始化边界");
