@@ -1,13 +1,13 @@
 const fs=require("node:fs");
 const files=["curriculum.js","curriculum-extra.js","curriculum-enhance.js","curriculum-round9.js","vocabulary.js","vocabulary-extra.js","gaokao-core.js","phrases.js","study-expansion-10.js","study-expansion-11.js","study-expansion-12.js","study-expansion-13.js","study-expansion-14.js","study-expansion-15.js","study-expansion-16.js","study-expansion-17.js","study-expansion-18.js"];
 const index=fs.readFileSync("index.html","utf8");
-const inline=[...index.matchAll(/<script(?:\\s[^>]*)?>([\\s\\S]*?)<\\/script>/g)].map(x=>x[1]).filter(Boolean);
+const inline=[...index.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]).filter(Boolean);
 const app=inline.at(-1)||"";
 const cut=app.indexOf("const $=id=>");
 const errors=[];
 if(cut<0)errors.push("找不到应用数据初始化边界");
 let data;
-try{data=new Function(files.map(f=>fs.readFileSync(f,"utf8")).join("\\n")+"\\n"+app.slice(0,cut)+"\\nreturn {VOCAB,PHRASES,GAOKAO_CORE_WORDS};")();}
+try{data=new Function(files.map(f=>fs.readFileSync(f,"utf8")).join("\n")+"\n"+app.slice(0,cut)+"\nreturn {VOCAB,PHRASES,GAOKAO_CORE_WORDS};")();}
 catch(e){errors.push("词库初始化失败："+e.message);}
 if(data){
  const core=new Set((data.GAOKAO_CORE_WORDS||[]).map(x=>String(x[0]).trim().toLowerCase()));
@@ -23,7 +23,7 @@ if(data){
  console.log("内容完善提醒：核心词中 "+incomplete.length+" 条仍缺词形/双语例句/翻译，按批次补齐，不以占位内容伪装完整。");
 }
 for(const token of ["function markWord(w,s)","function renderDueWords()","function reviewDueWord(word,remembered)","data.vocabSchedule","dueAt:Date.now()","没记住 · 明天再练","记住了 · 延长间隔"])if(!index.includes(token))errors.push("间隔复习功能缺少："+token);
-if(!/function markWord\\(w,s\\)[\\s\\S]*?data\\.vocabProgress\\[w\\]=s/.test(app))errors.push("词汇掌握状态没有通过显式操作设置");
-if(!/function reviewDueWord\\(word,remembered\\)[\\s\\S]*?remembered\\?"known":"review"/.test(app))errors.push("复习反馈未正确记录用户选择");
-if(errors.length){console.error("学习系统校验失败：\\n"+errors.join("\\n"));process.exit(1);}
+if(!/function markWord\(w,s\)[\s\S]*?data\.vocabProgress\[w\]=s/.test(app))errors.push("词汇掌握状态没有通过显式操作设置");
+if(!/function reviewDueWord\(word,remembered\)[\s\S]*?remembered\?"known":"review"/.test(app))errors.push("复习反馈未正确记录用户选择");
+if(errors.length){console.error("学习系统校验失败：\n"+errors.join("\n"));process.exit(1);}
 console.log("学习系统校验通过：词库去重、核心词覆盖、用户主动标记与到期复习入口均已检查。");
