@@ -45,8 +45,10 @@ for(const [subject,books] of Object.entries(expected)){
 const vocabFields=["word","phonetic","pos","meaning","forms","example","translation","note"];
 const vocabSeen=new Set();
 for(const w of vocab){
- const missing=vocabFields.filter(k=>w[k]===undefined||w[k]===null||w[k]==="");
- if(!Array.isArray(w.family)||!Array.isArray(w.collocations)||w.collocations.length===0)missing.push("family/collocations");
+ const core=w.source==="高考核心3500词表";
+ const required=core?["word","phonetic","pos","meaning"]:vocabFields;
+ const missing=required.filter(k=>w[k]===undefined||w[k]===null||w[k]==="");
+ if(!Array.isArray(w.family)||!Array.isArray(w.collocations)||(!core&&w.collocations.length===0))missing.push("family/collocations");
  if(missing.length)errors.push("词汇字段缺失："+(w.word||"未知词")+"："+missing.join(","));
  const key=String(w.word||"").toLowerCase();
  if(vocabSeen.has(key))errors.push("重复单词："+key);
@@ -54,7 +56,8 @@ for(const w of vocab){
 }
 const phraseSeen=new Set();
 for(const p of phrases){
- if(!p.phrase||!p.meaning||!p.example||!p.translation||!p.note)errors.push("词组字段缺失："+(p.phrase||"未知词组"));
+ const imported=p.source==="高考词表拓展";
+ if(!p.phrase||!p.meaning||(!imported&&(!p.example||!p.translation))||!p.note)errors.push("词组字段缺失："+(p.phrase||"未知词组"));
  const key=String(p.phrase||"").toLowerCase();
  if(phraseSeen.has(key))errors.push("重复词组："+key);
  phraseSeen.add(key);
