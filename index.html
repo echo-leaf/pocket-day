@@ -590,27 +590,60 @@ const PUBLIC_EXAM_RESOURCES=[
  {title:"2023年全国各省高考真题及答案解析",category:"高考真题",province:"全国",subject:"综合",year:"2023",kind:"历年真题目录",source:"中国教育在线",url:"https://gaokao.eol.cn/e_html/gk/gkst/2023st.shtml",detail:"覆盖全国甲卷、乙卷、新课标卷及多地自主命题，部分科目页面提供试题、答案、解析和下载入口。"}
 
 ];
+const EXAM_PAGE_SIZE=4;
+function resetExamPages(){window.__examPublicPage=0;window.__examLocalPage=0;}
+function setExamPage(kind,page){
+ const key=kind==="public"?"__examPublicPage":"__examLocalPage";
+ window[key]=Math.max(0,Number(page)||0);
+ renderExamCenter();
+}
+function setExamCategory(category){
+ const el=$("examCategory");if(el)el.value=category;
+ resetExamPages();renderExamCenter();
+}
+function clearExamFilters(){
+ ["examSearch","examCategory","examProvince","examSubjectFilter","examYearFilter"].forEach(id=>{const el=$(id);if(el)el.value="";});
+ resetExamPages();renderExamCenter();
+}
+function examPager(kind,page,total){
+ if(total<=1)return "";
+ return '<div class="exam-pager"><button class="btn" '+(page<=0?'disabled':'')+' onclick="setExamPage(\''+kind+'\','+(page-1)+')">上一页</button><span>'+(page+1)+' / '+total+'</span><button class="btn" '+(page>=total-1?'disabled':'')+' onclick="setExamPage(\''+kind+'\','+(page+1)+')">下一页</button></div>';
+}
 function renderPublicExamResources(q,cat,prov,sub,year){
  const items=PUBLIC_EXAM_RESOURCES.filter(r=>{
   const hay=[r.title,r.category,r.province,r.subject,r.year,r.kind,r.source,r.detail].join(" ").toLowerCase();
   const regionOk=!prov||r.province==="全国"||r.province.split(/[、,，]/).includes(prov);
   return (!q||hay.includes(q))&&(!cat||r.category===cat)&&regionOk&&(!sub||r.subject==="综合"||r.subject===sub)&&(!year||String(r.year)===year);
  });
- return '<div class="card"><div class="row between"><div><div class="eyebrow">OPEN WEB SOURCES · PUBLIC PAPERS</div><h3 style="margin:4px 0">公开试卷资源</h3></div><span class="pill">'+items.length+' 条资源入口</span></div><p class="sub">这些是已核对过的公开试卷页面或原卷PDF入口。点击后在原网站查看/下载；本站不擅自复制或托管第三方版权文件。</p>'+
- (items.length?items.map(r=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(r.category)+'</span><span class="sub">'+esc(r.province)+' · '+esc(r.year)+'</span></div><h3>'+esc(r.title)+'</h3><p class="sub">'+esc(r.subject)+' · '+esc(r.kind)+' · 来源：'+esc(r.source)+'</p><p class="sub">'+esc(r.detail)+'</p><a class="btn primary" style="display:block;text-align:center;text-decoration:none" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">打开原卷 / 资源目录 ↗</a></article>').join(""):'<div class="empty">当前筛选条件下没有公开资源入口，试试清空部分筛选。')+'</div></div>';
+ const total=Math.max(1,Math.ceil(items.length/EXAM_PAGE_SIZE));
+ const page=Math.min(Number(window.__examPublicPage)||0,total-1);window.__examPublicPage=page;
+ const shown=items.slice(page*EXAM_PAGE_SIZE,(page+1)*EXAM_PAGE_SIZE);
+ return '<section class="exam-resource-section"><div class="row between"><div><div class="eyebrow">OPEN WEB SOURCES</div><h3 style="margin:4px 0">公开试卷资源</h3></div><span class="pill">'+items.length+' 条入口</span></div><p class="sub">原站查看或下载；每页最多4份，避免列表过长。</p>'+
+ (shown.length?'<div class="exam-resource-grid">'+shown.map(r=>'<article class="exam-resource-card"><div class="row between"><span class="pill">'+esc(r.category)+'</span><span class="sub">'+esc(r.province)+' · '+esc(r.year)+'</span></div><h3>'+esc(r.title)+'</h3><p>'+esc(r.subject)+' · '+esc(r.kind)+' · '+esc(r.source)+'</p><p>'+esc(r.detail)+'</p><a class="btn primary" style="display:block;text-align:center;text-decoration:none" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">打开原卷 / 资源目录 ↗</a></article>').join("")+'</div>'+examPager("public",page,total):'<div class="empty">当前筛选条件下没有公开资源入口。</div>')+'</section>';
 }
-
-function queueExamRender(){clearTimeout(window.__examRenderTimer);window.__examRenderTimer=setTimeout(renderExamCenter,160)}
+function queueExamRender(){
+ resetExamPages();clearTimeout(window.__examRenderTimer);
+ window.__examRenderTimer=setTimeout(renderExamCenter,160);
+}
 function renderExamCenter(){
  const all=data.examPapers||[],q=($("examSearch")?.value||"").trim().toLowerCase(),cat=$("examCategory")?.value||"",prov=$("examProvince")?.value||"",sub=$("examSubjectFilter")?.value||"",year=$("examYearFilter")?.value||"";
- const filtered=all.filter(p=>{
+ const matches=all.filter(p=>{
   const hay=[p.title,p.subject,p.origin,p.category,p.province,p.year,p.grade,p.term,...(p.questions||[]).map(x=>x.q)].join(" ").toLowerCase();
   return (!q||hay.includes(q))&&(!cat||(p.category||"未分类")===cat)&&(!prov||(p.province||"全国")===prov)&&(!sub||(p.subject||"综合")===sub)&&(!year||String(p.year||"")===year);
  });
- const publicMatches=PUBLIC_EXAM_RESOURCES.filter(r=>{const hay=[r.title,r.category,r.province,r.subject,r.year,r.kind,r.source,r.detail].join(" ").toLowerCase();const regionOk=!prov||r.province==="全国"||r.province.split(/[、,，]/).includes(prov);return (!q||hay.includes(q))&&(!cat||r.category===cat)&&regionOk&&(!sub||r.subject==="综合"||r.subject===sub)&&(!year||String(r.year)===year);});
+ const publicMatches=PUBLIC_EXAM_RESOURCES.filter(r=>{
+  const hay=[r.title,r.category,r.province,r.subject,r.year,r.kind,r.source,r.detail].join(" ").toLowerCase();
+  const regionOk=!prov||r.province==="全国"||r.province.split(/[、,，]/).includes(prov);
+  return (!q||hay.includes(q))&&(!cat||r.category===cat)&&regionOk&&(!sub||r.subject==="综合"||r.subject===sub)&&(!year||String(r.year)===year);
+ });
  $("examPaperCount").textContent=all.length+" 份本地试卷 · "+PUBLIC_EXAM_RESOURCES.length+" 条公开入口";
- $("examResultCount").textContent=filtered.length+" 份本地 / "+publicMatches.length+" 条公开资源";
- $("examPaperList").innerHTML=renderPublicExamResources(q,cat,prov,sub,year)+(filtered.length?'<div class="head"><h2>我的本地试卷</h2><span class="sub">'+filtered.length+' 份</span></div>'+filtered.map(p=>'<article class="exam-paper"><div class="row between"><span class="pill">'+esc(p.category||"未分类")+'</span><span class="sub">'+esc(p.province||"全国")+' · '+esc(p.year||"年份未标")+'</span></div><h3>'+esc(p.title)+'</h3><p class="sub">'+esc(p.subject||"综合")+' · '+esc(p.grade||"年级未标")+' · '+esc(p.term||"考试场次未标")+'</p><p class="sub">'+(p.minutes||0)+' 分钟 · '+(p.questions||[]).length+' 题 · '+esc(p.origin||"自定义试卷")+'</p><div class="row"><button class="btn primary grow" onclick="startExam('+jsArg(p.id)+')">开始考试</button><button class="btn" onclick="deleteExam('+jsArg(p.id)+')">删除</button></div></article>').join(""):'<div class="empty">当前筛选条件下没有本地导入的试卷。</div>');
+ $("examResultCount").textContent=matches.length+" 份本地 · "+publicMatches.length+" 条公开资源";
+ document.querySelectorAll(".exam-chip").forEach(el=>el.classList.toggle("active",el.dataset.cat===cat));
+ const localTotal=Math.max(1,Math.ceil(matches.length/EXAM_PAGE_SIZE));
+ const localPage=Math.min(Number(window.__examLocalPage)||0,localTotal-1);window.__examLocalPage=localPage;
+ const localShown=matches.slice(localPage*EXAM_PAGE_SIZE,(localPage+1)*EXAM_PAGE_SIZE);
+ const localHtml=matches.length?'<section class="exam-local-section"><div class="row between"><div><div class="eyebrow">MY PAPERS</div><h3 style="margin:4px 0">我的本地试卷</h3></div><span class="pill">'+matches.length+' 份</span></div>'+localShown.map(p=>'<article class="exam-local-card"><div class="row between"><span class="pill">'+esc(p.category||"未分类")+'</span><span class="sub">'+esc(p.province||"全国")+' · '+esc(p.year||"年份未标")+'</span></div><h3>'+esc(p.title)+'</h3><p class="sub">'+esc(p.subject||"综合")+' · '+esc(p.grade||"年级未标")+' · '+esc(p.term||"考试场次未标")+'</p><p class="sub">'+(p.minutes||0)+' 分钟 · '+(p.questions||[]).length+' 题 · '+esc(p.origin||"自定义试卷")+'</p><div class="row"><button class="btn primary grow" onclick="startExam('+jsArg(p.id)+')">开始考试</button><button class="btn" onclick="deleteExam('+jsArg(p.id)+')">删除</button></div></article>').join("")+examPager("local",localPage,localTotal)+'</section>':'<div class="empty">还没有符合条件的本地试卷。可以先用“智能组卷”生成，或导入已有试卷。</div>';
+ $("examPaperList").innerHTML=renderPublicExamResources(q,cat,prov,sub,year)+localHtml;
 }
 function openImportExam(){
  openModal("录入 / 导入试卷",'<label class="sub">试卷名称</label><input class="field" id="eiTitle" placeholder="例如：高三数学月考试卷"><label class="sub">学科</label><select class="field" id="eiSubject"><option>综合</option>'+Object.keys(CURRICULUM).map(x=>'<option>'+esc(x)+'</option>').join("")+'</select><label class="sub">试卷类型</label><select class="field" id="eiCategory"><option>高考真题</option><option>各省市模拟卷</option><option>月考试卷</option><option>期中试卷</option><option>期末试卷</option><option>联考试卷</option><option>专题训练</option><option>竞赛试卷</option><option selected>其他</option></select><label class="sub">省份 / 地区</label><select class="field" id="eiProvince"><option>全国</option><option>北京</option><option>天津</option><option>上海</option><option>重庆</option><option>河北</option><option>山西</option><option>辽宁</option><option>吉林</option><option>黑龙江</option><option>江苏</option><option>浙江</option><option>安徽</option><option>福建</option><option>江西</option><option>山东</option><option>河南</option><option>湖北</option><option>湖南</option><option>广东</option><option>海南</option><option>四川</option><option>贵州</option><option>云南</option><option>陕西</option><option>甘肃</option><option>青海</option><option>台湾</option><option>内蒙古</option><option>广西</option><option>西藏</option><option>宁夏</option><option>新疆</option><option>香港</option><option>澳门</option></select><label class="sub">年份</label><input class="field" id="eiYear" type="number" min="1977" max="2100" placeholder="例如 2026"><label class="sub">年级 / 考试场次（可选）</label><input class="field" id="eiGrade" placeholder="例如：高三"><input class="field" id="eiTerm" placeholder="例如：上学期期中 / 省级联考"><label class="sub">考试时长（分钟）</label><input class="field" id="eiMinutes" type="number" min="0" value="90"><label class="sub">粘贴试卷文本</label><textarea class="field exam-textarea" id="eiText" placeholder="支持按题号分题，例如：&#10;1. 下列说法正确的是？&#10;A. 选项一&#10;B. 选项二&#10;C. 选项三&#10;D. 选项四&#10;答案：B&#10;解析：这里填写解析。&#10;&#10;2. 第二道题……"></textarea><label class="sub">或导入 JSON 文件</label><input class="field" id="eiFile" type="file" accept=".json,.txt,text/plain,application/json" onchange="loadExamFile(event)"><button class="btn primary" style="width:100%;margin-top:10px" onclick="importExamText()">解析并保存试卷</button><p class="sub">文本格式：每题以“1.”等题号开头；选项使用 A. B. C. D.；答案写“答案：B”；解析写“解析：……”。也可导入 JSON 试卷。扫描版 PDF / 图片目前需先复制文字或转成文字，应用暂不含 OCR。</p>');
