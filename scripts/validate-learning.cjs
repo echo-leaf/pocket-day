@@ -1,5 +1,5 @@
 const fs=require("node:fs");
-const files=["curriculum.js","curriculum-extra.js","curriculum-enhance.js","curriculum-round9.js","vocabulary.js","vocabulary-extra.js","gaokao-core.js","phrases.js","study-expansion-10.js","study-expansion-11.js","study-expansion-12.js","study-expansion-13.js","study-expansion-14.js","study-expansion-15.js","study-expansion-16.js","study-expansion-17.js","study-expansion-18.js"];
+const files=["curriculum.js","curriculum-extra.js","curriculum-enhance.js","curriculum-round9.js","vocabulary.js","vocabulary-extra.js","gaokao-core.js","gaokao-details-batch-01.js","phrases.js","study-expansion-10.js","study-expansion-11.js","study-expansion-12.js","study-expansion-13.js","study-expansion-14.js","study-expansion-15.js","study-expansion-16.js","study-expansion-17.js","study-expansion-18.js"];
 const index=fs.readFileSync("index.html","utf8");
 const inline=[...index.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]).filter(Boolean);
 const app=inline.at(-1)||"";
@@ -18,10 +18,13 @@ if(data){
  if(duplicates.length)errors.push("合并词库存在重复单词："+[...new Set(duplicates)].slice(0,20).join(", "));
  if(missing.length)errors.push("高考核心词表存在未接入词条："+missing.slice(0,20).join(", "));
  const coreRows=(data.VOCAB||[]).filter(w=>w.source==="高考核心3500词表");
- const incomplete=coreRows.filter(w=>!w.forms||!w.example||!w.translation);
+ const useful=v=>typeof v==="string"&&!!v.trim()&&!/^(—|-|待补充|待完善)$/.test(v.trim())&&!/^(按规则变化|根据规则变化)/.test(v.trim());
+ const complete=coreRows.filter(w=>useful(w.forms)&&useful(w.example)&&useful(w.translation)&&(w.collocations||[]).length>0&&(w.collocationTranslations||[]).length===(w.collocations||[]).length&&(w.collocationTranslations||[]).every(x=>useful(x)&&!String(x).startsWith("高中英语常见搭配：")));
+ const incomplete=coreRows.filter(w=>!complete.includes(w));
  console.log("词库质量审计：核心词 "+core.size+"；合并词汇 "+all.size+"；词组句型 "+(data.PHRASES||[]).length+"；重复词 "+duplicates.length+"；核心词缺漏 "+missing.length+"。");
- console.log("内容完善提醒：核心词中 "+incomplete.length+" 条仍缺词形/双语例句/翻译，按批次补齐，不以占位内容伪装完整。");
+ console.log("内容完善提醒：核心词中 "+complete.length+" 条通过词形、双语例句和搭配翻译完整性检查；"+incomplete.length+" 条仍待补充或校订。");
 }
+if(index.includes("\\${"))errors.push("词汇卡片存在被转义的模板插值，可能显示原始代码而非词条内容");
 for(const token of ["function markWord(w,s)","function renderDueWords()","function reviewDueWord(word,remembered)","data.vocabSchedule","dueAt:Date.now()","没记住 · 明天再练","记住了 · 延长间隔"])if(!index.includes(token))errors.push("间隔复习功能缺少："+token);
 if(!/function markWord\(w,s\)[\s\S]*?data\.vocabProgress\[w\]=s/.test(app))errors.push("词汇掌握状态没有通过显式操作设置");
 if(!/function reviewDueWord\(word,remembered\)[\s\S]*?remembered\?"known":"review"/.test(app))errors.push("复习反馈未正确记录用户选择");
