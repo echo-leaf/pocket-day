@@ -43,6 +43,8 @@ jobs:
           node --check sw.js
       - name: Validate textbook order and lesson completeness
         run: node scripts/validate-curriculum.cjs
+      - name: Validate exam center and mixed-question generator
+        run: node scripts/validate-exam.cjs
       - uses: actions/configure-pages@v5
         with:
           enablement: true
